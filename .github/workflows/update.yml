@@ -39,6 +39,7 @@ jobs:
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
           ENRICH_LIMIT: ${{ vars.ENRICH_LIMIT }}
           PHOTO_MODE: ${{ vars.PHOTO_MODE }}
+          NAVER_API: ${{ vars.NAVER_API }}
           REQUIRE_PHOTO: ${{ vars.REQUIRE_PHOTO }}
         run: python scripts/collect.py
 

@@ -14,7 +14,8 @@
  6) 저장       : data.json
 
 환경변수 (GitHub Secrets / Variables)
-  NAVER_CLIENT_ID, NAVER_CLIENT_SECRET   필수
+  NAVER_CLIENT_ID, NAVER_CLIENT_SECRET   필수 (NAVER API HUB 인증 정보)
+  NAVER_API                              선택, hub(기본) | devcenter(예전 개발자센터 키)
   ANTHROPIC_API_KEY                      선택(권장) - 추출·맛 정리·트렌드 키워드 품질
   YOUTUBE_API_KEY                        선택 - 유튜브 @핸들 → 채널 ID 변환용 (한 번 변환하면 저장해 둠)
   ANTHROPIC_MODEL                        선택, 기본 claude-haiku-5-5
@@ -47,6 +48,7 @@ IMG_DIR = os.path.join(ROOT, "images")
 
 NAVER_ID = os.environ.get("NAVER_CLIENT_ID", "")
 NAVER_SECRET = os.environ.get("NAVER_CLIENT_SECRET", "")
+NAVER_API = (os.environ.get("NAVER_API") or "hub").lower()  # hub(기본) | devcenter
 ANTHROPIC_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 YOUTUBE_KEY = os.environ.get("YOUTUBE_API_KEY", "")
 ANTHROPIC_MODEL = os.environ.get("ANTHROPIC_MODEL") or "claude-haiku-5-5"
@@ -113,9 +115,14 @@ def naver(kind, query, display=20, sort="date", extra=None):
     if kind not in ("local",):
         params["sort"] = sort
     params.update(extra or {})
-    url = f"https://openapi.naver.com/v1/search/{kind}.json?" + urllib.parse.urlencode(params)
+    if NAVER_API == "devcenter":  # 2026-07-31 이전에 발급한 개발자센터 키 (2027-06-30까지 동작)
+        url = f"https://openapi.naver.com/v1/search/{kind}.json?" + urllib.parse.urlencode(params)
+        headers = {"X-Naver-Client-Id": NAVER_ID, "X-Naver-Client-Secret": NAVER_SECRET}
+    else:  # NAVER API HUB (네이버 클라우드 플랫폼, 신규 키는 여기서만 발급)
+        url = f"https://naverapihub.apigw.ntruss.com/search/v1/{kind}?" + urllib.parse.urlencode(params)
+        headers = {"X-NCP-APIGW-API-KEY-ID": NAVER_ID, "X-NCP-APIGW-API-KEY": NAVER_SECRET}
     try:
-        res = http_json(url, {"X-Naver-Client-Id": NAVER_ID, "X-Naver-Client-Secret": NAVER_SECRET})
+        res = http_json(url, headers)
     except Exception as e:  # noqa: BLE001
         print(f"  ! 네이버 {kind} 실패 ({query}): {e}", file=sys.stderr)
         return []

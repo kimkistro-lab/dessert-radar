@@ -28,7 +28,7 @@ scripts/collect.py            # 수집·추출·보강 스크립트 (표준 라�
 
 ## 설정 (10분)
 1. GitHub에 새 저장소를 만들고 이 파일들을 그대로 올립니다 (기본 브랜치 `main`).
-2. **네이버 API 키**: https://developers.naver.com → Application 등록 → 사용 API **"검색"** 선택 → Client ID / Secret.
+2. **네이버 검색 API 키 (NAVER API HUB)**: 2026년 7월 31일부터 개발자센터에서는 새 검색 키를 못 받아요. https://www.ncloud.com 가입 → 콘솔 → NAVER API HUB → 이용 신청 → Application 등록(검색 API 선택) → 인증 정보에서 Client ID / Secret 확인. (예전 개발자센터 키가 있으면 Variables에 `NAVER_API=devcenter`)
    (블로그·뉴스·지역 검색 모두 이 키 하나로 됩니다. 하루 25,000회 무료라 충분해요.)
 3. **Settings → Secrets and variables → Actions → Secrets**
    - `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` (필수)
