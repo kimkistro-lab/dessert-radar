@@ -1,0 +1,13 @@
+{
+ "_설명": "추적할 디저트 인플루언서 목록. platform: youtube(handle 또는 channel_id) / naver_blog(blog_id) / keyword(이름으로 네이버 블로그·뉴스 검색). 인스타그램은 공식 API로 남의 계정 글을 가져올 수 없어서 keyword 방식으로 넣으세요.",
+ "list": [
+  {"name": "빵튜브 뽀니", "platform": "youtube", "handle": "@breadtube",
+   "note": "빵·디저트 리뷰, 매달 편의점 신상 디저트·빵 리뷰"},
+  {"name": "젼언니", "platform": "youtube", "handle": "@jeon_unni",
+   "note": "국내외 이색 디저트 소개, 소개한 제품이 자주 품절"},
+  {"name": "히마 베이킹", "platform": "keyword", "query": "히마 베이킹",
+   "note": "유행 디저트를 직접 만들어 보는 채널 (상하이 버터떡 등)"},
+  {"name": "디에디트 까탈로그", "platform": "keyword", "query": "디에디트 편의점 신상",
+   "note": "에디터가 직접 먹어 보는 편의점·신상 리뷰"}
+ ]
+}

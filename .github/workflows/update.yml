@@ -1,0 +1,83 @@
+name: 디저트 레이더 수집·배포
+
+on:
+  schedule:
+    # 매일 00:00 UTC = 오전 9시 KST (GitHub 사정으로 몇 분~수십 분 늦을 수 있음)
+    - cron: "0 0 * * *"
+  push:
+    branches: [main]
+    paths: ["index.html", "data.json", "images/**"]   # 화면 수정하면 바로 재배포
+  workflow_dispatch: {}                  # Actions 탭 수동 실행 버튼
+
+permissions:
+  contents: write   # data.json 커밋
+  pages: write      # Pages 배포
+  id-token: write
+
+concurrency:
+  group: dessert-radar
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 수집·정리
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          ENRICH_LIMIT: ${{ vars.ENRICH_LIMIT }}
+          PHOTO_MODE: ${{ vars.PHOTO_MODE }}
+          REQUIRE_PHOTO: ${{ vars.REQUIRE_PHOTO }}
+        run: python scripts/collect.py
+
+      - name: data.json·사진 커밋
+        run: |
+          git config user.name "dessert-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data.json
+          if [ -d images ]; then git add -A images; fi
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "data: $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M') 업데이트"
+            git push
+          fi
+
+  deploy:
+    needs: collect
+    # 수집이 실패해도 기존 데이터로 배포, push일 땐 수집 없이 바로 배포
+    if: always() && needs.collect.result != 'cancelled'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # 방금 커밋한 최신 data.json 포함
+
+      - name: 사이트 파일 준비
+        run: |
+          mkdir -p _site
+          cp index.html data.json _site/
+          [ -d images ] && cp -r images _site/ || true
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
