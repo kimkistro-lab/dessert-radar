@@ -631,6 +631,10 @@ def main():
     attach_photos(items, infl_posts)
 
     shown = [it for it in items if it.get("photo") or not REQUIRE_PHOTO]
+    if REQUIRE_PHOTO and len(shown) < 5:
+        # 사진 검색이 통째로 실패한 날 화면이 텅 비지 않도록, 사진이 거의 없으면 전부 보여 줌
+        print("  ! 사진 있는 항목이 5개 미만이라 이번엔 사진 없는 항목도 표시합니다", file=sys.stderr)
+        shown = items
     pending = [it for it in items if it not in shown]
     cleanup_images(items)
     with open(DATA_PATH, "w", encoding="utf-8") as f:
