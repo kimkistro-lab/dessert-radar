@@ -1,0 +1,1236 @@
+{
+ "updated_at": "2026-12-18T22:40+09:00",
+ "mode": "live",
+ "items": [
+  {
+   "id": "h-tea-tiramisu",
+   "category": "hyundai",
+   "area": "더현대",
+   "brand": "TEA라미수",
+   "dessert_type": "티라미수",
+   "name": "TEA라미수 (차·에스프레소 티라미수)",
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "location": "더현대 서울 (서울 영등포구 여의대로 108)",
+   "price": null,
+   "oneliner": "이성훈 셰프의 차+에스프레소 티라미수, 첫 팝업",
+   "mentions": 9,
+   "taste": "여러 종류의 차와 에스프레소를 블렌딩한 티라미수에 과일과 토핑을 더했어요. 티라미수와 아크릴 삽·성냥·초 등을 담은 시딩박스 패키지로 나와 연말 홈파티·선물용으로 사기 좋아요. 오늘 오픈한 신제품이라 시음 후기는 아직 적어요.",
+   "flavor_tags": [
+    "크리미",
+    "진한",
+    "달콤"
+   ],
+   "sweetness": 3,
+   "tip": "더현대 서울 첫 팝업은 12/18~24까지 7일간이고, 12/26~2027-01-03에는 현대백화점 압구정본점 B1에서 두 번째 팝업을 열어요. 예약 없이 방문할 수 있어요.",
+   "also_at": [
+    {
+     "where": "현대백화점 압구정본점 B1",
+     "kind": "팝업",
+     "period": "2026-12-26~2027-01-03",
+     "note": "두 번째 팝업"
+    }
+   ],
+   "branches": [],
+   "source": "https://www.donga.com/news/Economy/article/all/20261217/135220303/1",
+   "reviews": [
+    {
+     "title": "동아일보 — 이성훈 셰프 기획 'TEA라미수', 18~24일 더현대 서울서 첫 팝업",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135220303/1"
+    },
+    {
+     "title": "서울신문 — 이성훈 셰프, 디저트 브랜드 'TEA라미수' 론칭",
+     "link": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500260"
+    }
+   ]
+  },
+  {
+   "id": "h-alain-ducasse",
+   "category": "hyundai",
+   "area": "더현대",
+   "brand": "알랭 뒤카스 쇼콜라 파리",
+   "dessert_type": "초콜릿",
+   "name": "크리스마스 디스커버리 박스 15",
+   "start": "2026-12-11",
+   "end": "2027-01-03",
+   "location": "더현대 서울 B1 POP-UP STUDIO",
+   "price": "시트러스 바 34,000원~ · 크리스마스 디스커버리 박스 15 90,000원",
+   "oneliner": "미슐랭 셰프의 프랑스 초콜릿, 프로방스 테마 홀리데이 팝업",
+   "mentions": 10,
+   "taste": "가나슈 7종과 프랄리네 5종 등 12가지 풍미를 담은 디스커버리 박스가 대표예요. 귤 향 프랄리네의 페피트 시트러스 박스, 귤나무를 새긴 시트러스 바, 망디앙·시그니처 초콜릿 바도 함께 팔아요.",
+   "flavor_tags": [
+    "진한",
+    "달콤",
+    "상큼"
+   ],
+   "sweetness": 4,
+   "tip": "어드벤트 캘린더는 캐치테이블 사전예약·픽업이 12/15로 마감됐어요. 더현대 서울은 2027-01-03까지 하는 유일한 팝업이고, 1월 1일은 백화점 휴점 여부를 확인하고 가세요.",
+   "also_at": [
+    {
+     "where": "롯데월드몰 B1",
+     "kind": "팝업",
+     "period": "2026-12-11~2026-12-31",
+     "note": null
+    },
+    {
+     "where": "신세계백화점 강남점 스위트파크",
+     "kind": "팝업",
+     "period": "2026-12-11~2026-12-31",
+     "note": null
+    },
+    {
+     "where": "알랭 뒤카스 공식 온라인몰",
+     "kind": "온라인",
+     "period": "2026-12-21부터",
+     "note": "7만원 이상 구매 시 에코백 증정"
+    }
+   ],
+   "branches": [
+    {
+     "where": "알랭 뒤카스 쇼콜라 파리 부티크 성수",
+     "address": "서울 성동구 성수이로24길 3 (더 하우스 오브 테라로사 서울 1층)",
+     "kind": "매장",
+     "note": "12/17 오픈한 서울 첫 부티크"
+    },
+    {
+     "where": "알랭 뒤카스 쇼콜라 파리 강릉 매장",
+     "address": null,
+     "kind": "매장",
+     "note": "국내 첫 매뉴팩처·플래그십 스토어 (2026년 7월 오픈)"
+    }
+   ],
+   "source": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168",
+   "reviews": [
+    {
+     "title": "더현대 서울 공식 행사 안내 — 알랭 뒤카스 쇼콜라 파리",
+     "link": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168"
+    },
+    {
+     "title": "더현대 알랭 뒤카스 팝업, 1월 3일까지 가기 전 알아둘 4가지",
+     "link": "https://ohfam.tistory.com/188"
+    },
+    {
+     "title": "뉴스핌 — 알랭 뒤카스 쇼콜라 파리, 연말 맞아 백화점 3사 동시 팝업 운영",
+     "link": "https://ir.newspim.com/news/view/20261211000670"
+    }
+   ]
+  },
+  {
+   "id": "h-vezzly-popcake",
+   "category": "hyundai",
+   "area": "더현대",
+   "brand": "베즐리 (VEZZLY)",
+   "dessert_type": "케이크",
+   "name": "타임스퀘어 팝 케이크",
+   "start": "2026-11-10",
+   "end": "2026-12-31",
+   "location": "더현대 서울 5층 사운즈포레스트 H빌리지 요크빌 델리",
+   "price": "29,000원",
+   "oneliner": "스프링클 가득, 뉴욕 타임스퀘어를 케이크로",
+   "mentions": 8,
+   "taste": "알록달록한 스프링클로 겉을 가득 덮은 뉴욕 스타일 홀케이크예요. 새해맞이 카운트다운 때 색종이가 흩날리는 타임스퀘어의 밤을 떠올리게 하는 디자인이에요.",
+   "flavor_tags": [
+    "달콤",
+    "크리미"
+   ],
+   "sweetness": 4,
+   "tip": "H빌리지 입장은 더현대Hi 사전예약이나 2~4층 QR 현장 대기로 들어가요. 12/18(금)은 H빌리지 미운영일이라 다른 날에 가야 해요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.ehyundai.com/newPortal/group/GN/GNN000030_V.do?seq=600",
+   "reviews": [
+    {
+     "title": "현대백화점그룹 — 현대그린푸드 베즐리, 더현대 서울에서 뉴욕 스타일 베이커리",
+     "link": "https://www.ehyundai.com/newPortal/group/GN/GNN000030_V.do?seq=600"
+    },
+    {
+     "title": "더현대 서울 베즐리 크리스마스 팝업 메뉴 12종 가격·휴점일 총정리",
+     "link": "https://memo3371.tistory.com/11"
+    }
+   ]
+  },
+  {
+   "id": "h-vezzly-cronut",
+   "category": "hyundai",
+   "area": "더현대",
+   "brand": "베즐리 (VEZZLY)",
+   "dessert_type": "크로넛",
+   "name": "옐로우캡 크로넛",
+   "start": "2026-11-10",
+   "end": "2026-12-31",
+   "location": "더현대 서울 5층 사운즈포레스트 H빌리지 요크빌 델리",
+   "price": "5,500원 (일부 매체 5,000원)",
+   "oneliner": "크루아상 반죽으로 만든 뉴욕 스타일 크로넛",
+   "mentions": 7,
+   "taste": "크루아상과 도넛을 합친 크로넛이 이번 팝업 대표 메뉴예요. 옐로우캡·할렘 부르스 등 크로넛 3종을 각 5,500원에 팔고, 컵케이크는 6,500원이에요.",
+   "flavor_tags": [
+    "바삭",
+    "달콤",
+    "부드러움"
+   ],
+   "sweetness": 3,
+   "tip": "옐로우캡 크로넛 가격은 매체별로 5,000원·5,500원 보도가 엇갈려요. 나머지 메뉴 6종은 가격이 아직 공개되지 않았어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.ehyundai.com/newPortal/group/GN/GNN000030_V.do?seq=600",
+   "reviews": [
+    {
+     "title": "머니투데이 — 현대그린푸드 베즐리, 더현대 서울에서 '뉴욕 베이커리' 선보인다",
+     "link": "https://www.mt.co.kr/living/2026/11/15/2026111516061312073"
+    },
+    {
+     "title": "연합뉴스 — 현대그린푸드, 더현대 서울에서 베즐리 크리스마스 팝업 스토어",
+     "link": "https://www.yna.co.kr/view/PYH20261115024800013"
+    }
+   ]
+  },
+  {
+   "id": "h-hart-tiramisu",
+   "category": "hyundai",
+   "area": "더현대",
+   "brand": "하트 티라미수 (HART TIRAMISU)",
+   "dessert_type": "티라미수",
+   "name": "깨먹는 오리지널 티라미수",
+   "start": null,
+   "end": null,
+   "location": "더현대 서울 B1 테이스티 서울",
+   "price": "13,500원~32,000원 (오리지널 26,000원 · 헬로키티 32,000원)",
+   "oneliner": "초코 코팅을 하트 스푼으로 깨먹는 티라미수",
+   "mentions": 7,
+   "taste": "위를 덮은 초콜릿 코팅을 하트 스푼으로 깨서 먹는 티라미수예요. 마스카포네 크림이 듬뿍 들어가 진하고 부드러워요.",
+   "flavor_tags": [
+    "진한",
+    "크리미",
+    "달콤"
+   ],
+   "sweetness": 4,
+   "tip": "오리지널·레스스윗·솔티카라멜·쿠키앤밀크·딸기우유 홀 사이즈와 미니(13,500~18,000원)가 있어요. 매장은 테이크아웃 위주이고 주말에는 웨이팅이 있어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://polle.com/place/36D7aK/%ED%95%98%ED%8A%B8%20%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98",
+   "reviews": [
+    {
+     "title": "뽈레 — 하트 티라미수 더현대서울점 메뉴",
+     "link": "https://polle.com/place/36D7aK/%ED%95%98%ED%8A%B8%20%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98"
+    },
+    {
+     "title": "식신 — 하트티라미수 더현대서울점",
+     "link": "https://www.siksinhot.com/P/1715626"
+    }
+   ]
+  },
+  {
+   "id": "h-layered-scone",
+   "category": "hyundai",
+   "area": "더현대",
+   "brand": "카페 레이어드 (CAFE LAYERED)",
+   "dessert_type": "스콘",
+   "name": "시나몬 피칸 스콘",
+   "start": null,
+   "end": null,
+   "location": "더현대 서울 B1 테이스티 서울",
+   "price": "스콘 4,700원~6,800원 · 케이크 조각 7,900원~8,500원",
+   "oneliner": "스콘 20여 종과 퍼피 케이크로 유명한 디저트 카페",
+   "mentions": 6,
+   "taste": "겉은 바삭하고 속은 촉촉한 스콘에 피칸과 캔디드 피칸, 시나몬 향이 가득해요. 얼그레이 퍼피(조각 7,900원), 레몬·체리초코 케이크도 함께 팔아요.",
+   "flavor_tags": [
+    "바삭",
+    "촉촉",
+    "고소",
+    "달콤"
+   ],
+   "sweetness": 3,
+   "tip": "주말·피크 타임에는 웨이팅이 길어요. 현대식품관 앱으로 대기 등록을 하거나 테이크아웃 줄을 이용하면 빨라요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://gajaseoul.com/ko/store/cafe_layered_thehyundai_seoul",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 카페 레이어드 더현대서울점 메뉴",
+     "link": "https://www.diningcode.com/profile.php?rid=YqaX2Pg4Qs3U"
+    },
+    {
+     "title": "더현대서울 카페 레이어드 방문기 — 스콘과 케이크 취향별로 고르기",
+     "link": "https://sogon90.tistory.com/472"
+    }
+   ]
+  },
+  {
+   "id": "h-paris-cret-xmas",
+   "category": "hyundai",
+   "area": "더현대",
+   "brand": "파리크라상",
+   "dessert_type": "케이크",
+   "name": "크리스마스 시즌한정 케이크 (딸기리스·초코나무숲·회전목마)",
+   "start": "2026-12-01",
+   "end": "2026-12-19",
+   "location": "더현대 서울 B1 파리크라상 · 해피오더 앱 사전예약",
+   "price": "딸기리스 51,000원 · 초코나무숲 54,000원 · 회전목마 62,000원",
+   "oneliner": "해피오더 앱 사전예약으로 준비하는 크리스마스 케이크",
+   "mentions": 6,
+   "taste": "생딸기를 올린 딸기리스, 초코 케이크 초코나무숲, 회전목마 장식의 홀케이크 등 12종을 판매해요. 사전예약 후 12/21~25에 매장에서 픽업하는 방식이에요.",
+   "flavor_tags": [
+    "달콤",
+    "상큼",
+    "크리미"
+   ],
+   "sweetness": 4,
+   "tip": "사전예약은 12/19(토)까지, 픽업은 12/21(월)~25(금)이에요. 한정 수량이라 조기 소진될 수 있어요.",
+   "also_at": [
+    {
+     "where": "해피오더 앱",
+     "kind": "온라인",
+     "period": "2026-12-01~2026-12-19",
+     "note": "예약 후 12/21~25 매장 픽업"
+    }
+   ],
+   "branches": [],
+   "source": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168",
+   "reviews": [
+    {
+     "title": "더현대 서울 공식 행사 안내 — 파리크라상 크리스마스 케이크 온라인 사전 예약",
+     "link": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168"
+    }
+   ]
+  },
+  {
+   "id": "s-ohayo-brulee",
+   "category": "hotplace",
+   "area": "성수",
+   "brand": "오하요유업 (OHAYO)",
+   "dessert_type": "아이스크림",
+   "name": "오하요 브륄레 밀크",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "location": "성수 틸테이블 (서울 성동구 아차산로 120)",
+   "price": "6,500원 (세븐일레븐 판매가)",
+   "oneliner": "크렘 브륄레를 아이스크림으로, 성수 3일 한정 크리스마스 팝업",
+   "mentions": 8,
+   "taste": "바삭한 캐러멜층과 부드러운 밀크 아이스크림의 조합이에요. 팝업에서는 견과류·베리류·초콜릿 토핑을 곁들여 먹을 수 있어요.",
+   "flavor_tags": [
+    "달콤",
+    "크리미",
+    "바삭",
+    "진한"
+   ],
+   "sweetness": 4,
+   "tip": "12/18~20 단 3일, 매일 12:00~20:00이에요. 스탬프 랠리 4개 미션을 완료하면 캡슐 뽑기 참여 기회가 있고, 엽서는 행사 뒤 실제 우편으로 발송해요.",
+   "also_at": [
+    {
+     "where": "전국 세븐일레븐 매장",
+     "kind": "편의점",
+     "period": null,
+     "note": "6,500원 · 12/14~31 글로벌 디저트 7종 2개 이상 구매 시 20% 할인"
+    }
+   ],
+   "branches": [],
+   "source": "https://www.newspim.com/news/view/20261214000973",
+   "reviews": [
+    {
+     "title": "뉴스핌 — 오하요유업, 성수서 '브륄레 밀크 사르르 크리스마스' 팝업 진행",
+     "link": "https://www.newspim.com/news/view/20261214000973"
+    },
+    {
+     "title": "팝가 — 브륄레 밀크 사르르 크리스마스 팝업 (성수)",
+     "link": "https://www.popga.co.kr/popup/20979"
+    }
+   ]
+  },
+  {
+   "id": "s-alain-boutique",
+   "category": "hotplace",
+   "area": "성수",
+   "brand": "알랭 뒤카스 쇼콜라 파리",
+   "dessert_type": "초콜릿",
+   "name": "봉봉 쇼콜라 · 타블렛 · 심플 플레저",
+   "start": "2026-12-17",
+   "end": null,
+   "location": "더 하우스 오브 테라로사 서울 1층 (성동구 성수이로24길 3)",
+   "price": "온라인몰 기준 34,000원~ (매장가 확인 필요)",
+   "oneliner": "서울 첫 정식 부티크, 테라로사 플래그십 안에 입점",
+   "mentions": 9,
+   "taste": "카카오 원산지별 풍미를 살린 봉봉 쇼콜라, 타블렛, 심플 플레저 등을 판매해요. 현장에서 제품 설명과 테이스팅을 함께 제공해요.",
+   "flavor_tags": [
+    "진한",
+    "달콤",
+    "쌉싸름"
+   ],
+   "sweetness": 3,
+   "tip": "12/21 공식 온라인몰이 열려요. 성수역 2번 출구에서 도보 약 5분이고, 테라로사 커피와 함께 한 공간에서 즐길 수 있어요.",
+   "also_at": [
+    {
+     "where": "더현대 서울 B1 POP-UP STUDIO",
+     "kind": "팝업",
+     "period": "2026-12-11~2027-01-03",
+     "note": "홀리데이 컬렉션 '프로방스의 정원'"
+    },
+    {
+     "where": "롯데월드몰 B1",
+     "kind": "팝업",
+     "period": "2026-12-11~2026-12-31",
+     "note": null
+    },
+    {
+     "where": "신세계백화점 강남점 스위트파크",
+     "kind": "팝업",
+     "period": "2026-12-11~2026-12-31",
+     "note": null
+    },
+    {
+     "where": "알랭 뒤카스 공식 온라인몰",
+     "kind": "온라인",
+     "period": "2026-12-21부터",
+     "note": "7만원 이상 구매 시 에코백 증정"
+    }
+   ],
+   "branches": [
+    {
+     "where": "알랭 뒤카스 쇼콜라 파리 강릉 매장",
+     "address": null,
+     "kind": "매장",
+     "note": "국내 첫 매뉴팩처·플래그십 스토어 (2026년 7월 오픈)"
+    }
+   ],
+   "source": "https://www.donga.com/news/Economy/article/all/20261217/135217223/1",
+   "reviews": [
+    {
+     "title": "동아일보 — 알랭 뒤카스 쇼콜라 파리, 17일 성수동에 서울 첫 부티크 개점",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135217223/1"
+    },
+    {
+     "title": "매일경제 — 커피 옆 초콜릿, 정원 속 로스터리…테라로사가 성수에 만든 '커피의 집'",
+     "link": "https://www.mk.co.kr/news/business/12236642"
+    }
+   ]
+  },
+  {
+   "id": "s-doredore-mochi",
+   "category": "hotplace",
+   "area": "성수",
+   "brand": "도레도레 (DORÉ DORÉ)",
+   "dessert_type": "치즈케이크",
+   "name": "서울모찌치즈케이크 (딸기)",
+   "start": "2026-11-18",
+   "end": "2027-02-28",
+   "location": "성수 테이크아웃점 (성동구 성수이로7가길 19 1층)",
+   "price": "13,900원~19,800원 (딸기 17,900원 · 두바이 딸기 19,800원)",
+   "oneliner": "쫀득한 모찌로 감싼 무밀가루 치즈케이크, 성수 팝업",
+   "mentions": 10,
+   "taste": "얇은 모찌로 크림치즈 필링을 감싸 쫀득하고, 통밀 크래커 시트 위에 생과일이 올라가요. 딸기·딸기초코크림·바나나·만다린·생초코·두바이 딸기 등이 있어요.",
+   "flavor_tags": [
+    "쫀득",
+    "크리미",
+    "상큼"
+   ],
+   "sweetness": 3,
+   "tip": "하루 한정 수량이라 인기 맛은 오후에 품절돼요. 카페 파벤점은 1인 1음료 주문이 필수예요. 공식 홈페이지 기준 팝업은 2027-02-28까지(일부 정리 글은 12/31까지로 표기)예요.",
+   "also_at": [
+    {
+     "where": "카페 파벤 성수 (성동구 성수이로 65 1층)",
+     "kind": "매장",
+     "period": "2026-11-18~2027-02-28",
+     "note": "매장 취식 가능 · 1인 1음료 주문 필수 · 케이크 12:00부터"
+    }
+   ],
+   "branches": [],
+   "source": "https://doredore.co.kr/ko",
+   "reviews": [
+    {
+     "title": "도레도레 공식 홈페이지 — 성수 팝업 안내",
+     "link": "https://doredore.co.kr/ko"
+    },
+    {
+     "title": "성수 도레도레 서울모찌치즈케이크 팝업 위치 2곳·가격·메뉴 정리",
+     "link": "https://memo3371.tistory.com/2"
+    }
+   ]
+  },
+  {
+   "id": "s-umemeko",
+   "category": "hotplace",
+   "area": "성수",
+   "brand": "응메네코 × 캣앤에프 (CAT&F)",
+   "dessert_type": "소금빵",
+   "name": "응메네코 소금빵 (강원옥수수소금빵)",
+   "start": "2026-11-27",
+   "end": "2026-12-25",
+   "location": "캣앤에프 성수본점 1층 (성동구 연무장길 29-9)",
+   "price": "빵 3,800원~4,500원 (일부 확인)",
+   "oneliner": "고양이 캐릭터 응메네코의 한국 첫 팝업, 소금빵과 굿즈 18종",
+   "mentions": 7,
+   "taste": "강원 찰옥수수를 넣은 옥수수 소금빵이 대표 메뉴예요. 소금빵에 생크림을 찍어 먹는 '찍먹소금빵'과 붕냥이빵, 냥냥이찰빵도 있어요.",
+   "flavor_tags": [
+    "바삭",
+    "짭짤",
+    "고소",
+    "단짠"
+   ],
+   "sweetness": 2,
+   "tip": "예약 없이 자율입장, 12/25까지 매일 10:00~20:00(음료 라스트오더 19:30)이에요. 구매 금액에 따라 한국 한정 미니 포스터·캔뱃지 등 특전을 줘요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.ilovecharacter.com/news/newsview.php?ncode=1065609146256541",
+   "reviews": [
+    {
+     "title": "아이러브캐릭터 — JBK콘텐츠, 소금빵과 찾아온 <응메네코> 첫 팝업",
+     "link": "https://www.ilovecharacter.com/news/newsview.php?ncode=1065609146256541"
+    },
+    {
+     "title": "성수 응메네코 베이커리 팝업 기간·위치·굿즈 가격·특전 총정리",
+     "link": "https://memo3371.tistory.com/10"
+    }
+   ]
+  },
+  {
+   "id": "s-smore",
+   "category": "hotplace",
+   "area": "성수",
+   "brand": "스모어 오갓멜로 (S'MORE Ohgodmallow)",
+   "dessert_type": "마시멜로",
+   "name": "스모어 오갓멜로 크리스피 11P",
+   "start": "2026-11-29",
+   "end": "2026-12-31",
+   "location": "성수 팝업 (성동구 연무장길 73)",
+   "price": null,
+   "oneliner": "겉바속쫀 마시멜로 디저트, 성수 첫 팝업",
+   "mentions": 6,
+   "taste": "겉은 바삭하고 속은 쫀득한 마시멜로 디저트예요. 팝업 시식존에서 직접 맛볼 수 있어요.",
+   "flavor_tags": [
+    "바삭",
+    "쫀득",
+    "달콤"
+   ],
+   "sweetness": 4,
+   "tip": "5팩 사면 1팩, 10팩 사면 3팩을 더 줘요. 3.33초 타이머·주사위 게임 이벤트도 있어요. 종료일은 공지에 따라 바뀔 수 있어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://popply.co.kr/popup/6933",
+   "reviews": [
+    {
+     "title": "팝플리 — 스모어 오갓멜로 팝업",
+     "link": "https://popply.co.kr/popup/6933"
+    },
+    {
+     "title": "구함 — 스모어 오갓멜로 팝업 (성수)",
+     "link": "https://guham.co.kr/guide/spot/16cf1562/"
+    }
+   ]
+  },
+  {
+   "id": "s-cueren-hotchoc",
+   "category": "hotplace",
+   "area": "성수",
+   "brand": "카페씨떼 @ 쿠에른 더 빌리지",
+   "dessert_type": "핫초콜릿",
+   "name": "홀리데이 핫초콜릿",
+   "start": "2026-12-01",
+   "end": "2027-01-17",
+   "location": "쿠에른 더 빌리지 (성동구 성수이로 71)",
+   "price": "10,000원",
+   "oneliner": "진저브레드 쿠키와 마시멜로를 올린 겨울 한정 핫초콜릿",
+   "mentions": 7,
+   "taste": "진한 핫초콜릿에 마시멜로와 진저브레드 쿠키를 올린 겨울 한정 메뉴예요. 테라스에는 크리스마스 트리 마을과 폴라베어가 있어요.",
+   "flavor_tags": [
+    "진한",
+    "달콤",
+    "크리미"
+   ],
+   "sweetness": 4,
+   "tip": "라스트 오더는 21:30이고 카페 이용 시 1인 1메뉴 주문이 원칙이에요. 12/25까지 성수 스토어 구매 고객에게 핫초콜릿 음료 티켓을 선착순 증정해요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.etoday.co.kr/news/view/2655886",
+   "reviews": [
+    {
+     "title": "이투데이 — 성수 쿠에른 더 빌리지, 내년 1월 17일까지 '홀리데이 팝업' 운영",
+     "link": "https://www.etoday.co.kr/news/view/2655886"
+    },
+    {
+     "title": "성수 쿠에른 더 빌리지 홀리데이 팝업 — 카페씨떼 핫초콜릿 바 총정리",
+     "link": "https://memo3371.tistory.com/27"
+    }
+   ]
+  },
+  {
+   "id": "y-rufruf",
+   "category": "hotplace",
+   "area": "연남",
+   "brand": "러프러프 (RUFRUF)",
+   "dessert_type": "치즈케이크",
+   "name": "딸기 크럼블 치즈케이크",
+   "start": null,
+   "end": null,
+   "location": "러프러프 베이크샵 연남 (마포구 성미산로23길 20 1·2층)",
+   "price": "빵 4,200원~8,500원 · 크리스마스 딸기크럼블 치즈케이크 2호 56,000원",
+   "oneliner": "경의선숲길 앞 2층 베이커리 카페, 크럼블 치즈케이크",
+   "mentions": 9,
+   "taste": "크럼블을 얹은 꾸덕한 치즈케이크가 시그니처예요. 딸기 크럼블, 말차 피스타치오 치즈케이크, 옥수수 크럼블과 소금빵·바게트도 팔아요.",
+   "flavor_tags": [
+    "꾸덕",
+    "크리미",
+    "달콤",
+    "바삭"
+   ],
+   "sweetness": 4,
+   "tip": "2층 창가석은 경의선숲길 뷰 명당이라 11시 오픈 직후나 평일에 가야 여유로워요. 크리스마스 딸기크럼블 치즈케이크는 12/22 예약 오픈, 12/23~25 픽업이에요.",
+   "also_at": [
+    {
+     "where": "팝가 스위트 크리스마스 예약",
+     "kind": "온라인",
+     "period": "2026-12-22~2026-12-25",
+     "note": "크리스마스 딸기크럼블 치즈케이크 2호 56,000원 · 12/22 예약 오픈, 12/23~25 픽업"
+    }
+   ],
+   "branches": [],
+   "source": "https://hotplekorea.com/ko/place/rufruf-bakeshop-yeonnam/",
+   "reviews": [
+    {
+     "title": "핫플코리아 — 러프러프 베이크샵 연남",
+     "link": "https://hotplekorea.com/ko/place/rufruf-bakeshop-yeonnam/"
+    },
+    {
+     "title": "팝가 — 2026 크리스마스 케이크 예약 추천 (러프러프·치플레 등)",
+     "link": "https://popga.co.kr/content/magazine/684"
+    }
+   ]
+  },
+  {
+   "id": "y-chifle",
+   "category": "hotplace",
+   "area": "연남",
+   "brand": "치플레",
+   "dessert_type": "치즈케이크",
+   "name": "수플레 치즈케이크",
+   "start": null,
+   "end": null,
+   "location": "치플레 연남본점 (마포구 동교로 262-9 1층)",
+   "price": "수플레치즈케이크 4개입 19,900원 · 8개입 38,000원",
+   "oneliner": "오픈 3시간 만에 솔드아웃되는 수플레 치즈케이크",
+   "mentions": 9,
+   "taste": "바닐라빈과 진한 치즈의 '치플레', 윗면 슈가 코팅이 바삭한 '브륄레', 발로나 다크 초콜릿 '쇼콜레', 머랭과 딸기잼 '네띠레' 4가지 맛이에요.",
+   "flavor_tags": [
+    "폭신",
+    "크리미",
+    "달콤",
+    "진한"
+   ],
+   "sweetness": 3,
+   "tip": "매일 한정 수량이라 오픈 직후 가는 게 좋아요. 연말세트(4개입 33,100원·8개입 49,400원)는 12/30까지 예약, 12/31까지 픽업이에요.",
+   "also_at": [
+    {
+     "where": "팝가(Popga) 스위트 크리스마스",
+     "kind": "온라인",
+     "period": "2026-12-07~2026-12-31",
+     "note": "연말세트 예약 12/30까지 · 픽업 12/14~31"
+    }
+   ],
+   "branches": [],
+   "source": "https://popga.co.kr/content/magazine/684",
+   "reviews": [
+    {
+     "title": "팝가 — 2026 크리스마스 케이크 예약 추천 (치플레)",
+     "link": "https://popga.co.kr/content/magazine/684"
+    },
+    {
+     "title": "팝가 — 서울 크리스마스 케이크 예약 2026 (치플레 연남)",
+     "link": "https://popga.co.kr/content/magazine/666"
+    }
+   ]
+  },
+  {
+   "id": "y-monedonut",
+   "category": "hotplace",
+   "area": "연남",
+   "brand": "모네도넛 (Mone Donut)",
+   "dessert_type": "도넛",
+   "name": "카다멈 생도넛",
+   "start": null,
+   "end": null,
+   "location": "모네도넛 연남 (마포구 성미산로29안길 6-3 1층)",
+   "price": null,
+   "oneliner": "팝업마다 완판된 일본식 생도넛의 첫 정식 매장",
+   "mentions": 8,
+   "taste": "폭신한 일본식 생도넛(나마도넛)이에요. 플레인, 카다멈 도넛, 견과류·절인 과일이 든 슈톨렌 아이스크림 도넛, 핫초코에 찍어 먹는 도넛이 있어요.",
+   "flavor_tags": [
+    "폭신",
+    "달콤",
+    "부드러움"
+   ],
+   "sweetness": 3,
+   "tip": "수~일 12:00~18:00 운영(월·화 휴무). 오픈 시간에 웨이팅이 있고, 아직 네이버 지도에 없어 주소로 찾아야 해요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://hotplekorea.com/ko/place/mone-donut-yeonnam/",
+   "reviews": [
+    {
+     "title": "핫플코리아 — 모네도넛 연남",
+     "link": "https://hotplekorea.com/ko/place/mone-donut-yeonnam/"
+    }
+   ]
+  },
+  {
+   "id": "y-mellem",
+   "category": "hotplace",
+   "area": "연남",
+   "brand": "멜렘 (Mellem)",
+   "dessert_type": "치즈케이크",
+   "name": "밤치즈케이크",
+   "start": null,
+   "end": null,
+   "location": "멜렘 (마포구 동교로51길 13 1·2층)",
+   "price": "샌드위치 13,500원 · 아메리카노 5,500원 (케이크 가격 확인 필요)",
+   "oneliner": "연남 끝자락, 샌드위치와 케이크를 내는 작은 카페",
+   "mentions": 6,
+   "taste": "빅토리아 케이크, 찰리 케이크, 밤치즈케이크, 쑥절미 케이크 등이 있어요. 샌드위치는 라구파니니, 그릴드 치즈, 사워도우 잠봉뵈르(각 13,500원)예요.",
+   "flavor_tags": [
+    "부드러움",
+    "달콤",
+    "고소"
+   ],
+   "sweetness": 3,
+   "tip": "수~일 08:00~19:00, 월·화 휴무예요. 홍대입구역 3번 출구에서 도보 약 13분, 반려동물 동반이 가능해요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://hotplekorea.com/ko/place/mellem-yeonnam/",
+   "reviews": [
+    {
+     "title": "핫플코리아 — 멜렘 (홍대·연남)",
+     "link": "https://hotplekorea.com/ko/place/mellem-yeonnam/"
+    }
+   ]
+  },
+  {
+   "id": "y-tomis",
+   "category": "hotplace",
+   "area": "연남",
+   "brand": "토미즈 베이커리 (Tomi's Bakery)",
+   "dessert_type": "빵",
+   "name": "옥수수빵 · 우유식빵",
+   "start": null,
+   "end": null,
+   "location": "토미즈 베이커리 (마포구 성미산로15길 68 1층)",
+   "price": "바게트 3,000원 ~ 깜파뉴 4,500원",
+   "oneliner": "8년 만에 연남동으로 돌아온 동네 빵집",
+   "mentions": 7,
+   "taste": "우유식빵, 깜빠뉴, 바게트, 콘 브레드, 무화과 깜파뉴처럼 담백하게 먹기 좋은 빵이에요. 방문 후기에서 옥수수빵과 오렌지빵이 자주 꼽혀요.",
+   "flavor_tags": [
+    "고소",
+    "부드러움",
+    "촉촉"
+   ],
+   "sweetness": 2,
+   "tip": "일·수·목·금·토 11:00~18:00, 월·화 휴무예요. 오전에 가야 빵 종류가 많아요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://fri13th.com/archives/29689/tomis-bakery-newly-reopened-in-yeonnam-dong",
+   "reviews": [
+    {
+     "title": "연남동에서 새로 오픈한 토미즈 베이커리",
+     "link": "https://fri13th.com/archives/29689/tomis-bakery-newly-reopened-in-yeonnam-dong"
+    },
+    {
+     "title": "뽈레 — 토미즈 베이커리 (연남동)",
+     "link": "https://polle.com/place/2tHI2B/%ED%86%A0%EB%AF%B8%EC%A6%88%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC"
+    }
+   ]
+  },
+  {
+   "id": "t-cu-pistachio",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "CU",
+   "dessert_type": "머랭롤",
+   "name": "피스타치오 머랭롤",
+   "start": "2026-12-17",
+   "end": null,
+   "location": "전국 CU 매장",
+   "price": "4,900원",
+   "oneliner": "SNS에서 뜬 머랭롤, 편의점 업계 최초 출시",
+   "mentions": 10,
+   "taste": "달걀흰자로 만든 얇고 바삭한 머랭 시트에 고소하고 진한 피스타치오 크림과 바삭한 카다이프를 넣어 말았어요.",
+   "flavor_tags": [
+    "바삭",
+    "고소",
+    "크리미",
+    "달콤"
+   ],
+   "sweetness": 3,
+   "tip": "12/17 피스타치오에 이어 라즈베리요거트 머랭롤(4,900원)이 이달 말 순차 출시돼요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.bgf.co.kr/bgflive/view/?categoryId=1&id=2130",
+   "reviews": [
+    {
+     "title": "BGF Live — CU, 업계 최초 '머랭롤' 디저트 출시",
+     "link": "https://www.bgf.co.kr/bgflive/view/?categoryId=1&id=2130"
+    },
+    {
+     "title": "뉴스핌 — CU, SNS 인기 디저트 '머랭롤' 업계 최초 출시",
+     "link": "https://www.newspim.com/news/view/20261213000085"
+    }
+   ]
+  },
+  {
+   "id": "t-cu-raspberry",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "CU",
+   "dessert_type": "머랭롤",
+   "name": "라즈베리요거트 머랭롤",
+   "start": null,
+   "end": null,
+   "location": "전국 CU 매장",
+   "price": "4,900원",
+   "oneliner": "새콤달콤한 요거트 크림+라즈베리잼 머랭롤",
+   "mentions": 8,
+   "taste": "파삭 부서지는 머랭 시트 속에 상큼한 요거트 크림과 달콤한 라즈베리잼을 채워 넣었어요.",
+   "flavor_tags": [
+    "바삭",
+    "상큼",
+    "크리미",
+    "달콤"
+   ],
+   "sweetness": 3,
+   "tip": "12/17 피스타치오 머랭롤에 이어 이달 말까지 순차 출시예요. 일부 매체는 12/23 출시로 전해요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.bgf.co.kr/bgflive/view/?categoryId=1&id=2130",
+   "reviews": [
+    {
+     "title": "BGF Live — CU, 업계 최초 '머랭롤' 디저트 출시",
+     "link": "https://www.bgf.co.kr/bgflive/view/?categoryId=1&id=2130"
+    },
+    {
+     "title": "머니투데이 — 넥스트 한정선? SNS 뜨자마자 나왔다…CU, 머랭롤 출시",
+     "link": "https://www.mt.co.kr/living/2026/12/13/2026121309410013288"
+    }
+   ]
+  },
+  {
+   "id": "t-7eleven-meringue",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "세븐일레븐",
+   "dessert_type": "머랭롤",
+   "name": "딸기머랭롤",
+   "start": "2026-12-22",
+   "end": null,
+   "location": "전국 세븐일레븐 매장 (일부 점포 선판매)",
+   "price": "4,900원",
+   "oneliner": "12/22 밤 일부 점포 선판매, 12/30 정식 발매",
+   "mentions": 8,
+   "taste": "겉은 바삭하고 속은 마시멜로처럼 폭신·쫀득한 머랭 시트에 달콤한 크림과 딸기잼(16.91%)이 들어 있어요. 100g·285kcal.",
+   "flavor_tags": [
+    "바삭",
+    "쫀득",
+    "달콤",
+    "과일향"
+   ],
+   "sweetness": 4,
+   "tip": "선판매는 12/22 밤부터 일부 점포에 한정 수량 입고, 정식 판매는 12/30이에요. 0~10℃ 냉장 스위트 코너의 빨간 박스를 찾으세요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.k-trendtimes.com/articles/261217-enud",
+   "reviews": [
+    {
+     "title": "K-TREND TIMES — 韓国セブンに「いちごメレンゲロール」登場",
+     "link": "https://www.k-trendtimes.com/articles/261217-enud"
+    }
+   ]
+  },
+  {
+   "id": "t-7eleven-chocopie",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "세븐일레븐",
+   "dessert_type": "생초코파이",
+   "name": "생초코파이 스트로베리",
+   "start": "2026-12-13",
+   "end": null,
+   "location": "전국 세븐일레븐 매장",
+   "price": "4,000원대",
+   "oneliner": "150만개 팔린 생초코파이의 겨울 한정판, 60만개 한정",
+   "mentions": 8,
+   "taste": "바삭한 화이트 초콜릿 토핑에 딸기 과즙 4.5%(생물 환산)가 든 딸기 크림을 곁들인 냉장 생초코파이예요.",
+   "flavor_tags": [
+    "달콤",
+    "과일향",
+    "부드러움"
+   ],
+   "sweetness": 4,
+   "tip": "60만 개 한정 판매예요. 12/14~31 글로벌 디저트 7종을 2개 이상 사면 20% 할인해요.",
+   "also_at": [
+    {
+     "where": "세븐일레븐 글로벌 디저트 7종 (오하요 브륄레 밀크 등)",
+     "kind": "편의점",
+     "period": "2026-12-14~2026-12-31",
+     "note": "2개 이상 구매 시 20% 할인"
+    }
+   ],
+   "branches": [],
+   "source": "https://www.newspim.com/news/view/20261213000081",
+   "reviews": [
+    {
+     "title": "뉴스핌 — 세븐일레븐, 연말 맞이 글로벌 디저트 7종 20% 할인",
+     "link": "https://ir.newspim.com/news/view/20261213000081"
+    },
+    {
+     "title": "이투데이 — 세븐일레븐, 연말 할인전 돌입 (생 초코파이 스트로베리 60만개)",
+     "link": "https://www.etoday.co.kr/news/view/2660148"
+    }
+   ]
+  },
+  {
+   "id": "t-emart24-cookie",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "이마트24",
+   "dessert_type": "쫀득쿠키",
+   "name": "요거딸기 쫀득쿠키",
+   "start": "2026-12-18",
+   "end": null,
+   "location": "전국 이마트24 매장",
+   "price": "3,300원",
+   "oneliner": "두바이 스타일 쫀득쿠키를 딸기·요거트 맛으로",
+   "mentions": 8,
+   "taste": "수제 마시멜로우를 28% 넣어 쫀득한 식감을 살리고, 딸기 스프레드와 요거트를 더해 달콤하면서도 산뜻해요.",
+   "flavor_tags": [
+    "쫀득",
+    "달콤",
+    "꾸덕",
+    "과일향"
+   ],
+   "sweetness": 4,
+   "tip": "12/18 출시. 매장별 입고량이 달라요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/",
+   "reviews": [
+    {
+     "title": "신세계그룹 뉴스룸 — 이마트24, 겨울 딸기 디저트 5종 출시",
+     "link": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/"
+    },
+    {
+     "title": "뉴시스 — 두쫀쿠에 딸기·요거트 더해…이마트24, 겨울 디저트 5종 출시",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903048"
+    }
+   ]
+  },
+  {
+   "id": "t-emart24-castella",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "이마트24",
+   "dessert_type": "카스테라",
+   "name": "딸기크림카스테라",
+   "start": "2026-12-11",
+   "end": null,
+   "location": "전국 이마트24 매장",
+   "price": "3,500원",
+   "oneliner": "딸기잼과 딸기크림을 이중으로 샌딩한 카스테라",
+   "mentions": 6,
+   "taste": "부드러운 카스테라에 딸기잼과 딸기크림을 층층이 샌딩해 새콤달콤하고 폭신해요.",
+   "flavor_tags": [
+    "폭신",
+    "달콤",
+    "크리미"
+   ],
+   "sweetness": 4,
+   "tip": "12/11 출시. 같은 시리즈로 화이트브레드딸기크림빵(12/12, 2,600원)과 딸기생초코파이(12/25, 2,700원)도 나와요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/",
+   "reviews": [
+    {
+     "title": "신세계그룹 뉴스룸 — 이마트24, 겨울 딸기 디저트 5종 출시",
+     "link": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/"
+    }
+   ]
+  },
+  {
+   "id": "t-emart24-cone",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "이마트24",
+   "dessert_type": "아이스크림",
+   "name": "딸기솔티밀크콘",
+   "start": "2026-12-18",
+   "end": null,
+   "location": "전국 이마트24 매장",
+   "price": "2,500원",
+   "oneliner": "딸기 달콤함에 솔티 밀크 짭짤함을 더한 콘 아이스크림",
+   "mentions": 6,
+   "taste": "딸기 맛 아이스크림에 우유의 짭짤한 풍미를 더한 단짠 조합이에요.",
+   "flavor_tags": [
+    "단짠",
+    "달콤",
+    "짭짤",
+    "크리미"
+   ],
+   "sweetness": 3,
+   "tip": "12/18 출시, 아이스크림 코너에서 찾으세요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/",
+   "reviews": [
+    {
+     "title": "신세계그룹 뉴스룸 — 이마트24, 겨울 딸기 디저트 5종 출시",
+     "link": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/"
+    }
+   ]
+  },
+  {
+   "id": "t-gs25-sandwich",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "GS25",
+   "dessert_type": "샌드위치",
+   "name": "복심이 딸기샌드위치",
+   "start": "2026-12-08",
+   "end": null,
+   "location": "전국 GS25 매장",
+   "price": "3,900원",
+   "oneliner": "우유 크림 사이 생딸기, 복심이 띠부씰 랜덤 동봉",
+   "mentions": 9,
+   "taste": "달콤한 우유 크림 사이에 제철 생딸기가 들어가요. 카카오프렌즈 신규 캐릭터 '복심이' 띠부씰 50종 중 1종이 무작위로 들어 있어요.",
+   "flavor_tags": [
+    "달콤",
+    "상큼",
+    "크리미",
+    "부드러움"
+   ],
+   "sweetness": 3,
+   "tip": "출시일은 보도에 따라 12/8~9로 엇갈려요. 2015년부터 이어온 GS25 겨울 딸기샌드위치 시리즈예요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.businesspost.co.kr/BP?command=article_view&num=453918",
+   "reviews": [
+    {
+     "title": "비즈니스포스트 — GS25 '딸기 디저트 페스티벌' 신제품 6종 출시",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453918"
+    },
+    {
+     "title": "연합뉴스 — GS25, 겨울 제철 '딸기 디저트' 6종 순차 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261208030000030"
+    }
+   ]
+  },
+  {
+   "id": "t-gs25-bar",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "GS25 × 로로멜로",
+   "dessert_type": "꾸덕바",
+   "name": "로로멜로 딸기꾸덕바",
+   "start": "2026-12-09",
+   "end": null,
+   "location": "전국 GS25 매장",
+   "price": "3,300원 (12월 말까지 1+1)",
+   "oneliner": "딸기 조각이 든 쫀득 아이스크림에 바삭한 딸기 코팅",
+   "mentions": 7,
+   "taste": "딸기 다이스를 넣은 아이스크림에 딸기 코팅을 입혀 속은 쫀득하고 겉은 바삭해요.",
+   "flavor_tags": [
+    "쫀득",
+    "바삭",
+    "달콤",
+    "과일향"
+   ],
+   "sweetness": 4,
+   "tip": "12월 말까지 1+1 행사를 해요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.etnews.com/20261208000139",
+   "reviews": [
+    {
+     "title": "전자신문 — GS25, 제철 딸기 활용 디저트 총출동",
+     "link": "https://www.etnews.com/20261208000139"
+    },
+    {
+     "title": "뉴시스 — 딸기 가득 샌드위치부터 타르트까지…GS25, 겨울 디저트 수요 잡는다",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899576"
+    }
+   ]
+  },
+  {
+   "id": "t-gs25-chapssal",
+   "category": "trend",
+   "area": "편의점",
+   "brand": "GS25 × 한정선 × 로로멜로",
+   "dessert_type": "찹쌀떡",
+   "name": "한정선 요거트 찹쌀떡",
+   "start": "2026-09-03",
+   "end": null,
+   "location": "전국 GS25 매장",
+   "price": "3,900원",
+   "oneliner": "성수동 한정선 요거트 찹쌀떡을 편의점 냉동 디저트로",
+   "mentions": 8,
+   "taste": "쫀득한 찹쌀떡 피 안에 상큼한 요거트 크림이 가득 들어 있어요. 냉동 상태에서는 젤라또 같은 식감, 해동하면 찹쌀떡 식감이 살아나요.",
+   "flavor_tags": [
+    "쫀득",
+    "상큼",
+    "크리미"
+   ],
+   "sweetness": 3,
+   "tip": "실온에서 약 5분 해동해 먹는 걸 추천해요. 출시 한 달 만에 60만 개가 팔렸고 지금도 재고가 빨리 떨어져요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.newswire.co.kr/newsRead.php?no=1041771",
+   "reviews": [
+    {
+     "title": "뉴스와이어 — GS25, 로로멜로와 '한정선 요거트 찹쌀떡' 출시",
+     "link": "https://www.newswire.co.kr/newsRead.php?no=1041771"
+    },
+    {
+     "title": "1코노미뉴스 — 3900원으로 즐기는 한정선…GS25 요거트 찹쌀떡 맛은",
+     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52065"
+    }
+   ]
+  },
+  {
+   "id": "t-hollys",
+   "category": "trend",
+   "area": "카페",
+   "brand": "할리스 (HOLLYS)",
+   "dessert_type": "케이크",
+   "name": "생딸기 생크림 케이크",
+   "start": "2026-12-01",
+   "end": null,
+   "location": "전국 할리스 매장",
+   "price": "6,700원 (홀케이크 22,000원~38,000원)",
+   "oneliner": "Strawberry in Snow 콘셉트 생딸기 시즌 메뉴 8종",
+   "mentions": 8,
+   "taste": "부드러운 생크림에 신선한 생딸기를 올린 조각 케이크예요. 생딸기 프로마쥬(7,900원), 딸기숲 생크림(38,000원), 생딸기 주스(7,200원) 등이 함께 나와요.",
+   "flavor_tags": [
+    "달콤",
+    "상큼",
+    "크리미",
+    "부드러움"
+   ],
+   "sweetness": 3,
+   "tip": "생딸기 레드벨벳·초코 홀케이크는 할리스 앱 '홀케이크 예약하기'로만 주문할 수 있어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.mk.co.kr/news/business/12222572",
+   "reviews": [
+    {
+     "title": "매일경제 — 할리스, 생딸기 올린 시즌 메뉴 8종 선보여",
+     "link": "https://www.mk.co.kr/news/business/12222572"
+    },
+    {
+     "title": "위키트리 — 생딸기 주스부터 딸기숲 생크림 케이크까지…할리스 연말 딸기 라인업",
+     "link": "https://www.wikitree.co.kr/articles/1179299"
+    }
+   ]
+  },
+  {
+   "id": "t-paulbasset-cake",
+   "category": "trend",
+   "area": "카페",
+   "brand": "폴 바셋 (PAUL BASSETT)",
+   "dessert_type": "케이크",
+   "name": "화이트 생딸기 케이크",
+   "start": "2026-12-10",
+   "end": null,
+   "location": "전국 폴 바셋 매장",
+   "price": "8,900원",
+   "oneliner": "설향 딸기 콩포트와 생딸기를 넣은 생크림 케이크",
+   "mentions": 8,
+   "taste": "딸기 콩포트를 넣은 생크림 케이크에 생딸기를 올렸어요. 생딸기 치즈 케이크와 설향 생딸기 토핑 아이스크림(5,900원), 설향 생 딸기주스(8,300원)도 함께 나와요.",
+   "flavor_tags": [
+    "상큼",
+    "달콤",
+    "크리미",
+    "부드러움"
+   ],
+   "sweetness": 3,
+   "tip": "생딸기가 들어가는 케이크·아이스크림·주스 3종은 12/10부터 판매해요. 매장별 입고가 달라요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.hankyung.com/article/202611197347g",
+   "reviews": [
+    {
+     "title": "한국경제 — 찬바람 불면 딸기가 진리…폴바셋 설향 딸기 8종 내놔",
+     "link": "https://www.hankyung.com/article/202611197347g"
+    },
+    {
+     "title": "현대백화점 쇼핑뉴스 — 폴바셋 겨울 딸기 시즌 메뉴 출시 (가격)",
+     "link": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00141000&evntCrdCd=E4102612520412"
+    }
+   ]
+  },
+  {
+   "id": "t-paulbasset-icecream",
+   "category": "trend",
+   "area": "카페",
+   "brand": "폴 바셋 (PAUL BASSETT)",
+   "dessert_type": "아이스크림",
+   "name": "설향 생딸기 토핑 아이스크림",
+   "start": "2026-12-10",
+   "end": null,
+   "location": "전국 폴 바셋 매장",
+   "price": "5,900원",
+   "oneliner": "상하목장 원유 아이스크림에 초콜릿·딸기청·생딸기 토핑",
+   "mentions": 6,
+   "taste": "설향 딸기 아이스크림에 초콜릿, 딸기청, 생딸기를 얹었어요. 상하목장 원유의 진한 우유 맛이 먼저 느껴져요.",
+   "flavor_tags": [
+    "달콤",
+    "크리미",
+    "상큼",
+    "과일향"
+   ],
+   "sweetness": 4,
+   "tip": "12/10 출시. 설향 딸기 아이스크림 라떼(7,900원~8,700원)와 생딸기주스(8,300원)도 같은 날 나왔어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.hankyung.com/article/202611197347g",
+   "reviews": [
+    {
+     "title": "한국경제 — 찬바람 불면 딸기가 진리…폴바셋 설향 딸기 8종 내놔",
+     "link": "https://www.hankyung.com/article/202611197347g"
+    }
+   ]
+  },
+  {
+   "id": "t-ava-meringue",
+   "category": "trend",
+   "area": "카페",
+   "brand": "아바 (AVA)",
+   "dessert_type": "머랭롤",
+   "name": "AVA 머랭롤",
+   "start": "2026-12-18",
+   "end": "2027-01-03",
+   "location": "현대백화점 무역센터점",
+   "price": "1만 원대 (조각)",
+   "oneliner": "성수동 디저트 브랜드 AVA의 머랭롤 팝업",
+   "mentions": 8,
+   "taste": "머랭 시트에 크림을 채운 머랭롤이에요. 아바는 성수동에서 피스타치오·카다이프 계열 두쫀쿠와 초콜릿으로 알려진 브랜드예요.",
+   "flavor_tags": [
+    "바삭",
+    "달콤",
+    "크리미"
+   ],
+   "sweetness": 4,
+   "tip": "12/18~2027-01-03 현대백화점 무역센터점에서 열려요. 조각 1만 원대예요.",
+   "also_at": [
+    {
+     "where": "아바 (AVA) 성수 매장",
+     "kind": "매장",
+     "period": null,
+     "note": "성동구 아차산로 15-8 · 두쫀쿠·초콜릿·모찌"
+    }
+   ],
+   "branches": [],
+   "source": "https://www.mk.co.kr/news/business/12232837",
+   "reviews": [
+    {
+     "title": "매일경제 — 한 조각에 만원이 넘는데…편의점이 뛰어든 '머랭롤'",
+     "link": "https://www.mk.co.kr/news/business/12232837"
+    },
+    {
+     "title": "한국일보 — '넥스트 두쫀쿠·한정선' 주인공은 '머랭롤'",
+     "link": "https://www.hankookilbo.com/news/article/A2026121215360005992"
+    }
+   ]
+  }
+ ]
+}
