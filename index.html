@@ -6,6 +6,12 @@
 <meta name="theme-color" content="#fff7f2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>디저트 레이더</title>
+<meta property="og:title" content="디저트 레이더">
+<meta property="og:description" content="여의도·성수·연남·부천·인천 요즘 핫한 디저트·팝업과 편의점·카페 신상을 한눈에">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kimkistro-lab.github.io/dessert-radar/">
+<meta property="og:image" content="https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&amp;idx=3&amp;simg=2026121715431106587037600e7ec72208661207.jpg&amp;nmt=30">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root{
@@ -87,11 +93,11 @@
   .more.dim{color:var(--sub);font-weight:600}
   .empty{text-align:center;color:var(--sub);padding:60px 20px;font-size:14px;line-height:1.6}
 
-  nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(4,1fr);
+  nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(6,1fr);
     background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);
-    border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
-  nav button{border:0;background:none;color:var(--sub);font:inherit;font-size:11.5px;font-weight:600;
-    display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;cursor:pointer;position:relative}
+    border-top:1px solid var(--line);padding:6px 2px calc(6px + env(safe-area-inset-bottom))}
+  nav button{border:0;background:none;color:var(--sub);font:inherit;font-size:10.5px;font-weight:600;letter-spacing:-.3px;white-space:nowrap;
+    display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;cursor:pointer;position:relative}
   nav .ic{font-size:21px;line-height:1;filter:grayscale(1);opacity:.6}
   nav button.on{color:var(--ink)} nav button.on .ic{filter:none;opacity:1}
   .dot{position:absolute;top:2px;left:calc(50% + 8px);min-width:16px;height:16px;border-radius:8px;background:var(--accent);color:#fff;font-size:10px;display:grid;place-items:center;padding:0 4px}
@@ -107,7 +113,7 @@
   main,header{max-width:640px;margin-inline:auto}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 12px}
   .sheet.show{transform:none}
-  .hero{margin:0 -18px 14px;aspect-ratio:4/3;border-radius:0}
+  .hero{margin:0 -18px 14px;aspect-ratio:auto;height:220px;max-height:220px;border-radius:0}
   .picks{margin-top:10px;font-size:13px;font-weight:600;color:var(--accent)}
   .picks a{text-decoration:none}
   .grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 12px}
@@ -158,10 +164,12 @@
 <main id="list"></main>
 
 <nav id="tabs">
-  <button data-tab="hyundai"><span class="ic">🏬</span>더현대 팝업</button>
-  <button data-tab="hotplace"><span class="ic">📍</span>성수·연남</button>
-  <button data-tab="trend"><span class="ic">🍰</span>요즘 신상</button>
-  <button data-tab="fav"><span class="ic">💗</span>찜한 곳<span class="dot" id="favDot" hidden></span></button>
+  <button data-tab="yeouido"><span class="ic">🏬</span>여의도</button>
+  <button data-tab="seongsu"><span class="ic">🌿</span>성수</button>
+  <button data-tab="yeonnam"><span class="ic">☕</span>연남</button>
+  <button data-tab="incheon_bucheon"><span class="ic">🏙️</span>부천·인천</button>
+  <button data-tab="trend"><span class="ic">🍰</span>신상</button>
+  <button data-tab="fav"><span class="ic">💗</span>찜<span class="dot" id="favDot" hidden></span></button>
 </nav>
 
 <div class="dim-bg" id="dim"></div>
@@ -171,12 +179,14 @@
 <script>
 const FAV_KEY = "dessert-radar-favs-v1", TAB_KEY = "dessert-radar-tab";
 const BASE_CHIPS = {
-  hyundai: ["전체", "인플루언서 픽", "진행중", "오픈 예정", "곧 종료"],
-  hotplace: ["전체", "인플루언서 픽", "성수", "연남", "다른 곳도 있음"],
-  trend: ["전체", "인플루언서 픽", "편의점", "카페"],
+  yeouido: ["전체", "더현대", "IFC몰", "여의도 카페", "진행중", "곧 종료"],
+  seongsu: ["전체", "진행중", "곧 종료", "인플루언서 픽"],
+  yeonnam: ["전체", "진행중", "곧 종료", "인플루언서 픽"],
+  incheon_bucheon: ["전체", "부천", "인천"],
+  trend: ["전체", "편의점", "프랜차이즈", "진행중", "곧 종료"],
   fav: ["전체", "진행중", "종료됨"],
 };
-const state = { items: [], trends: [], influencers: [], tab: "hyundai", chip: "전체", q: "", favs: {}, open: null };
+const state = { items: [], trends: [], influencers: [], tab: "yeouido", chip: "전체", q: "", favs: {}, open: null };
 
 // ---------- 저장소
 const store = {
@@ -230,7 +240,7 @@ function placeholder(it){
     + `<text x="200" y="168" font-family="Pretendard,sans-serif" font-size="44" font-weight="800" fill="${fg}" text-anchor="middle">${esc(label)}</text></svg>`;
   return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
 }
-const photoSrc = it => (it.photo && it.photo.url) || placeholder(it);
+const photoSrc = it => (it.photo && it.photo.url) || it.image || placeholder(it);
 const img = (it, src, cls = "") => `<img class="${cls}" src="${esc(src || photoSrc(it))}" alt="${esc(it.name || "")}" loading="lazy" data-ph="${esc(it.id || "")}" referrerpolicy="no-referrer">`;
 document.addEventListener("error", e => {
   const t = e.target;
@@ -241,7 +251,7 @@ const byId = id => state.items.find(i => i.id === id) || state.favs[id];
 
 // ---------- 목록
 function typeChips(tab){
-  if (tab !== "hotplace" && tab !== "trend") return [];
+  if (!["seongsu", "yeonnam", "trend"].includes(tab)) return [];
   const cnt = {};
   state.items.filter(i => i.category === tab && i.dessert_type).forEach(i => cnt[i.dessert_type] = (cnt[i.dessert_type] || 0) + 1);
   return Object.entries(cnt).sort((a,b) => b[1] - a[1]).slice(0, 6).map(([t]) => "#" + t);
@@ -456,7 +466,9 @@ $("dim").addEventListener("click", () => closeSheet());
 // ---------- 시작
 (async function init(){
   state.favs = loadFavs();
-  const t = store.get(TAB_KEY); if (t && BASE_CHIPS[t]) state.tab = t;
+  const t = store.get(TAB_KEY);
+  if (t && BASE_CHIPS[t]) state.tab = t;
+  else { state.tab = "yeouido"; store.set(TAB_KEY, "yeouido"); }
   try {
     const res = await fetch(`data.json?v=${Date.now()}`, { cache: "no-store" });
     const data = await res.json();

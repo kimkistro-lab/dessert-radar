@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-18T22:40+09:00",
+ "updated_at": "2026-12-19T08:05+09:00",
  "mode": "live",
  "items": [
   {
    "id": "h-tea-tiramisu",
-   "category": "hyundai",
+   "category": "yeouido",
    "area": "더현대",
    "brand": "TEA라미수",
    "dessert_type": "티라미수",
@@ -42,11 +42,17 @@
      "title": "서울신문 — 이성훈 셰프, 디저트 브랜드 'TEA라미수' 론칭",
      "link": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500260"
     }
-   ]
+   ],
+   "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=3&simg=2026121715431106587037600e7ec72208661207.jpg&nmt=30",
+   "photo": {
+    "url": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=3&simg=2026121715431106587037600e7ec72208661207.jpg&nmt=30",
+    "credit": "비욘드포스트 · TEA라미수",
+    "link": "https://www.donga.com/news/Economy/article/all/20261217/135220303/1"
+   }
   },
   {
    "id": "h-alain-ducasse",
-   "category": "hyundai",
+   "category": "yeouido",
    "area": "더현대",
    "brand": "알랭 뒤카스 쇼콜라 파리",
    "dessert_type": "초콜릿",
@@ -113,11 +119,17 @@
      "title": "뉴스핌 — 알랭 뒤카스 쇼콜라 파리, 연말 맞아 백화점 3사 동시 팝업 운영",
      "link": "https://ir.newspim.com/news/view/20261211000670"
     }
-   ]
+   ],
+   "image": "https://imgprism.ehyundai.com/img2ItemNmPrcTypeInf/imgPath1/202612/05/f88dc9d6-8c72-4921-96c2-1399bb06c375.jpg",
+   "photo": {
+    "url": "https://imgprism.ehyundai.com/img2ItemNmPrcTypeInf/imgPath1/202612/05/f88dc9d6-8c72-4921-96c2-1399bb06c375.jpg",
+    "credit": "더현대 서울",
+    "link": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168"
+   }
   },
   {
    "id": "h-vezzly-popcake",
-   "category": "hyundai",
+   "category": "yeouido",
    "area": "더현대",
    "brand": "베즐리 (VEZZLY)",
    "dessert_type": "케이크",
@@ -147,11 +159,17 @@
      "title": "더현대 서울 베즐리 크리스마스 팝업 메뉴 12종 가격·휴점일 총정리",
      "link": "https://memo3371.tistory.com/11"
     }
-   ]
+   ],
+   "image": "https://www.ehyundai.com/attachfiles/common/b23c2977cff54561a73167d24d10717b.jpg",
+   "photo": {
+    "url": "https://www.ehyundai.com/attachfiles/common/b23c2977cff54561a73167d24d10717b.jpg",
+    "credit": "현대백화점그룹",
+    "link": "https://www.ehyundai.com/newPortal/group/GN/GNN000030_V.do?seq=600"
+   }
   },
   {
    "id": "h-vezzly-cronut",
-   "category": "hyundai",
+   "category": "yeouido",
    "area": "더현대",
    "brand": "베즐리 (VEZZLY)",
    "dessert_type": "크로넛",
@@ -182,11 +200,17 @@
      "title": "연합뉴스 — 현대그린푸드, 더현대 서울에서 베즐리 크리스마스 팝업 스토어",
      "link": "https://www.yna.co.kr/view/PYH20261115024800013"
     }
-   ]
+   ],
+   "image": "https://www.ehyundai.com/attachfiles/ir/403a13844a454dc9a934f58ff513d268.jpg",
+   "photo": {
+    "url": "https://www.ehyundai.com/attachfiles/ir/403a13844a454dc9a934f58ff513d268.jpg",
+    "credit": "현대백화점그룹 뉴스룸",
+    "link": "https://www.ehyundai.com/newPortal/group/GN/GNN000030_V.do?seq=600"
+   }
   },
   {
    "id": "h-hart-tiramisu",
-   "category": "hyundai",
+   "category": "yeouido",
    "area": "더현대",
    "brand": "하트 티라미수 (HART TIRAMISU)",
    "dessert_type": "티라미수",
@@ -217,11 +241,17 @@
      "title": "식신 — 하트티라미수 더현대서울점",
      "link": "https://www.siksinhot.com/P/1715626"
     }
-   ]
+   ],
+   "image": "https://d2uja84sd90jmv.cloudfront.net/posts/photos/4gB_wJlEUsjQZQYNOuEHcA/ms.jpg",
+   "photo": {
+    "url": "https://d2uja84sd90jmv.cloudfront.net/posts/photos/4gB_wJlEUsjQZQYNOuEHcA/ms.jpg",
+    "credit": "뽈레",
+    "link": "https://polle.com/place/36D7aK/%ED%95%98%ED%8A%B8%20%ED%8B%B0%EB%9D%BC%EB%AF%B8%EC%88%98"
+   }
   },
   {
    "id": "h-layered-scone",
-   "category": "hyundai",
+   "category": "yeouido",
    "area": "더현대",
    "brand": "카페 레이어드 (CAFE LAYERED)",
    "dessert_type": "스콘",
@@ -253,11 +283,17 @@
      "title": "더현대서울 카페 레이어드 방문기 — 스콘과 케이크 취향별로 고르기",
      "link": "https://sogon90.tistory.com/472"
     }
-   ]
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260913070228018_photo_c9cec7073429.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260913070228018_photo_c9cec7073429.webp",
+    "credit": "다이닝코드",
+    "link": "https://gajaseoul.com/ko/store/cafe_layered_thehyundai_seoul"
+   }
   },
   {
    "id": "h-paris-cret-xmas",
-   "category": "hyundai",
+   "category": "yeouido",
    "area": "더현대",
    "brand": "파리크라상",
    "dessert_type": "케이크",
@@ -291,11 +327,17 @@
      "title": "더현대 서울 공식 행사 안내 — 파리크라상 크리스마스 케이크 온라인 사전 예약",
      "link": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168"
     }
-   ]
+   ],
+   "image": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/05/383c8037-05d6-4dfe-90bc-c042f719d8d9.jpg",
+   "photo": {
+    "url": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/05/383c8037-05d6-4dfe-90bc-c042f719d8d9.jpg",
+    "credit": "더현대 서울",
+    "link": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168"
+   }
   },
   {
    "id": "s-ohayo-brulee",
-   "category": "hotplace",
+   "category": "seongsu",
    "area": "성수",
    "brand": "오하요유업 (OHAYO)",
    "dessert_type": "아이스크림",
@@ -334,11 +376,17 @@
      "title": "팝가 — 브륄레 밀크 사르르 크리스마스 팝업 (성수)",
      "link": "https://www.popga.co.kr/popup/20979"
     }
-   ]
+   ],
+   "image": "https://img.newspim.com/news/2026/12/14/2612141514061201.jpg",
+   "photo": {
+    "url": "https://img.newspim.com/news/2026/12/14/2612141514061201.jpg",
+    "credit": "뉴스핌",
+    "link": "https://www.newspim.com/news/view/20261214000973"
+   }
   },
   {
    "id": "s-alain-boutique",
-   "category": "hotplace",
+   "category": "seongsu",
    "area": "성수",
    "brand": "알랭 뒤카스 쇼콜라 파리",
    "dessert_type": "초콜릿",
@@ -401,11 +449,17 @@
      "title": "매일경제 — 커피 옆 초콜릿, 정원 속 로스터리…테라로사가 성수에 만든 '커피의 집'",
      "link": "https://www.mk.co.kr/news/business/12236642"
     }
-   ]
+   ],
+   "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135217183.2.jpg",
+   "photo": {
+    "url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135217183.2.jpg",
+    "credit": "동아일보",
+    "link": "https://www.donga.com/news/Economy/article/all/20261217/135217223/1"
+   }
   },
   {
    "id": "s-doredore-mochi",
-   "category": "hotplace",
+   "category": "seongsu",
    "area": "성수",
    "brand": "도레도레 (DORÉ DORÉ)",
    "dessert_type": "치즈케이크",
@@ -443,11 +497,17 @@
      "title": "성수 도레도레 서울모찌치즈케이크 팝업 위치 2곳·가격·메뉴 정리",
      "link": "https://memo3371.tistory.com/2"
     }
-   ]
+   ],
+   "image": "https://cdn.imweb.me/upload/S20261117e3e08e4876b52/e9a42ea68cd85.png",
+   "photo": {
+    "url": "https://cdn.imweb.me/upload/S20261117e3e08e4876b52/e9a42ea68cd85.png",
+    "credit": "도레도레 공식",
+    "link": "https://doredore.co.kr/ko"
+   }
   },
   {
    "id": "s-umemeko",
-   "category": "hotplace",
+   "category": "seongsu",
    "area": "성수",
    "brand": "응메네코 × 캣앤에프 (CAT&F)",
    "dessert_type": "소금빵",
@@ -479,11 +539,17 @@
      "title": "성수 응메네코 베이커리 팝업 기간·위치·굿즈 가격·특전 총정리",
      "link": "https://memo3371.tistory.com/10"
     }
-   ]
+   ],
+   "image": "https://www.ilovecharacter.com/news/data/20261130/p1065609146256541_490_thum.png",
+   "photo": {
+    "url": "https://www.ilovecharacter.com/news/data/20261130/p1065609146256541_490_thum.png",
+    "credit": "아이러브캐릭터",
+    "link": "https://www.ilovecharacter.com/news/newsview.php?ncode=1065609146256541"
+   }
   },
   {
    "id": "s-smore",
-   "category": "hotplace",
+   "category": "seongsu",
    "area": "성수",
    "brand": "스모어 오갓멜로 (S'MORE Ohgodmallow)",
    "dessert_type": "마시멜로",
@@ -514,11 +580,17 @@
      "title": "구함 — 스모어 오갓멜로 팝업 (성수)",
      "link": "https://guham.co.kr/guide/spot/16cf1562/"
     }
-   ]
+   ],
+   "image": "https://d8nffddmkwqeq.cloudfront.net/store/2ac1bfbf%2C0517%2C4e62%2Cb69b%2C2bfa695e19a9",
+   "photo": {
+    "url": "https://d8nffddmkwqeq.cloudfront.net/store/2ac1bfbf%2C0517%2C4e62%2Cb69b%2C2bfa695e19a9",
+    "credit": "팝플리",
+    "link": "https://popply.co.kr/popup/6933"
+   }
   },
   {
    "id": "s-cueren-hotchoc",
-   "category": "hotplace",
+   "category": "seongsu",
    "area": "성수",
    "brand": "카페씨떼 @ 쿠에른 더 빌리지",
    "dessert_type": "핫초콜릿",
@@ -549,11 +621,17 @@
      "title": "성수 쿠에른 더 빌리지 홀리데이 팝업 — 카페씨떼 핫초콜릿 바 총정리",
      "link": "https://memo3371.tistory.com/27"
     }
-   ]
+   ],
+   "image": "https://img.etoday.co.kr/pto_db/2026/12/20261202143838_2427278_800_597.jpg",
+   "photo": {
+    "url": "https://img.etoday.co.kr/pto_db/2026/12/20261202143838_2427278_800_597.jpg",
+    "credit": "이투데이",
+    "link": "https://www.etoday.co.kr/news/view/2655886"
+   }
   },
   {
    "id": "y-rufruf",
-   "category": "hotplace",
+   "category": "yeonnam",
    "area": "연남",
    "brand": "러프러프 (RUFRUF)",
    "dessert_type": "치즈케이크",
@@ -592,11 +670,17 @@
      "title": "팝가 — 2026 크리스마스 케이크 예약 추천 (러프러프·치플레 등)",
      "link": "https://popga.co.kr/content/magazine/684"
     }
-   ]
+   ],
+   "image": "https://cdn.popga.co.kr/magazines/images/684/5f77ecba-1247-416b-8636-2615fde568b9.webp",
+   "photo": {
+    "url": "https://cdn.popga.co.kr/magazines/images/684/5f77ecba-1247-416b-8636-2615fde568b9.webp",
+    "credit": "팝가",
+    "link": "https://hotplekorea.com/ko/place/rufruf-bakeshop-yeonnam/"
+   }
   },
   {
    "id": "y-chifle",
-   "category": "hotplace",
+   "category": "yeonnam",
    "area": "연남",
    "brand": "치플레",
    "dessert_type": "치즈케이크",
@@ -635,11 +719,17 @@
      "title": "팝가 — 서울 크리스마스 케이크 예약 2026 (치플레 연남)",
      "link": "https://popga.co.kr/content/magazine/666"
     }
-   ]
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20250204095541_photo1_1845086ac085.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20250204095541_photo1_1845086ac085.webp",
+    "credit": "다이닝코드",
+    "link": "https://popga.co.kr/content/magazine/684"
+   }
   },
   {
    "id": "y-monedonut",
-   "category": "hotplace",
+   "category": "yeonnam",
    "area": "연남",
    "brand": "모네도넛 (Mone Donut)",
    "dessert_type": "도넛",
@@ -666,11 +756,17 @@
      "title": "핫플코리아 — 모네도넛 연남",
      "link": "https://hotplekorea.com/ko/place/mone-donut-yeonnam/"
     }
-   ]
+   ],
+   "image": "https://d2uja84sd90jmv.cloudfront.net/posts/photos/GZwLR3c-LE28eiWMtSmmrg/ms.jpg",
+   "photo": {
+    "url": "https://d2uja84sd90jmv.cloudfront.net/posts/photos/GZwLR3c-LE28eiWMtSmmrg/ms.jpg",
+    "credit": "뽈레",
+    "link": "https://hotplekorea.com/ko/place/mone-donut-yeonnam/"
+   }
   },
   {
    "id": "y-mellem",
-   "category": "hotplace",
+   "category": "yeonnam",
    "area": "연남",
    "brand": "멜렘 (Mellem)",
    "dessert_type": "치즈케이크",
@@ -697,11 +793,17 @@
      "title": "핫플코리아 — 멜렘 (홍대·연남)",
      "link": "https://hotplekorea.com/ko/place/mellem-yeonnam/"
     }
-   ]
+   ],
+   "image": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20261116_19%2F1794838764464E7c2c_JPEG%2FKakaoTalk_20261116_225841134.jpg&type=w750",
+   "photo": {
+    "url": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20261116_19%2F1794838764464E7c2c_JPEG%2FKakaoTalk_20261116_225841134.jpg&type=w750",
+    "credit": "네이버 지도 · 멜렘",
+    "link": "https://hotplekorea.com/ko/place/mellem-yeonnam/"
+   }
   },
   {
    "id": "y-tomis",
-   "category": "hotplace",
+   "category": "yeonnam",
    "area": "연남",
    "brand": "토미즈 베이커리 (Tomi's Bakery)",
    "dessert_type": "빵",
@@ -732,7 +834,13 @@
      "title": "뽈레 — 토미즈 베이커리 (연남동)",
      "link": "https://polle.com/place/2tHI2B/%ED%86%A0%EB%AF%B8%EC%A6%88%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC"
     }
-   ]
+   ],
+   "image": "https://live.staticflickr.com/65535/55578272443_43c3269d6a_b.jpg",
+   "photo": {
+    "url": "https://live.staticflickr.com/65535/55578272443_43c3269d6a_b.jpg",
+    "credit": "fri13th",
+    "link": "https://fri13th.com/archives/29689/tomis-bakery-newly-reopened-in-yeonnam-dong"
+   }
   },
   {
    "id": "t-cu-pistachio",
@@ -768,7 +876,13 @@
      "title": "뉴스핌 — CU, SNS 인기 디저트 '머랭롤' 업계 최초 출시",
      "link": "https://www.newspim.com/news/view/20261213000085"
     }
-   ]
+   ],
+   "image": "https://img.newspim.com/news/2026/12/13/2612131530092280.jpg",
+   "photo": {
+    "url": "https://img.newspim.com/news/2026/12/13/2612131530092280.jpg",
+    "credit": "뉴스핌",
+    "link": "https://www.bgf.co.kr/bgflive/view/?categoryId=1&id=2130"
+   }
   },
   {
    "id": "t-cu-raspberry",
@@ -804,7 +918,13 @@
      "title": "머니투데이 — 넥스트 한정선? SNS 뜨자마자 나왔다…CU, 머랭롤 출시",
      "link": "https://www.mt.co.kr/living/2026/12/13/2026121309410013288"
     }
-   ]
+   ],
+   "image": "https://thumb.mt.co.kr/21/2026/12/2026121309410013288_1.jpg",
+   "photo": {
+    "url": "https://thumb.mt.co.kr/21/2026/12/2026121309410013288_1.jpg",
+    "credit": "머니투데이",
+    "link": "https://www.bgf.co.kr/bgflive/view/?categoryId=1&id=2130"
+   }
   },
   {
    "id": "t-7eleven-meringue",
@@ -836,7 +956,13 @@
      "title": "K-TREND TIMES — 韓国セブンに「いちごメレンゲロール」登場",
      "link": "https://www.k-trendtimes.com/articles/261217-enud"
     }
-   ]
+   ],
+   "image": "https://cdn.sanity.io/images/3pe6cvt2/production/163e873cda7bb0d8b5c0c589d4d59668883cb9da-1088x1344.jpg",
+   "photo": {
+    "url": "https://cdn.sanity.io/images/3pe6cvt2/production/163e873cda7bb0d8b5c0c589d4d59668883cb9da-1088x1344.jpg",
+    "credit": "K-TREND TIMES · 세븐일레븐",
+    "link": "https://www.k-trendtimes.com/articles/261217-enud"
+   }
   },
   {
    "id": "t-7eleven-chocopie",
@@ -878,7 +1004,13 @@
      "title": "이투데이 — 세븐일레븐, 연말 할인전 돌입 (생 초코파이 스트로베리 60만개)",
      "link": "https://www.etoday.co.kr/news/view/2660148"
     }
-   ]
+   ],
+   "image": "https://img.etoday.co.kr/pto_db/2026/12/20261213114038_2432586_1000_667.jpg",
+   "photo": {
+    "url": "https://img.etoday.co.kr/pto_db/2026/12/20261213114038_2432586_1000_667.jpg",
+    "credit": "이투데이",
+    "link": "https://www.newspim.com/news/view/20261213000081"
+   }
   },
   {
    "id": "t-emart24-cookie",
@@ -914,7 +1046,13 @@
      "title": "뉴시스 — 두쫀쿠에 딸기·요거트 더해…이마트24, 겨울 디저트 5종 출시",
      "link": "https://www.newsis.com/view/NISX20261210_0003903048"
     }
-   ]
+   ],
+   "image": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/NR_Press_List-43.png",
+   "photo": {
+    "url": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/NR_Press_List-43.png",
+    "credit": "신세계그룹 뉴스룸",
+    "link": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/"
+   }
   },
   {
    "id": "t-emart24-castella",
@@ -945,7 +1083,13 @@
      "title": "신세계그룹 뉴스룸 — 이마트24, 겨울 딸기 디저트 5종 출시",
      "link": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/"
     }
-   ]
+   ],
+   "image": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/NR_Press_Details_01-25.png",
+   "photo": {
+    "url": "https://images.shinsegaegroupnewsroom.com/wp-content/uploads/2026/12/NR_Press_Details_01-25.png",
+    "credit": "신세계그룹 뉴스룸",
+    "link": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/"
+   }
   },
   {
    "id": "t-emart24-cone",
@@ -977,7 +1121,13 @@
      "title": "신세계그룹 뉴스룸 — 이마트24, 겨울 딸기 디저트 5종 출시",
      "link": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/"
     }
-   ]
+   ],
+   "image": "https://img1.newsis.com/2026/12/10/NISI20261210_0002315626_web.jpg",
+   "photo": {
+    "url": "https://img1.newsis.com/2026/12/10/NISI20261210_0002315626_web.jpg",
+    "credit": "뉴시스",
+    "link": "https://www.shinsegaegroupnewsroom.com/emart24-launches-winter-strawberry-desserts/"
+   }
   },
   {
    "id": "t-gs25-sandwich",
@@ -1013,7 +1163,13 @@
      "title": "연합뉴스 — GS25, 겨울 제철 '딸기 디저트' 6종 순차 출시",
      "link": "https://www.yna.co.kr/view/AKR20261208030000030"
     }
-   ]
+   ],
+   "image": "https://img0.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208030000030_01_i_P4.jpg",
+   "photo": {
+    "url": "https://img0.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208030000030_01_i_P4.jpg",
+    "credit": "연합뉴스",
+    "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453918"
+   }
   },
   {
    "id": "t-gs25-bar",
@@ -1049,7 +1205,13 @@
      "title": "뉴시스 — 딸기 가득 샌드위치부터 타르트까지…GS25, 겨울 디저트 수요 잡는다",
      "link": "https://www.newsis.com/view/NISX20261208_0003899576"
     }
-   ]
+   ],
+   "image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e6121ca67cb24ff9a94d2600a0287f6f_P1.jpg",
+   "photo": {
+    "url": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.e6121ca67cb24ff9a94d2600a0287f6f_P1.jpg",
+    "credit": "전자신문",
+    "link": "https://www.etnews.com/20261208000139"
+   }
   },
   {
    "id": "t-gs25-chapssal",
@@ -1084,12 +1246,18 @@
      "title": "1코노미뉴스 — 3900원으로 즐기는 한정선…GS25 요거트 찹쌀떡 맛은",
      "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52065"
     }
-   ]
+   ],
+   "image": "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/09/1028147215_20260903104532_3807693902.jpg",
+   "photo": {
+    "url": "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/09/1028147215_20260903104532_3807693902.jpg",
+    "credit": "뉴스와이어",
+    "link": "https://www.newswire.co.kr/newsRead.php?no=1041771"
+   }
   },
   {
    "id": "t-hollys",
    "category": "trend",
-   "area": "카페",
+   "area": "프랜차이즈",
    "brand": "할리스 (HOLLYS)",
    "dessert_type": "케이크",
    "name": "생딸기 생크림 케이크",
@@ -1120,12 +1288,18 @@
      "title": "위키트리 — 생딸기 주스부터 딸기숲 생크림 케이크까지…할리스 연말 딸기 라인업",
      "link": "https://www.wikitree.co.kr/articles/1179299"
     }
-   ]
+   ],
+   "image": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.83894b7289754a91b6147f37cda1a2e6_R.jpg",
+   "photo": {
+    "url": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.83894b7289754a91b6147f37cda1a2e6_R.jpg",
+    "credit": "매일경제",
+    "link": "https://www.mk.co.kr/news/business/12222572"
+   }
   },
   {
    "id": "t-paulbasset-cake",
    "category": "trend",
-   "area": "카페",
+   "area": "프랜차이즈",
    "brand": "폴 바셋 (PAUL BASSETT)",
    "dessert_type": "케이크",
    "name": "화이트 생딸기 케이크",
@@ -1156,12 +1330,18 @@
      "title": "현대백화점 쇼핑뉴스 — 폴바셋 겨울 딸기 시즌 메뉴 출시 (가격)",
      "link": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00141000&evntCrdCd=E4102612520412"
     }
-   ]
+   ],
+   "image": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/10/3fb852c9-980f-411a-aad4-367bec6dfbb1.jpg",
+   "photo": {
+    "url": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/10/3fb852c9-980f-411a-aad4-367bec6dfbb1.jpg",
+    "credit": "현대백화점",
+    "link": "https://www.hankyung.com/article/202611197347g"
+   }
   },
   {
    "id": "t-paulbasset-icecream",
    "category": "trend",
-   "area": "카페",
+   "area": "프랜차이즈",
    "brand": "폴 바셋 (PAUL BASSETT)",
    "dessert_type": "아이스크림",
    "name": "설향 생딸기 토핑 아이스크림",
@@ -1188,12 +1368,18 @@
      "title": "한국경제 — 찬바람 불면 딸기가 진리…폴바셋 설향 딸기 8종 내놔",
      "link": "https://www.hankyung.com/article/202611197347g"
     }
-   ]
+   ],
+   "image": "https://img.insight.co.kr/static/2026/11/19/1200/img_20261119103225_h9d37id8.jpg",
+   "photo": {
+    "url": "https://img.insight.co.kr/static/2026/11/19/1200/img_20261119103225_h9d37id8.jpg",
+    "credit": "인사이트",
+    "link": "https://www.hankyung.com/article/202611197347g"
+   }
   },
   {
    "id": "t-ava-meringue",
    "category": "trend",
-   "area": "카페",
+   "area": "프랜차이즈",
    "brand": "아바 (AVA)",
    "dessert_type": "머랭롤",
    "name": "AVA 머랭롤",
@@ -1230,7 +1416,635 @@
      "title": "한국일보 — '넥스트 두쫀쿠·한정선' 주인공은 '머랭롤'",
      "link": "https://www.hankookilbo.com/news/article/A2026121215360005992"
     }
-   ]
+   ],
+   "image": "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261213.cf3a3ec0b8044037a3c6612d837b7de7_R.png",
+   "photo": {
+    "url": "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261213.cf3a3ec0b8044037a3c6612d837b7de7_R.png",
+    "credit": "매일경제",
+    "link": "https://www.mk.co.kr/news/business/12232837"
+   }
+  },
+  {
+   "id": "y-oph-ifc",
+   "category": "yeouido",
+   "area": "IFC몰",
+   "brand": "오리지널팬케이크하우스 (THE ORIGINAL PANCAKE HOUSE)",
+   "dessert_type": "팬케이크",
+   "name": "버터밀크 팬케이크",
+   "start": "2026-11-23",
+   "end": "2026-12-31",
+   "location": "IFC몰 L3 (서울 영등포구 국제금융로 10)",
+   "price": "버터밀크 팬케이크 등 (가격 현장 확인)",
+   "oneliner": "1953년 포틀랜드에서 온 정통 미국식 팬케이크, IFC몰 신규 입점",
+   "mentions": 5,
+   "taste": "미국식 버터밀크 팬케이크 전문점이에요. 신선한 재료로 정직하게 만든 팬케이크와 조식 메뉴를 내고, 드립커피·아메리카노와 함께 즐기기 좋아요. 2026년 11월 23일 IFC몰 L3에 정식 오픈했어요.",
+   "flavor_tags": [
+    "부드러움",
+    "버터향",
+    "달콤"
+   ],
+   "sweetness": 3,
+   "tip": "12/31까지 오픈 이벤트: 평일 8~9시 포장 주문 시 커피 40% 할인, 커피 주문 후 1/2 팬케이크 추가 50% 할인. 테이크아웃은 8~21시 10% 할인(음료 추가 시 1,000원 할인). 주말·공휴일 아침 혜택은 제외예요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://ifcmallseoul.com/kr/now/view/20000001115",
+   "reviews": [
+    {
+     "title": "IFC Mall — 오리지널팬케이크하우스 신규 오픈",
+     "link": "https://ifcmallseoul.com/kr/now/view/20000001115"
+    },
+    {
+     "title": "오리지널팬케이크하우스 — 여의도 IFC몰 위치",
+     "link": "http://originalpancakehouse.co.kr/bbs/board.php?bo_table=location"
+    }
+   ],
+   "image": "https://ifcmallseoul.com/public/2026/11/19/13/fa34f46d-c396-49d5-a5df-08f9a92f64ae.jpg",
+   "photo": {
+    "url": "https://ifcmallseoul.com/public/2026/11/19/13/fa34f46d-c396-49d5-a5df-08f9a92f64ae.jpg",
+    "credit": "IFC Mall",
+    "link": "https://ifcmallseoul.com/kr/now/view/20000001115"
+   }
+  },
+  {
+   "id": "y-kyoto-matcha",
+   "category": "yeouido",
+   "area": "IFC몰",
+   "brand": "교토 퍼펙트 말차 (KYOTO PERFECT MATCHA)",
+   "dessert_type": "말차 디저트",
+   "name": "말차 아이스크림 3단계 · 말차 크림도넛",
+   "start": "2026-06-17",
+   "end": null,
+   "location": "IFC몰 L1 (서울 영등포구 국제금융로 10, COS 맞은편)",
+   "price": "말차 아이스크림 6,500~6,900원 · 말차 크림도넛 4,500원 · 말차 갸또 7,900원 · 말차 휘낭시에 3,800원",
+   "oneliner": "교토 우지 말차 전문점, 농도를 고를 수 있는 말차 아이스크림",
+   "mentions": 8,
+   "taste": "교토 우지 말차를 쓴 아이스크림을 순수(Level5)·조화(Level7)·완벽(Level9) 3단계 농도로 고를 수 있어요. 말차 라떼, 말차 크림도넛, 휘낭시에, 마들렌, 갸또케이크 등 구움과자도 함께 팔아요. 완벽 단계는 달콤하면서도 쌉싸름한 맛이 강해요.",
+   "flavor_tags": [
+    "쌉싸름",
+    "진한",
+    "달콤",
+    "쫀득"
+   ],
+   "sweetness": 2,
+   "tip": "매일 10:00~22:00. 매장이 작아 평일 점심에도 줄이 있고 포장 손님이 많아요. 매장 이용은 1인 1메뉴 필수예요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=Xc0XVQxqGxok",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 교토퍼펙트말차 여의도IFC몰점",
+     "link": "https://www.diningcode.com/profile.php?rid=Xc0XVQxqGxok"
+    },
+    {
+     "title": "IFC몰 카페 솔직 후기 — 교토 퍼펙트 말차 (네이버 블로그)",
+     "link": "https://m.blog.naver.com/minigun86/224394738237"
+    }
+   ],
+   "image": "https://blogthumb.pstatic.net/MjAyNjA4MjlfNjMg/MDAxNzg4MDEyNjM3MTEw.wyEDI2eoSGBTFyLfx2YQ9YLUl_IyX1UEg0roNbVxoTYg.YqopI89VBT3U0GLzhC2MxGCkV8rqfRUE2U-J3ZRSKU8g.JPEG/900_20260829_160823.jpg?type=w2",
+   "photo": {
+    "url": "https://blogthumb.pstatic.net/MjAyNjA4MjlfNjMg/MDAxNzg4MDEyNjM3MTEw.wyEDI2eoSGBTFyLfx2YQ9YLUl_IyX1UEg0roNbVxoTYg.YqopI89VBT3U0GLzhC2MxGCkV8rqfRUE2U-J3ZRSKU8g.JPEG/900_20260829_160823.jpg?type=w2",
+    "credit": "네이버 블로그",
+    "link": "https://www.diningcode.com/profile.php?rid=Xc0XVQxqGxok"
+   }
+  },
+  {
+   "id": "y-outback-ozibar",
+   "category": "yeouido",
+   "area": "IFC몰",
+   "brand": "아웃백스테이크하우스 여의도IFC몰점",
+   "dessert_type": "커피·디저트",
+   "name": "오지 바 (커피리브레 협업 커피·디저트)",
+   "start": "2026-12-10",
+   "end": null,
+   "location": "IFC몰 (서울 영등포구 국제금융로 10)",
+   "price": "커피·디저트 (가격 현장 확인)",
+   "oneliner": "국내 아웃백 첫 카페형 매장의 오지 바, 커피리브레와 협업",
+   "mentions": 6,
+   "taste": "스테이크·와인과 함께 고품질 커피·디저트를 즐기는 새로운 형태의 아웃백이에요. 호주의 카페 문화에서 착안한 '오지 바'에서 커피리브레와 협업한 커피와 생과일 착즙 주스, 디저트를 팔아요.",
+   "flavor_tags": [
+    "커피",
+    "달콤",
+    "진한"
+   ],
+   "sweetness": 3,
+   "tip": "12월 10일 오픈. 개점 첫 주말 국내 아웃백 매장 역대 최대 매출을 기록할 만큼 인기가 많아요. 저녁에는 스테이크·와인에 맞춰 조도를 낮춰 운영해요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.yna.co.kr/view/AKR20261214153300030",
+   "reviews": [
+    {
+     "title": "연합뉴스 — 추억의 메뉴 살리고 카페 더하고…아웃백, 여의도서 새 실험",
+     "link": "https://www.yna.co.kr/view/AKR20261214153300030"
+    }
+   ],
+   "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214153300030_01_i_P4.jpg",
+   "photo": {
+    "url": "https://img7.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214153300030_01_i_P4.jpg",
+    "credit": "연합뉴스",
+    "link": "https://www.yna.co.kr/view/AKR20261214153300030"
+   }
+  },
+  {
+   "id": "y-lowide",
+   "category": "yeouido",
+   "area": "여의도 카페",
+   "brand": "로와이드 (LOWIDE) 여의도",
+   "dessert_type": "브런치·베이커리",
+   "name": "로우 라떼 · 단호박 갸또 · 소금빵",
+   "start": null,
+   "end": null,
+   "location": "원센티널 103호 (서울 영등포구 여의대로 70)",
+   "price": "로우 라떼 7,500원 · 와이드 라떼 7,500원 · 소금빵 3,500원 · 단호박 갸또",
+   "oneliner": "성수·압구정 핫한 브런치 카페의 여의도 3호점",
+   "mentions": 7,
+   "taste": "직접 만든 카라멜소스를 올린 '와이드 라떼'와 부드러운 '로우 라떼'가 시그니처예요. 통창으로 나무가 보이는 밝은 공간에서 브런치와 소금빵·스콘·갸또·케이크 조각을 함께 즐길 수 있어요.",
+   "flavor_tags": [
+    "달콤",
+    "크리미",
+    "고소",
+    "부드러움"
+   ],
+   "sweetness": 3,
+   "tip": "평일 07:30~19:00, 주말 09:00~20:00. 원센티널 주차장을 쓰면 1만원 이상 결제 시 평일 1시간·주말 2시간 무료예요. 키오스크 주문이고 피크 타임에는 자리가 금방 차요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=WXtoSQav7r9Q",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 로와이드 여의도점",
+     "link": "https://www.diningcode.com/profile.php?rid=WXtoSQav7r9Q"
+    },
+    {
+     "title": "여의도 카페 LOWIDE — 로와이드 (네이버 블로그)",
+     "link": "https://m.blog.naver.com/bibi_kxx/224395460734"
+    }
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261214031536_photo6_2a53a4afae1b.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261214031536_photo6_2a53a4afae1b.webp",
+    "credit": "다이닝코드",
+    "link": "https://www.diningcode.com/profile.php?rid=WXtoSQav7r9Q"
+   }
+  },
+  {
+   "id": "y-pierre-herme",
+   "category": "yeouido",
+   "area": "여의도 카페",
+   "brand": "피에르 에르메 파리 (PIERRE HERMÉ PARIS)",
+   "dessert_type": "마카롱·프티가토",
+   "name": "이스파한 마카롱 · 2000 밀푀유",
+   "start": "2026-08-07",
+   "end": null,
+   "location": "63빌딩 지하 1층 (서울 영등포구 63로 50, 퐁피두센터 한화 옆)",
+   "price": "마카롱 4,700원 · 2000 밀푀유 18,000원 · 이스파한 라떼 7,000원",
+   "oneliner": "파리 3대 마카롱 브랜드, 국내 첫 카페형 플래그십",
+   "mentions": 9,
+   "taste": "장미·리치·라즈베리를 조합한 시그니처 '이스파한' 마카롱이 대표예요. 헤이즐넛 크림이 겹겹이 들어간 2000 밀푀유(18,000원)는 2인분 크기로 만족도가 높다는 후기가 많아요. 프티갸또와 소프트아이스크림도 팔아요.",
+   "flavor_tags": [
+    "달콤",
+    "바삭",
+    "크리미",
+    "장미향"
+   ],
+   "sweetness": 3,
+   "tip": "매일 09:00~20:30(라스트오더 20:00). 퐁피두센터 한화 관람과 묶어 가기 좋고, 주말·낮에는 웨이팅이 있어요. 원격 웨이팅은 안 돼요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.newsis.com/view/NISX20260805_0003738128",
+   "reviews": [
+    {
+     "title": "뉴시스 — 제품 구매부터 메종 경험까지, 피에르 에르메 파리 63빌딩점",
+     "link": "https://www.newsis.com/view/NISX20260805_0003738128"
+    },
+    {
+     "title": "한국경제 — 63빌딩에 들어선 파티세리 살롱",
+     "link": "https://www.hankyung.com/article/202608127269i"
+    }
+   ],
+   "image": "https://img1.newsis.com/2026/08/05/NISI20260805_0002205415_web.jpg",
+   "photo": {
+    "url": "https://img1.newsis.com/2026/08/05/NISI20260805_0002205415_web.jpg",
+    "credit": "뉴시스 · 피에르 에르메 파리",
+    "link": "https://www.newsis.com/view/NISX20260805_0003738128"
+   }
+  },
+  {
+   "id": "y-patteuriks",
+   "category": "yeouido",
+   "area": "여의도 카페",
+   "brand": "빠뜨릭스와플",
+   "dessert_type": "와플",
+   "name": "오리지널 벨기에 와플 · 아이스크림 와플",
+   "start": null,
+   "end": null,
+   "location": "상아빌딩 1층 106호 (서울 영등포구 국제금융로 112)",
+   "price": "오리지널 벨기에 와플 3,500원 · 아이스크림 와플 4,800원 · 빼빼로 와플 4,100원",
+   "oneliner": "방송에도 나온 여의도 포장 전문 정통 벨기에 와플집",
+   "mentions": 6,
+   "taste": "벨기에산 설탕을 쓴 리에주 스타일 와플로 겉은 바삭하고 속은 쫀득해요. 캐러멜라이즈된 설탕 알갱이가 씹히고, 아이스크림 와플은 차가움과 뜨거움의 조화가 좋아요.",
+   "flavor_tags": [
+    "바삭",
+    "쫀득",
+    "달콤"
+   ],
+   "sweetness": 4,
+   "tip": "11:00~19:30, 일요일 휴무. 매장 테이블이 없는 포장 전문점이라 갓 구운 와플을 들고 먹어야 해요. 수요미식회·유퀴즈에 소개된 곳이에요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.siksinhot.com/P/53007",
+   "reviews": [
+    {
+     "title": "식신 — 빠뜨릭스와플 본점",
+     "link": "https://www.siksinhot.com/P/53007"
+    },
+    {
+     "title": "오늘의 카페 — 빠뜨릭스와플 1호점",
+     "link": "https://cafe.ambitstock.com/yeouido/cafe/%EB%B9%A0%EB%9C%A8%EB%A6%AD%EC%8A%A4%EC%99%80%ED%94%8C%201%ED%98%B8%EC%A0%90/"
+    }
+   ],
+   "image": "https://img.siksinhot.com/place/1538618272173829.jpg",
+   "photo": {
+    "url": "https://img.siksinhot.com/place/1538618272173829.jpg",
+    "credit": "식신",
+    "link": "https://www.siksinhot.com/P/53007"
+   }
+  },
+  {
+   "id": "y-bluebottle",
+   "category": "yeouido",
+   "area": "여의도 카페",
+   "brand": "블루보틀 커피 (BLUE BOTTLE)",
+   "dessert_type": "커피·베이커리",
+   "name": "놀라 플로트 · 리에주 와플",
+   "start": null,
+   "end": null,
+   "location": "더현대 서울 5층 (서울 영등포구 여의대로 108)",
+   "price": "아이스 아메리카노 5,900원 · KSE 아이스 라떼 6,900원 · 놀라 플로트 8,300원 · 리에주 와플 6,800원",
+   "oneliner": "더현대 서울 5층 정원 옆 블루보틀, 놀라 플로트가 인기",
+   "mentions": 7,
+   "taste": "진한 핸드드립 커피에 부드러운 우유 아이스크림을 올린 '놀라 플로트'가 인기예요. 리에주 와플, 크루아상 등 베이커리와 함께 즐기기 좋고, 유리 천장 햇살이 드는 5층 정원 옆이라 분위기도 좋아요.",
+   "flavor_tags": [
+    "진한",
+    "달콤",
+    "고소"
+   ],
+   "sweetness": 2,
+   "tip": "평일 10:30~21:00, 주말 10:30~21:30(백화점 휴점일 제외). 주말에는 자리가 금방 차서 먼저 자리를 잡고 주문하는 게 좋아요. 더현대 주차 2~3시간 무료 적립.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://kr.bluebottlecoffee.com/blogs/locator/bluebottle-yeouido-cafe",
+   "reviews": [
+    {
+     "title": "블루보틀 코리아 — 블루보틀 여의도 카페",
+     "link": "https://kr.bluebottlecoffee.com/blogs/locator/bluebottle-yeouido-cafe"
+    },
+    {
+     "title": "다이닝코드 — 블루보틀 여의도 카페",
+     "link": "https://www.diningcode.com/profile.php?rid=jwlJBVI5dbvV"
+    }
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261102121147049_photo_123147a59710.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261102121147049_photo_123147a59710.webp",
+    "credit": "다이닝코드",
+    "link": "https://kr.bluebottlecoffee.com/blogs/locator/bluebottle-yeouido-cafe"
+   }
+  },
+  {
+   "id": "b-miblanc",
+   "category": "incheon_bucheon",
+   "area": "부천",
+   "brand": "미블랑 케이크 (MIBLANC)",
+   "dessert_type": "케이크",
+   "name": "플로럴 딸기 케이크 · 라즈베리 가든",
+   "start": null,
+   "end": null,
+   "location": "이안 더 클래식 B동 126호 (경기 부천시 원미구 길주로 262)",
+   "price": "플로럴 딸기 1호 42,000원 · 2호 59,000원 · 조각케이크 8,000~8,300원 · 생딸기라떼 6,500원",
+   "oneliner": "부천 최초 딸기케이크 전문점, 100% 동물성 생크림",
+   "mentions": 9,
+   "taste": "농장에서 공수한 생딸기와 서울우유 100% 동물성 생크림을 3단 시트에 가득 넣은 케이크예요. 라즈베리 가든 조각케이크(8,300원)와 초당옥수수 조각케이크(7,900원), 요거프루티가 베스트셀러예요.",
+   "flavor_tags": [
+    "달콤",
+    "상큼",
+    "크리미",
+    "부드러움"
+   ],
+   "sweetness": 2,
+   "tip": "매일 10:00~22:00(라스트오더 21:50). 홀케이크는 네이버 예약으로 미리 주문해야 하고, 건물 주차장 2시간 30분 무료예요. 신중동역·부천시청역 사이에 있어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://daejeon.ferrorium.com/p/cafe/1715373559",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 미블랑 케이크",
+     "link": "https://www.diningcode.com/profile.php?rid=I6lhVV99kQbQ"
+    },
+    {
+     "title": "한콕 — 미블랑 케이크 메뉴·영업시간",
+     "link": "https://daejeon.ferrorium.com/p/cafe/1715373559"
+    }
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261203010804_photo1_715a8060a217.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261203010804_photo1_715a8060a217.webp",
+    "credit": "다이닝코드",
+    "link": "https://daejeon.ferrorium.com/p/cafe/1715373559"
+   }
+  },
+  {
+   "id": "b-smitten",
+   "category": "incheon_bucheon",
+   "area": "부천",
+   "brand": "스미튼하우스 (SMITTEN HAUS)",
+   "dessert_type": "소금빵 샌드위치",
+   "name": "애플허니브리 소금빵 샌디치 · 딸기 요거트 머랭롤",
+   "start": null,
+   "end": null,
+   "location": "경기 부천시 원미구 조마루로97번길 26-3 1층 (상동 카페거리)",
+   "price": "소프트소금빵 3,500원 · 애플허니브리 소금빵 샌디치 8,900원 · 루꼴라잠봉 7,800원 · 호지차밀크 6,500원",
+   "oneliner": "상동 카페거리의 아담한 감성 카페, 소금빵 샌드위치 인기",
+   "mentions": 6,
+   "taste": "고메버터를 넣은 소금빵으로 만든 샌드위치가 시그니처예요. 브리치즈·사과·루꼴라를 넣은 애플허니브리와 잠봉·루꼴라 조합이 인기이고, 시즌마다 딸기 요거트 머랭롤과 딸기 바스크 치즈케이크도 나와요.",
+   "flavor_tags": [
+    "짭짤",
+    "고소",
+    "쫀득",
+    "상큼"
+   ],
+   "sweetness": 2,
+   "tip": "11:00~20:00, 월요일과 마지막 주 일요일 휴무. 주차는 도보 2분 거리 상2동 행정복지센터 공영주차장을 쓰면 1시간 지원돼요. 라인업이 날마다 달라 인스타로 확인하고 가는 게 좋아요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=qO4dFIGz6H9x",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 스미튼하우스",
+     "link": "https://www.diningcode.com/profile.php?rid=qO4dFIGz6H9x"
+    },
+    {
+     "title": "한콕/디저트나우 — 스미튼하우스 메뉴·영업시간",
+     "link": "https://dessertnow.j-curve.co.kr/%EA%B2%BD%EA%B8%B0/%EB%B6%80%EC%B2%9C%EC%8B%9C/%EC%8A%A4%EB%AF%B8%ED%8A%BC%ED%95%98%EC%9A%B0%EC%8A%A4/"
+    }
+   ],
+   "image": "https://blogthumb.pstatic.net/MjAyNjA3MTJfMjAy/MDAxNzgzODE0NTIyNDMx.54FZBNUVdv6pltRgnzfOVNUW88f3iIDXLtT_j2F0fNwg.8ir9H8-2NPe30m8tBlm9MglH-r0JU0kLkyDsioWQCEgg.JPEG/900_1783814488609.jpg?type=w2",
+   "photo": {
+    "url": "https://blogthumb.pstatic.net/MjAyNjA3MTJfMjAy/MDAxNzgzODE0NTIyNDMx.54FZBNUVdv6pltRgnzfOVNUW88f3iIDXLtT_j2F0fNwg.8ir9H8-2NPe30m8tBlm9MglH-r0JU0kLkyDsioWQCEgg.JPEG/900_1783814488609.jpg?type=w2",
+    "credit": "네이버 블로그",
+    "link": "https://www.diningcode.com/profile.php?rid=qO4dFIGz6H9x"
+   }
+  },
+  {
+   "id": "b-geumeumbyeol",
+   "category": "incheon_bucheon",
+   "area": "부천",
+   "brand": "그믐별",
+   "dessert_type": "케이크·구움과자",
+   "name": "겨울딸기 · 콩시루 인절미케이크",
+   "start": null,
+   "end": null,
+   "location": "큐브빌딩 1층 (경기 부천시 원미구 부흥로307번길 26)",
+   "price": "콩시루 7,700원 · 겨울딸기 8,300원 · 요거는딸기 8,100원 · 초코스틱 6,800원",
+   "oneliner": "신중동역 3분, 반려견 동반되는 수제 케이크·구움과자 카페",
+   "mentions": 5,
+   "taste": "딸기 시즌 대표 메뉴 '겨울딸기(딸기 프레지에)'는 하프컷 딸기를 커스터드 크림과 가득 채운 케이크예요. 인절미케이크 '콩시루'와 요거트 크림의 '요거는딸기'도 인기이고, 비스코티·누룽지쿠키 같은 구움과자도 팔아요.",
+   "flavor_tags": [
+    "달콤",
+    "상큼",
+    "고소",
+    "쫀득"
+   ],
+   "sweetness": 3,
+   "tip": "신중동역 3번 출구에서 315m. 홀케이크는 선주문이 필요하고, 크리스마스 케이크 '눈 내린 딸기지붕' 예약도 받고 있어요. 반려견 동반 입장 가능.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=LM9fC5OLUdvV",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 그믐별",
+     "link": "https://www.diningcode.com/profile.php?rid=LM9fC5OLUdvV"
+    },
+    {
+     "title": "동네 커피 노트 — 그믐별 후기 검증",
+     "link": "https://dongnecoffeenote.com/c/26783"
+    }
+   ],
+   "image": "https://blogthumb.pstatic.net/MjAyNTEyMTZfMTE2/MDAxNzY1ODk1NjY3MDk5.3iX-XGeDrCbFA5xc6kiSG0FOpccYqxG4CtHq8mNB6xIg.WehsSLgIGrkcRwHBAYbvtU1ewMfTpSTdwatlUKnM858g.JPEG/20251216_144412.jpg?type=w2",
+   "photo": {
+    "url": "https://blogthumb.pstatic.net/MjAyNTEyMTZfMTE2/MDAxNzY1ODk1NjY3MDk5.3iX-XGeDrCbFA5xc6kiSG0FOpccYqxG4CtHq8mNB6xIg.WehsSLgIGrkcRwHBAYbvtU1ewMfTpSTdwatlUKnM858g.JPEG/20251216_144412.jpg?type=w2",
+    "credit": "네이버 블로그",
+    "link": "https://www.diningcode.com/profile.php?rid=LM9fC5OLUdvV"
+   }
+  },
+  {
+   "id": "b-november",
+   "category": "incheon_bucheon",
+   "area": "부천",
+   "brand": "11월의 발자국",
+   "dessert_type": "크로와상·베이커리",
+   "name": "인절미슈 · 마스카포네 크로와상 · 두바이 왁뿌 소금빵",
+   "start": null,
+   "end": null,
+   "location": "경기 부천시 원미구 석천로110번길 59 창일교회 1층",
+   "price": "인절미슈 4,000원 · 클래식 크로아상 4,500원 · 마스카포네크로와상 6,000원 · 두바이 왁뿌 소금빵 7,500원",
+   "oneliner": "놀라운 토요일에 나온 인절미슈와 크림가득 크로와상",
+   "mentions": 7,
+   "taste": "바닐라빈크림을 넣은 '인절미슈'가 시그니처예요. 마스카포네 크림을 가득 채운 크로와상과 말차·얼그레이 크로와상, 소금빵, 까눌레, 다쿠아즈도 인기예요.",
+   "flavor_tags": [
+    "고소",
+    "달콤",
+    "바삭",
+    "크리미"
+   ],
+   "sweetness": 3,
+   "tip": "매일 09:30~20:30, 연중무휴. 인기 크로와상은 오후에 품절될 수 있어요. 주차가 불편해 도보를 추천하고, 홀케이크는 예약 필수예요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=jngCaE0fkfGw",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 11월의 발자국",
+     "link": "https://www.diningcode.com/profile.php?rid=jngCaE0fkfGw"
+    },
+    {
+     "title": "뽈레 — 11월의 발자국 메뉴·리뷰",
+     "link": "https://polle.com/place/4Lieyb/11%EC%9B%94%EC%9D%98%20%EB%B0%9C%EC%9E%90%EA%B5%AD"
+    }
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261012094707112_photo_dd4b44833aea.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20261012094707112_photo_dd4b44833aea.webp",
+    "credit": "다이닝코드",
+    "link": "https://www.diningcode.com/profile.php?rid=jngCaE0fkfGw"
+   }
+  },
+  {
+   "id": "i-dorf",
+   "category": "incheon_bucheon",
+   "area": "인천",
+   "brand": "도프뮤지엄 (Dorf museum)",
+   "dessert_type": "케이크·까눌레",
+   "name": "피스타치오 티라미수 · 밤차 케이크 · 까눌레",
+   "start": null,
+   "end": null,
+   "location": "버들빌딩 2~3층 (인천 남동구 남동대로747번길 51)",
+   "price": "피스타치오 티라미수 8,500원 · 밤차 케이크 8,000원 · 까눌레 3,500원 · 버터떡 2,000원",
+   "oneliner": "예술회관역 5분, 피스타치오 티라미수와 까눌레 맛집",
+   "mentions": 8,
+   "taste": "진한 피스타치오 크림이 들어간 '피스타치오 티라미수(8,500원)'가 대표예요. 말차갸또·팥크림·보늬밤이 어우러진 밤차 케이크(8,000원), 바닐라빈 까눌레(3,500원), 구움과자도 인기예요.",
+   "flavor_tags": [
+    "진한",
+    "고소",
+    "달콤",
+    "쫀득"
+   ],
+   "sweetness": 2,
+   "tip": "매일 12:00~22:00. 예술회관역 3번 출구에서 도보 약 5분이고, 2층이 꽉 차도 3층에 자리가 있어요. 구움과자와 케이크 모두 포장 가능.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=ZszZn3nvx5AT",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 도프뮤지엄",
+     "link": "https://www.diningcode.com/profile.php?rid=ZszZn3nvx5AT"
+    },
+    {
+     "title": "구월동 카페 도프뮤지엄 후기 (티스토리)",
+     "link": "https://songdostory8.tistory.com/91"
+    }
+   ],
+   "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbb6yhZ%2FdJMcaildpSl%2FAAAAAAAAAAAAAAAAAAAAAA2LDvO6q9yb43k-otvGCQrPCExSRW3RNxqPzcrRcDSy%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D6G8OhP4X5eFfx8fQbShfYoh4SHA%253D",
+   "photo": {
+    "url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbb6yhZ%2FdJMcaildpSl%2FAAAAAAAAAAAAAAAAAAAAAA2LDvO6q9yb43k-otvGCQrPCExSRW3RNxqPzcrRcDSy%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D6G8OhP4X5eFfx8fQbShfYoh4SHA%253D",
+    "credit": "티스토리",
+    "link": "https://www.diningcode.com/profile.php?rid=ZszZn3nvx5AT"
+   }
+  },
+  {
+   "id": "i-omong",
+   "category": "incheon_bucheon",
+   "area": "인천",
+   "brand": "오몽",
+   "dessert_type": "구움과자·산도",
+   "name": "제철 과일 산도 · 버터떡 · 딸기 케이크",
+   "start": null,
+   "end": null,
+   "location": "인천 남동구 인주대로604번길 49-26 1층",
+   "price": "산도 6,900원 · 버터떡 2,200원 · 소금빵 2,900원 · 케이크 7,900원 · 휘낭시에 2,600원",
+   "oneliner": "구월동 골목의 구움과자 전문 카페, 제철 과일 산도",
+   "mentions": 5,
+   "taste": "제철 과일을 듬뿍 올린 산도(6,900원)와 쫀득한 버터떡(2,200원)이 인기예요. 스콘·휘낭시에·갸또 쇼콜라·두바이 초콜릿도 있고, 말차/바닐라 아이스크림을 올린 '몽' 음료도 팔아요.",
+   "flavor_tags": [
+    "달콤",
+    "상큼",
+    "쫀득",
+    "고소"
+   ],
+   "sweetness": 2,
+   "tip": "매일 12:00~22:00, 매주 화요일 휴무. 예술회관역 도보 7분이고 주차 공간은 없어 주변 공영주차장을 이용해야 해요. 아메리카노 4,500원으로 가성비가 좋아요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=R5rtbjbTXpkS",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 오몽",
+     "link": "https://www.diningcode.com/profile.php?rid=R5rtbjbTXpkS"
+    },
+    {
+     "title": "디저트나우 — 오몽 구월점 메뉴·영업시간",
+     "link": "https://dessertnow.j-curve.co.kr/%EC%9D%B8%EC%B2%9C/%EB%82%A8%EB%8F%99%EA%B5%AC/%EC%98%A4%EB%AA%BD-%EA%B5%AC%EC%9B%94%EC%A0%90/"
+    }
+   ],
+   "image": "https://blogthumb.pstatic.net/MjAyNTAxMjdfMjg0/MDAxNzM3OTczODkxMzMz.A0eQBxYaLwVwjMpPc11RPSC2Hw2qLwk74ZcQjl8SXwMg.7Qj6rUJcLIYAUVk3xhmP2tcOkZeYKDab4wjhSJ3zYGYg.JPEG/KakaoTalk_20250127_192833869_02.jpg?type=w2",
+   "photo": {
+    "url": "https://blogthumb.pstatic.net/MjAyNTAxMjdfMjg0/MDAxNzM3OTczODkxMzMz.A0eQBxYaLwVwjMpPc11RPSC2Hw2qLwk74ZcQjl8SXwMg.7Qj6rUJcLIYAUVk3xhmP2tcOkZeYKDab4wjhSJ3zYGYg.JPEG/KakaoTalk_20250127_192833869_02.jpg?type=w2",
+    "credit": "네이버 블로그",
+    "link": "https://www.diningcode.com/profile.php?rid=R5rtbjbTXpkS"
+   }
+  },
+  {
+   "id": "i-hyeri",
+   "category": "incheon_bucheon",
+   "area": "인천",
+   "brand": "혜리별관",
+   "dessert_type": "쌀 디저트",
+   "name": "쌀소금빵 · 주악 · 피스타치오 바닐라 아포카토",
+   "start": null,
+   "end": null,
+   "location": "인천 남동구 성말로53번길 9-20 (구월동, 하얀 주택)",
+   "price": "쌀소금빵 3,500원 · 잠봉쌀소금빵 6,800원 · 주악 7,500원 · 두바이 아포카토 9,000원 · 초코브라우니 8,500원",
+   "oneliner": "주택을 고친 구월동 감성 카페, 우리 쌀로 만든 디저트",
+   "mentions": 7,
+   "taste": "우리 쌀로 만든 소금빵(3,500원)과 찹쌀 도넛 '주악(7,500원)', 쌀 브라우니가 시그니처예요. '혜리별관' 시그니처 라떼는 얼음 없는 견과류·코코넛향 더블샷 라떼이고, 자리에 웰컴티와 귤을 줘요.",
+   "flavor_tags": [
+    "쫀득",
+    "고소",
+    "달콤",
+    "바삭"
+   ],
+   "sweetness": 2,
+   "tip": "12:00~22:00, 매주 수요일 휴무. 예술회관역 6번 출구에서 도보 약 5~11분이고 주차는 구월농산물도매시장 공영주차장(유료)을 이용해요. 오후에는 디저트가 일찍 동나니 이른 시간에 가는 게 좋아요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=UtbRONcqVAXe",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 혜리별관",
+     "link": "https://www.diningcode.com/profile.php?rid=UtbRONcqVAXe"
+    },
+    {
+     "title": "LazyScheme Local — 혜리별관 메뉴·가격·주차",
+     "link": "https://local.lazyscheme.com/places/ls2zke2fr67b3px9hk/"
+    }
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260515032510_photo1_7feae75a5d15.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260515032510_photo1_7feae75a5d15.webp",
+    "credit": "다이닝코드",
+    "link": "https://www.diningcode.com/profile.php?rid=UtbRONcqVAXe"
+   }
+  },
+  {
+   "id": "i-owacake",
+   "category": "incheon_bucheon",
+   "area": "인천",
+   "brand": "오와케이크 (OWA CAKE)",
+   "dessert_type": "바스크 치즈케이크",
+   "name": "플레인 바스크 치즈케이크 · 베리 바스크",
+   "start": null,
+   "end": null,
+   "location": "인천 연수구 인천타워대로180번길 11 A동 1층 106호 (송도 센트럴파크 한옥마을 맞은편)",
+   "price": "조각 5,900~6,800원 · 미니 20,000~22,000원 · 홀 1호 36,000원~ · 홀 2호 45,000원~",
+   "oneliner": "송도 센트럴파크 앞 바스크 치즈케이크 전문 카페",
+   "mentions": 6,
+   "taste": "고온에서 태워 구운 스페인식 바스크 치즈케이크 전문점이에요. 플레인(5,900원), 얼그레이(5,900원), 황치즈(5,900원), 티라미수(6,300원), 베리·블루베리, 레몬 크림 등 종류가 많고 휘낭시에·쿠키도 팔아요.",
+   "flavor_tags": [
+    "크리미",
+    "진한",
+    "달콤",
+    "촉촉"
+   ],
+   "sweetness": 2,
+   "tip": "매일 10:00~21:40(홀 이용 21:30까지). 센트럴파크 한옥마을 건너편 통창으로 공원 풍경을 보며 먹을 수 있고, 건물 주차장이 있어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.diningcode.com/profile.php?rid=r1bXfW9eD0oa",
+   "reviews": [
+    {
+     "title": "다이닝코드 — 오와케이크 송도점",
+     "link": "https://www.diningcode.com/profile.php?rid=r1bXfW9eD0oa"
+    },
+    {
+     "title": "송도스토리 — 오와케이크 송도점",
+     "link": "https://songdostory.com/stores/%ec%9d%b8%ec%b2%9c%ec%86%a1%eb%8f%84-%ec%84%bc%ed%8a%b8%eb%9f%b4%ed%8c%8c%ed%81%ac-%ec%b9%b4%ed%8e%98-%ec%98%a4%ec%99%80%ec%bc%80%ec%9d%b4%ed%81%ac/"
+    }
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20250527065418791_photo_19d7d1fbfc5b.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20250527065418791_photo_19d7d1fbfc5b.webp",
+    "credit": "다이닝코드",
+    "link": "https://www.diningcode.com/profile.php?rid=r1bXfW9eD0oa"
+   }
   }
  ]
 }
