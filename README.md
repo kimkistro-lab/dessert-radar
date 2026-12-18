@@ -5,7 +5,7 @@
 매일 오전 9시(KST)에 GitHub Actions가 수집 → 정리 → GitHub Pages 배포까지 자동으로 합니다.
 
 ```
-index.html                    # 화면 (탭 4개 + 디저트 상세 시트, 찜은 브라우저에 저장)
+index.html                    # 화면 (탭 7개: 여의도·성수·연남·부천·인천·신상·찜 + 디저트 상세 시트, 찜은 브라우저에 저장)
 data.json                     # 매일 자동 갱신 (처음엔 예시 데이터)
 scripts/collect.py            # 수집·추출·보강 스크립트 (표준 라이브러리만 사용)
 .github/workflows/update.yml  # 매일 09:00 KST 수집 → 커밋 → Pages 배포

@@ -72,8 +72,8 @@
   .iv .tt{font-size:13px;font-weight:600;line-height:1.4;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
   .row1{display:flex;align-items:flex-start;gap:10px}
   .titles{flex:1;min-width:0}
-  .brand{font-size:12px;color:var(--sub);font-weight:600;margin-bottom:2px}
-  .name{font-size:16.5px;font-weight:700;line-height:1.35;letter-spacing:-.2px;word-break:keep-all}
+  .shopname{font-size:17px;font-weight:800;line-height:1.3;letter-spacing:-.3px;word-break:keep-all}
+  .menuname{font-size:13px;color:var(--sub);font-weight:600;line-height:1.4;margin-top:3px;word-break:keep-all}
   .heart{flex:none;width:38px;height:38px;border-radius:50%;border:0;background:var(--accent-soft);display:grid;place-items:center;cursor:pointer;transition:transform .15s}
   .heart:active{transform:scale(.88)}
   .heart svg{width:20px;height:20px;fill:none;stroke:var(--accent);stroke-width:2}
@@ -93,14 +93,14 @@
   .more.dim{color:var(--sub);font-weight:600}
   .empty{text-align:center;color:var(--sub);padding:60px 20px;font-size:14px;line-height:1.6}
 
-  nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(6,1fr);
+  nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(7,1fr);
     background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);
-    border-top:1px solid var(--line);padding:6px 2px calc(6px + env(safe-area-inset-bottom))}
-  nav button{border:0;background:none;color:var(--sub);font:inherit;font-size:10.5px;font-weight:600;letter-spacing:-.3px;white-space:nowrap;
-    display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;cursor:pointer;position:relative}
-  nav .ic{font-size:21px;line-height:1;filter:grayscale(1);opacity:.6}
+    border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+  nav button{border:0;background:none;color:var(--sub);font:inherit;font-size:10px;font-weight:600;letter-spacing:-.4px;white-space:nowrap;
+    display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 0;cursor:pointer;position:relative;min-width:0;line-height:1.25}
+  nav .ic{font-size:19px;line-height:1;filter:grayscale(1);opacity:.6}
   nav button.on{color:var(--ink)} nav button.on .ic{filter:none;opacity:1}
-  .dot{position:absolute;top:2px;left:calc(50% + 8px);min-width:16px;height:16px;border-radius:8px;background:var(--accent);color:#fff;font-size:10px;display:grid;place-items:center;padding:0 4px}
+  .dot{position:absolute;top:1px;left:calc(50% + 7px);min-width:15px;height:15px;border-radius:8px;background:var(--accent);color:#fff;font-size:9.5px;display:grid;place-items:center;padding:0 3px}
 
   /* 상세 시트 */
   .dim-bg{position:fixed;inset:0;background:rgba(20,10,5,.45);opacity:0;pointer-events:none;transition:.25s;z-index:20}
@@ -118,7 +118,8 @@
   .picks a{text-decoration:none}
   .grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 12px}
   .sh-head{display:flex;gap:10px;align-items:flex-start}
-  .sh-head .name{font-size:20px}
+  .sh-head .shopname{font-size:21px}
+  .sh-head .menuname{font-size:14px;margin-top:4px}
   .close{flex:none;width:38px;height:38px;border-radius:50%;border:0;background:var(--line);color:var(--ink);font-size:18px;cursor:pointer}
   .sec{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:12px}
   .sec h3{margin:0 0 10px;font-size:14.5px;letter-spacing:-.2px}
@@ -167,7 +168,8 @@
   <button data-tab="yeouido"><span class="ic">🏬</span>여의도</button>
   <button data-tab="seongsu"><span class="ic">🌿</span>성수</button>
   <button data-tab="yeonnam"><span class="ic">☕</span>연남</button>
-  <button data-tab="incheon_bucheon"><span class="ic">🏙️</span>부천·인천</button>
+  <button data-tab="bucheon"><span class="ic">🥐</span>부천</button>
+  <button data-tab="incheon"><span class="ic">🌊</span>인천</button>
   <button data-tab="trend"><span class="ic">🍰</span>신상</button>
   <button data-tab="fav"><span class="ic">💗</span>찜<span class="dot" id="favDot" hidden></span></button>
 </nav>
@@ -182,7 +184,8 @@ const BASE_CHIPS = {
   yeouido: ["전체", "더현대", "IFC몰", "여의도 카페", "진행중", "곧 종료"],
   seongsu: ["전체", "진행중", "곧 종료", "인플루언서 픽"],
   yeonnam: ["전체", "진행중", "곧 종료", "인플루언서 픽"],
-  incheon_bucheon: ["전체", "부천", "인천"],
+  bucheon: ["전체", "중동·신중동", "상동"],
+  incheon: ["전체", "송도", "구월", "개항로·동인천", "부평"],
   trend: ["전체", "편의점", "프랜차이즈", "진행중", "곧 종료"],
   fav: ["전체", "진행중", "종료됨"],
 };
@@ -241,7 +244,10 @@ function placeholder(it){
   return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
 }
 const photoSrc = it => (it.photo && it.photo.url) || it.image || placeholder(it);
-const img = (it, src, cls = "") => `<img class="${cls}" src="${esc(src || photoSrc(it))}" alt="${esc(it.name || "")}" loading="lazy" data-ph="${esc(it.id || "")}" referrerpolicy="no-referrer">`;
+const shopName = it => it.brand || it.name || "";
+const menuName = it => { const b = (it.brand || "").trim(), n = (it.name || "").trim(); return n && n !== b ? n : ""; };
+const subLine = it => { const m = menuName(it), t = it.dessert_type || ""; return [m, t].filter(Boolean).join(" · "); };
+const img = (it, src, cls = "") => `<img class="${cls}" src="${esc(src || photoSrc(it))}" alt="${esc(shopName(it))}" loading="lazy" data-ph="${esc(it.id || "")}" referrerpolicy="no-referrer">`;
 document.addEventListener("error", e => {
   const t = e.target;
   if (t.tagName === "IMG" && t.dataset.ph !== undefined && !t.src.startsWith("data:")) t.src = placeholder(byId(t.dataset.ph) || { name: t.alt });
@@ -299,7 +305,7 @@ function heart(it){
 
 function card(it){
   const st = status(it), n = others(it).length, picks = it.picked_by || [];
-  const sub = [it.brand, it.dessert_type].filter(Boolean).join(" · ");
+  const sub = subLine(it);
   const taste = it.taste ? `<b>맛</b> ${esc(it.taste)}` : esc(it.oneliner || "");
   return `<article class="card" data-open="${esc(it.id)}">
     <div class="ph">${img(it)}
@@ -308,7 +314,8 @@ function card(it){
       ${picks.length ? `<span class="pick">🎥 ${esc(picks[0])}${picks.length > 1 ? ` 외 ${picks.length - 1}` : ""} 픽</span>` : ""}
     </div>
     <div class="body">
-      ${sub ? `<div class="brand">${esc(sub)}</div>` : ""}<div class="name">${esc(it.name)}</div>
+      <div class="shopname">${esc(shopName(it))}</div>
+      ${sub ? `<div class="menuname">${esc(sub)}</div>` : ""}
       ${taste ? `<p class="taste">${taste}</p>` : ""}
       ${(it.flavor_tags || []).length ? `<div class="tags">${it.flavor_tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
       <dl class="meta">
@@ -372,7 +379,7 @@ function openSheet(id, push = true){
   const it = byId(id); if (!it) return;
   state.open = id;
   const st = status(it);
-  const sub = [it.brand, it.dessert_type].filter(Boolean).join(" · ");
+  const sub = subLine(it);
 
   // 맛
   const sw = Number.isInteger(it.sweetness) ? it.sweetness : null;
@@ -395,7 +402,7 @@ function openSheet(id, push = true){
   // 같은 종류
   const sims = it.dessert_type ? state.items.filter(o => o.id !== it.id && o.dessert_type === it.dessert_type && status(o).key !== "end").slice(0, 8) : [];
   const sim = sims.length ? `<div class="sec"><h3>🍩 같은 ${esc(it.dessert_type)}, 다른 곳</h3><div class="sim">
-    ${sims.map(o => `<button data-sim="${esc(o.id)}"><div class="s1">${esc(o.brand || o.area || "")}</div><div class="s2">${esc(o.name)}</div><div class="s1" style="margin-top:4px">${esc(o.price || o.location || "")}</div></button>`).join("")}
+    ${sims.map(o => `<button data-sim="${esc(o.id)}"><div class="s2">${esc(shopName(o))}</div>${menuName(o) ? `<div class="s1" style="margin-top:3px">${esc(menuName(o))}</div>` : ""}<div class="s1" style="margin-top:4px">${esc(o.price || o.location || "")}</div></button>`).join("")}
   </div></div>` : "";
 
   // 출처
@@ -413,7 +420,7 @@ function openSheet(id, push = true){
     <button class="close" data-close aria-label="닫기">✕</button>
     <div class="ph hero">${img(it)}${credit}</div>
     <div class="sh-head">
-      <div class="titles">${sub ? `<div class="brand">${esc(sub)}</div>` : ""}<div class="name">${esc(it.name)}</div>
+      <div class="titles"><div class="shopname">${esc(shopName(it))}</div>${sub ? `<div class="menuname">${esc(sub)}</div>` : ""}
         <div style="margin-top:8px"><span class="badge ${st.cls}">${st.label}</span></div>
         ${picks.length ? `<div class="picks">🎥 ${picks.join(", ")} 픽</div>` : ""}</div>
       ${heart(it)}
@@ -472,7 +479,8 @@ $("dim").addEventListener("click", () => closeSheet());
   try {
     const res = await fetch(`data.json?v=${Date.now()}`, { cache: "no-store" });
     const data = await res.json();
-    state.items = data.items || [];
+    state.items = (data.items || []).map(it => it.category === "incheon_bucheon"
+      ? { ...it, category: it.area === "인천" ? "incheon" : "bucheon" } : it);
     state.trends = data.trends || [];
     state.influencers = data.influencers || [];
     const u = data.updated_at ? new Date(data.updated_at) : null;
