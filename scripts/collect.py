@@ -14,7 +14,9 @@
  6) 저장       : data.json
 
 환경변수 (GitHub Secrets / Variables)
-  NAVER_CLIENT_ID, NAVER_CLIENT_SECRET   필수 (NAVER API HUB 인증 정보)
+  KAKAO_REST_API_KEY                     카카오 REST API 키 (Daum 블로그·웹·이미지 + 카카오맵 장소 검색)
+  NAVER_CLIENT_ID, NAVER_CLIENT_SECRET   네이버 검색 키 (NAVER API HUB)
+    → 둘 중 하나는 필수, 둘 다 넣으면 결과를 합쳐서 씀
   NAVER_API                              선택, hub(기본) | devcenter(예전 개발자센터 키)
   ANTHROPIC_API_KEY                      선택(권장) - 추출·맛 정리·트렌드 키워드 품질
   YOUTUBE_API_KEY                        선택 - 유튜브 @핸들 → 채널 ID 변환용 (한 번 변환하면 저장해 둠)
@@ -49,6 +51,7 @@ IMG_DIR = os.path.join(ROOT, "images")
 NAVER_ID = os.environ.get("NAVER_CLIENT_ID", "")
 NAVER_SECRET = os.environ.get("NAVER_CLIENT_SECRET", "")
 NAVER_API = (os.environ.get("NAVER_API") or "hub").lower()  # hub(기본) | devcenter
+KAKAO_KEY = os.environ.get("KAKAO_REST_API_KEY", "")
 ANTHROPIC_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 YOUTUBE_KEY = os.environ.get("YOUTUBE_API_KEY", "")
 ANTHROPIC_MODEL = os.environ.get("ANTHROPIC_MODEL") or "claude-haiku-5-5"
@@ -110,7 +113,7 @@ def item_id(category, brand, name):
     return hashlib.md5(f"{category}|{norm(brand)}|{norm(name)}".encode()).hexdigest()[:12]
 
 
-def naver(kind, query, display=20, sort="date", extra=None):
+def _naver(kind, query, display=20, sort="date", extra=None):
     params = {"query": query, "display": display}
     if kind not in ("local",):
         params["sort"] = sort
@@ -129,6 +132,58 @@ def naver(kind, query, display=20, sort="date", extra=None):
     finally:
         time.sleep(0.12)
     return res.get("items", [])
+
+
+def _kakao(kind, query, display=20, sort="date", extra=None):
+    """카카오(Daum) 검색 결과를 네이버 응답 모양으로 바꿔서 돌려줌"""
+    ksort = "recency" if sort == "date" else "accuracy"
+    if kind == "local":
+        url = "https://dapi.kakao.com/v2/local/search/keyword.json?" + urllib.parse.urlencode(
+            {"query": query, "size": min(display, 15)})
+    else:
+        path = {"blog": "blog", "news": "web", "image": "image"}.get(kind, "web")
+        size = min(display, 80 if kind == "image" else 50)
+        url = f"https://dapi.kakao.com/v2/search/{path}?" + urllib.parse.urlencode(
+            {"query": query, "size": size, "sort": ksort})
+    try:
+        res = http_json(url, {"Authorization": f"KakaoAK {KAKAO_KEY}"})
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! 카카오 {kind} 실패 ({query}): {e}", file=sys.stderr)
+        return []
+    finally:
+        time.sleep(0.12)
+    out = []
+    for d in res.get("documents", []):
+        date = re.sub(r"[^0-9]", "", d.get("datetime") or "")[:8]
+        if kind == "local":
+            out.append({"title": d.get("place_name"), "address": d.get("address_name"),
+                        "roadAddress": d.get("road_address_name"),
+                        "category": (d.get("category_name") or "").replace(" > ", ">")})
+        elif kind == "image":
+            out.append({"thumbnail": d.get("thumbnail_url"), "link": d.get("image_url"),
+                        "sizewidth": str(d.get("width") or ""), "sizeheight": str(d.get("height") or ""),
+                        "doc_url": d.get("doc_url")})
+        else:
+            out.append({"title": d.get("title"), "description": d.get("contents"), "link": d.get("url"),
+                        "postdate": date, "thumbnail": d.get("thumbnail")})
+    return out
+
+
+def naver(kind, query, display=20, sort="date", extra=None):
+    """검색 공통 함수: 키가 있는 곳(네이버·카카오)에서 모두 찾아 합침 (이름은 예전 그대로)"""
+    out, seen = [], set()
+    sources = []
+    if NAVER_ID and NAVER_SECRET:
+        sources.append(_naver)
+    if KAKAO_KEY:
+        sources.append(_kakao)
+    for fn in sources:
+        for it in fn(kind, query, display, sort, extra):
+            key = it.get("link") or it.get("thumbnail") or it.get("title")
+            if key and key not in seen:
+                seen.add(key)
+                out.append(it)
+    return out
 
 
 def post_of(it, via=None):
@@ -494,8 +549,10 @@ def photo_candidates(it, infl_posts):
             w = h = 0
         if w and h and not (0.5 <= w / h <= 2.2):
             continue  # 너무 길쭉한 이미지(캡처·포스터) 제외
-        yield {"url": x.get("thumbnail") or x.get("link"), "credit": "네이버 이미지 검색",
-               "link": "https://search.naver.com/search.naver?where=image&query=" + urllib.parse.quote(q)}
+        doc = x.get("doc_url")
+        yield {"url": x.get("thumbnail") or x.get("link"),
+               "credit": urllib.parse.urlparse(doc).netloc if doc else "네이버 이미지 검색",
+               "link": doc or "https://search.naver.com/search.naver?where=image&query=" + urllib.parse.quote(q)}
     if it.get("source"):
         og = og_image(it["source"])
         if og:
@@ -593,8 +650,9 @@ def mark_picks(items, infl_posts):
 
 
 def main():
-    if not (NAVER_ID and NAVER_SECRET):
-        sys.exit("NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 이 필요합니다.")
+    if not ((NAVER_ID and NAVER_SECRET) or KAKAO_KEY):
+        sys.exit("검색 키가 없습니다: KAKAO_REST_API_KEY 또는 NAVER_CLIENT_ID+NAVER_CLIENT_SECRET 을 Secrets에 넣어 주세요.")
+    print(f"[검색] 네이버 {'사용' if NAVER_ID and NAVER_SECRET else '없음'} · 카카오 {'사용' if KAKAO_KEY else '없음'}")
     old = load_old()
     cache = old.get("cache", {})
 

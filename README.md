@@ -28,10 +28,13 @@ scripts/collect.py            # 수집·추출·보강 스크립트 (표준 라�
 
 ## 설정 (10분)
 1. GitHub에 새 저장소를 만들고 이 파일들을 그대로 올립니다 (기본 브랜치 `main`).
-2. **네이버 검색 API 키 (NAVER API HUB)**: 2026년 7월 31일부터 개발자센터에서는 새 검색 키를 못 받아요. https://www.ncloud.com 가입 → 콘솔 → NAVER API HUB → 이용 신청 → Application 등록(검색 API 선택) → 인증 정보에서 Client ID / Secret 확인. (예전 개발자센터 키가 있으면 Variables에 `NAVER_API=devcenter`)
+2. **검색 키** (둘 중 하나 이상)
+   - **카카오 (카드 등록 필요 없음)**: https://developers.kakao.com → 내 애플리케이션 → 애플리케이션 추가 → 앱 키의 **REST API 키**.
+     다른 지점 찾기(장소 검색)까지 쓰려면 앱 설정의 **카카오맵** 사용 설정을 켜 주세요.
+   - **네이버 (NAVER API HUB)**: 2026년 7월 31일부터 개발자센터에서는 새 검색 키를 못 받아요. https://www.ncloud.com 가입(결제수단 등록 필요) → 콘솔 → NAVER API HUB → 이용 신청 → Application 등록(검색 API) → 인증 정보. 예전 개발자센터 키가 있으면 Variables에 `NAVER_API=devcenter`.
    (블로그·뉴스·지역 검색 모두 이 키 하나로 됩니다. 하루 25,000회 무료라 충분해요.)
 3. **Settings → Secrets and variables → Actions → Secrets**
-   - `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` (필수)
+   - `KAKAO_REST_API_KEY` 또는 `NAVER_CLIENT_ID` + `NAVER_CLIENT_SECRET` (하나 이상 필수, 둘 다 넣으면 결과를 합침)
    - `YOUTUBE_API_KEY` (선택): influencers.json의 유튜브 @핸들을 채널 ID로 바꾸는 데 한 번 씁니다 (Google Cloud → YouTube Data API v3 키). 없으면 `channel_id`를 직접 적으세요.
    - `ANTHROPIC_API_KEY` (선택·강력 권장): 맛 설명, 다른 판매처 정리는 이 키가 있어야 제대로 나와요. 없으면 후기 첫 줄 + 키워드 태그 정도만 나옵니다.
 4. (선택) 같은 화면 **Variables** 탭
