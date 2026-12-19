@@ -487,7 +487,8 @@ def keyword_tags(text):
 
 
 def enrich(items):
-    todo = [it for it in items if not (it.get("enriched_at") and
+    # 수동으로 정리한 한식·중식·일식 맛집(genre != dessert)은 보강 대상에서 제외
+    todo = [it for it in items if it.get("genre", "dessert") == "dessert" and not (it.get("enriched_at") and
             (TODAY - parse_date(it["enriched_at"])).days < ENRICH_TTL_DAYS)][:ENRICH_LIMIT]
     print(f"[보강] {len(todo)}개")
     if not todo:
@@ -582,7 +583,7 @@ def save_photo(item_id_, cand):
 
 
 def attach_photos(items, infl_posts):
-    need = [it for it in items if not it.get("photo")][:PHOTO_LIMIT]
+    need = [it for it in items if it.get("genre", "dessert") == "dessert" and not it.get("photo")][:PHOTO_LIMIT]
     got = 0
     for it in need:
         for cand in photo_candidates(it, infl_posts):
@@ -628,12 +629,19 @@ def merge(old_items, new_items):
             by_id[it["id"]] = it
     out = []
     for it in by_id.values():
+        # 장르: 자동 수집 항목은 디저트, 손으로 정리한 한식·중식·일식 항목은 그 값을 유지
+        if not it.get("genre"):
+            it["genre"] = "dessert"
         # 맛집 구분(대박맛집/숨은맛집): 기존 항목은 유지, 새로 수집된 항목만 기본값 부여
         if not it.get("tier"):
             if it.get("category") == "trend":
                 it["tier"], it["tier_reason"] = "hit", "전국 편의점·프랜차이즈 신상"
             else:
                 it["tier"], it["tier_reason"] = "hidden", "새로 발견된 가게"
+        # 상시 영업 맛집(한식·중식·일식)은 날짜·기간이 없으므로 기간 만료/30일 규칙에서 제외
+        if it["genre"] != "dessert":
+            out.append(it)
+            continue
         end = parse_date(it.get("end"))
         if end and end < TODAY:
             continue
@@ -646,6 +654,8 @@ def merge(old_items, new_items):
 
 def mark_picks(items, infl_posts):
     for it in items:
+        if it.get("genre", "dessert") != "dessert":
+            continue
         picks = set(it.get("picked_by", []))
         n = norm(it.get("name"))
         for p in infl_posts:

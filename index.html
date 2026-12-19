@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fff7f2">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>디저트 레이더</title>
-<meta property="og:title" content="디저트 레이더">
-<meta property="og:description" content="여의도·성수·연남·부천·인천 요즘 핫한 디저트·팝업과 편의점·카페 신상을 한눈에">
+<title>오늘의 맛집 레이더</title>
+<meta property="og:title" content="오늘의 맛집 레이더">
+<meta property="og:description" content="여의도·성수·연남·부천·인천의 디저트·한식·중식·일식 맛집을 한눈에 — 🔥 대박맛집 / 💎 숨은맛집">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kimkistro-lab.github.io/dessert-radar/">
 <meta property="og:image" content="https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&amp;idx=3&amp;simg=2026121715431106587037600e7ec72208661207.jpg&amp;nmt=30">
@@ -31,17 +31,17 @@
   body.lock{overflow:hidden}
   a{color:inherit}
   .topbar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-  header{padding:calc(14px + env(safe-area-inset-top)) 18px 6px}
+  header{padding:calc(10px + env(safe-area-inset-top)) 16px 3px}
   .top{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
-  h1{margin:0;font-size:22px;letter-spacing:-.4px} h1 span{color:var(--accent)}
-  .updated{font-size:12px;color:var(--sub);text-align:right;line-height:1.35}
-  .search{margin-top:12px;display:flex;align-items:center;gap:8px;background:var(--card);
-    border:1px solid var(--line);border-radius:14px;padding:10px 12px}
-  .search input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:15px}
-  .chips{display:flex;gap:6px;overflow-x:auto;padding:2px 18px 8px;scrollbar-width:none;max-width:640px;margin-inline:auto;-webkit-overflow-scrolling:touch}
+  h1{margin:0;font-size:20px;letter-spacing:-.4px} h1 span{color:var(--accent)}
+  .updated{font-size:11.5px;color:var(--sub);text-align:right;line-height:1.3}
+  .search{margin-top:7px;display:flex;align-items:center;gap:8px;background:var(--card);
+    border:1px solid var(--line);border-radius:13px;padding:8px 11px}
+  .search input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:14.5px}
+  .chips{display:flex;gap:6px;overflow-x:auto;padding:1px 16px 5px;scrollbar-width:none;max-width:640px;margin-inline:auto;-webkit-overflow-scrolling:touch}
   .chips::-webkit-scrollbar{display:none}
   .chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--sub);
-    border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+    border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:600;cursor:pointer;font-family:inherit}
   .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
   main{padding:4px 14px 20px}
   .notice{background:var(--amber-soft);color:var(--amber);border-radius:12px;padding:10px 12px;font-size:13px;margin:6px 4px 10px;line-height:1.45}
@@ -99,16 +99,34 @@
   .more.dim{color:var(--sub);font-weight:600}
   .empty{text-align:center;color:var(--sub);padding:60px 20px;font-size:14px;line-height:1.6}
 
-  .tabbar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:640px;margin:0 auto;padding:4px 12px 2px}
-  .tabbar button{position:relative;border:0;border-radius:12px;background:transparent;color:var(--sub);font:inherit;font-size:11px;font-weight:700;letter-spacing:-.5px;
-    white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:5px 0 6px;
+  .tabbar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:640px;margin:0 auto;padding:2px 12px 1px}
+  .tabbar button{position:relative;border:0;border-radius:11px;background:transparent;color:var(--sub);font:inherit;font-size:11px;font-weight:700;letter-spacing:-.5px;
+    white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;padding:3px 0 4px;
     cursor:pointer;min-width:0;line-height:1.2;transition:background .15s,color .15s}
-  .tabbar .ic{font-size:15px;line-height:1.1;filter:grayscale(1);opacity:.55}
+  .tabbar .ic{font-size:13.5px;line-height:1.1;filter:grayscale(1);opacity:.55}
   .tabbar button.on{background:var(--ink);color:var(--bg)} .tabbar button.on .ic{filter:none;opacity:1}
   .dot{position:absolute;top:2px;left:calc(50% + 5px);min-width:15px;height:15px;border-radius:8px;background:var(--accent);color:#fff;font-size:9.5px;display:grid;place-items:center;padding:0 3px}
 
-  .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:640px;margin:0 auto;padding:2px 12px 4px}
-  .tiers button{border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:11px;padding:6px 3px;font:inherit;font-size:12.5px;font-weight:700;letter-spacing:-.2px;
+  .genres{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:640px;margin:0 auto;padding:3px 12px 2px;-webkit-overflow-scrolling:touch}
+  .genres::-webkit-scrollbar{display:none}
+  .genres button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:11px;padding:5px 10px;font:inherit;font-size:12px;font-weight:700;letter-spacing:-.2px;
+    white-space:nowrap;display:flex;align-items:center;gap:4px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+  .genres button b{font-size:11px;font-weight:800;opacity:.7}
+  .genres button.on{color:#fff;border-color:transparent}
+  .genres button.on b{opacity:.9}
+  .genres button[data-genre="dessert"].on{background:#e8566c}
+  .genres button[data-genre="korean"].on{background:#c98112}
+  .genres button[data-genre="chinese"].on{background:#c0392b}
+  .genres button[data-genre="japanese"].on{background:#3c6fb0}
+  .genre-badge{display:inline-block;font-size:11px;font-weight:800;padding:4px 8px;border-radius:999px;white-space:nowrap;line-height:1.2;color:#fff;background:rgba(20,10,5,.72)}
+  .genre-badge.g-dessert{background:#e8566c;background-image:linear-gradient(135deg,#ff9a76,#e8566c)}
+  .genre-badge.g-korean{background:#c98112;background-image:linear-gradient(135deg,#e0a33a,#c98112)}
+  .genre-badge.g-chinese{background:#c0392b;background-image:linear-gradient(135deg,#e05a45,#c0392b)}
+  .genre-badge.g-japanese{background:#3c6fb0;background-image:linear-gradient(135deg,#5a8fd6,#3c6fb0)}
+  .phbadges .genre-badge{box-shadow:0 1px 4px rgba(0,0,0,.15)}
+
+  .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:640px;margin:0 auto;padding:2px 12px 3px}
+  .tiers button{border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:11px;padding:5px 3px;font:inherit;font-size:12px;font-weight:700;letter-spacing:-.2px;
     white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
   .tiers button b{font-size:11px;font-weight:800;opacity:.7}
   .tiers button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -167,12 +185,12 @@
 <div class="topbar">
   <header>
     <div class="top">
-      <h1>디저트 <span>레이더</span></h1>
+      <h1>오늘의 맛집 <span>레이더</span></h1>
       <div class="updated" id="updated">불러오는 중…</div>
     </div>
     <label class="search">
       <span aria-hidden="true">🔍</span>
-      <input id="q" type="search" placeholder="디저트·맛·가게·지역 검색 (예: 쫀득, 버터떡)" autocomplete="off">
+      <input id="q" type="search" placeholder="맛집·메뉴·지역 검색 (예: 순대국, 어향가지)" autocomplete="off">
     </label>
   </header>
   <nav class="tabbar" id="tabs" aria-label="지역 탭">
@@ -184,6 +202,7 @@
     <button data-tab="trend"><span class="ic">🍰</span>신상</button>
     <button data-tab="fav"><span class="ic">💗</span>찜<span class="dot" id="favDot" hidden></span></button>
   </nav>
+  <div class="genres" id="genres" role="group" aria-label="장르 선택"></div>
   <div class="tiers" id="tiers" role="group" aria-label="대박·숨은맛집 구분">
     <button data-tier="all">전체 <b>0</b></button>
     <button data-tier="hit">🔥 대박맛집 <b>0</b></button>
@@ -199,7 +218,16 @@
 <div class="toast" id="toast"></div>
 
 <script>
-const FAV_KEY = "dessert-radar-favs-v1", TAB_KEY = "dessert-radar-tab";
+const FAV_KEY = "dessert-radar-favs-v1", TAB_KEY = "dessert-radar-tab", GENRE_KEY = "dessert-radar-genre";
+const GENRES = {
+  dessert: { emoji: "🍰", label: "디저트" },
+  korean: { emoji: "🍚", label: "한식" },
+  chinese: { emoji: "🥟", label: "중식" },
+  japanese: { emoji: "🍣", label: "일식" },
+};
+const GENRE_ORDER = ["all", "dessert", "korean", "chinese", "japanese"];
+const genreOf = it => (it && GENRES[it.genre]) ? it.genre : "dessert";
+const isShop = it => genreOf(it) !== "dessert";
 const BASE_CHIPS = {
   yeouido: ["전체", "더현대", "IFC몰", "여의도 카페", "진행중", "곧 종료"],
   seongsu: ["전체", "진행중", "곧 종료", "인플루언서 픽"],
@@ -211,7 +239,7 @@ const BASE_CHIPS = {
 };
 const TIERS = { hit: { short: "🔥 대박맛집" }, hidden: { short: "💎 숨은맛집" } };
 const tierOf = it => it.tier === "hit" ? "hit" : "hidden";
-const state = { items: [], trends: [], influencers: [], tab: "yeouido", chip: "전체", tier: "all", q: "", favs: {}, open: null };
+const state = { items: [], trends: [], influencers: [], tab: "yeouido", genre: "all", chip: "전체", tier: "all", q: "", favs: {}, open: null };
 
 // ---------- 저장소
 const store = {
@@ -228,6 +256,7 @@ const fmt = d => `${d.getMonth()+1}.${d.getDate()}`;
 const days = d => Math.round((d - today) / 86400000);
 
 function status(it){
+  if (isShop(it)) return { key:"live", label:"영업중", cls:"b-live" };
   const s = parse(it.start), e = parse(it.end);
   if (e && e < today) return { key:"end", label:"종료", cls:"b-end" };
   if (s && s > today) return { key:"soon", label:`오픈 D-${days(s)}`, cls:"b-soon" };
@@ -236,6 +265,7 @@ function status(it){
   return { key:"new", label: it.category === "trend" ? "신상" : "상시·기간 미정", cls:"b-new" };
 }
 function period(it){
+  if (isShop(it)) return "상시 영업";
   const s = parse(it.start), e = parse(it.end);
   if (s && e) return `${fmt(s)} ~ ${fmt(e)}`;
   if (s) return `${fmt(s)}부터`;
@@ -281,19 +311,29 @@ const byId = id => state.items.find(i => i.id === id) || state.favs[id];
 function typeChips(tab){
   if (!["seongsu", "yeonnam", "trend"].includes(tab)) return [];
   const cnt = {};
-  state.items.filter(i => i.category === tab && i.dessert_type).forEach(i => cnt[i.dessert_type] = (cnt[i.dessert_type] || 0) + 1);
+  state.items.filter(i => i.category === tab && i.dessert_type && genreOf(i) === "dessert").forEach(i => cnt[i.dessert_type] = (cnt[i.dessert_type] || 0) + 1);
   return Object.entries(cnt).sort((a,b) => b[1] - a[1]).slice(0, 6).map(([t]) => "#" + t);
 }
 
-function baseList(){
-  let list = state.tab === "fav"
+function baseSource(){
+  return state.tab === "fav"
     ? Object.values(state.favs).map(f => state.items.find(i => i.id === f.id) || f)
     : state.q ? state.items.slice() : state.items.filter(i => i.category === state.tab); // 검색은 모든 탭에서
+}
+function applySearch(list){
+  if (!state.q) return list;
+  const q = state.q.toLowerCase();
+  return list.filter(it => [it.name, it.brand, it.dessert_type, it.location, it.oneliner, it.taste, it.area,
+    GENRES[genreOf(it)].label, ...(it.picked_by || []), ...(it.flavor_tags || []), ...others(it).map(o => `${o.where} ${o.address || ""}`)].join(" ").toLowerCase().includes(q));
+}
+function tabList(){ return applySearch(baseSource()); } // 탭(+검색) 기준 전체 목록 — 장르·칩 건수 계산용
+function baseList(){
+  let list = tabList();
   const c = state.chip;
   list = list.filter(it => {
     const st = status(it).key;
     if (c === "전체") return true;
-    if (c === "진행중") return st === "live" || st === "closing";
+    if (c === "진행중") return !isShop(it) && (st === "live" || st === "closing");
     if (c === "오픈 예정") return st === "soon";
     if (c === "곧 종료") return st === "closing";
     if (c === "종료됨") return st === "end";
@@ -302,11 +342,7 @@ function baseList(){
     if (c.startsWith("#")) return it.dessert_type === c.slice(1);
     return it.area === c;
   });
-  if (state.q){
-    const q = state.q.toLowerCase();
-    list = list.filter(it => [it.name, it.brand, it.dessert_type, it.location, it.oneliner, it.taste, it.area,
-      ...(it.picked_by || []), ...(it.flavor_tags || []), ...others(it).map(o => `${o.where} ${o.address || ""}`)].join(" ").toLowerCase().includes(q));
-  }
+  if (state.genre !== "all") list = list.filter(it => genreOf(it) === state.genre);
   return list;
 }
 function visible(){
@@ -324,6 +360,22 @@ function visible(){
   });
 }
 
+// 탭·장르에 맞는 세부 칩 (디저트 모드: 기존 칩 + 맛집 지역명 / 한식·중식·일식 모드: 전체 + 해당 장르 지역명)
+function extraAreas(tab){
+  const base = BASE_CHIPS[tab] || [];
+  return [...new Set(state.items.filter(i => i.category === tab && isShop(i) && i.area).map(i => i.area))].filter(a => !base.includes(a));
+}
+function chipsFor(){
+  const tab = state.tab, g = state.genre;
+  if (g === "all" || g === "dessert") {
+    const all = [...BASE_CHIPS[tab], ...typeChips(tab), ...extraAreas(tab)];
+    return all.filter((c, i) => all.indexOf(c) === i);
+  }
+  if (tab === "fav" || tab === "trend") return ["전체"];
+  const areas = [...new Set(state.items.filter(i => i.category === tab && genreOf(i) === g && i.area).map(i => i.area))];
+  return ["전체", ...areas];
+}
+
 function heart(it){
   return `<button class="heart ${state.favs[it.id] ? "on" : ""}" data-fav="${esc(it.id)}" aria-label="찜하기">
     <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>`;
@@ -331,11 +383,11 @@ function heart(it){
 
 function card(it){
   const st = status(it), n = others(it).length, picks = it.picked_by || [];
-  const sub = subLine(it), tt = tierOf(it);
+  const sub = subLine(it), tt = tierOf(it), g = genreOf(it);
   const taste = it.taste ? `<b>맛</b> ${esc(it.taste)}` : esc(it.oneliner || "");
   return `<article class="card" data-open="${esc(it.id)}">
     <div class="ph">${img(it)}
-      <div class="phbadges"><span class="badge ${st.cls}">${st.label}</span><span class="tier-badge t-${tt}">${TIERS[tt].short}</span></div>
+      <div class="phbadges"><span class="genre-badge g-${g}">${GENRES[g].emoji} ${GENRES[g].label}</span><span class="badge ${st.cls}">${st.label}</span><span class="tier-badge t-${tt}">${TIERS[tt].short}</span></div>
       ${heart(it)}
       ${picks.length ? `<span class="pick">🎥 ${esc(picks[0])}${picks.length > 1 ? ` 외 ${picks.length - 1}` : ""} 픽</span>` : ""}
     </div>
@@ -345,7 +397,7 @@ function card(it){
       ${taste ? `<p class="taste">${taste}</p>` : ""}
       ${(it.flavor_tags || []).length ? `<div class="tags">${it.flavor_tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
       <dl class="meta">
-        <dt>📅 기간</dt><dd>${esc(period(it))}</dd>
+        ${isShop(it) ? `<dt>🕒 영업</dt><dd>${esc(period(it))}</dd>` : `<dt>📅 기간</dt><dd>${esc(period(it))}</dd>`}
         <dt>📍 위치</dt><dd>${esc(it.location || "확인 필요")}</dd>
         <dt>💰 가격</dt><dd>${esc(it.price || "확인 필요")}</dd>
       </dl>
@@ -377,7 +429,14 @@ function influencerBlock(){
 
 function render(){
   document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === state.tab));
-  const chips = [...BASE_CHIPS[state.tab], ...typeChips(state.tab)];
+  const tabOnly = tabList();
+  const gc = { all: tabOnly.length };
+  GENRE_ORDER.slice(1).forEach(g => { gc[g] = tabOnly.filter(i => genreOf(i) === g).length; });
+  $("genres").innerHTML = GENRE_ORDER.map(g => {
+    const label = g === "all" ? "전체" : `${GENRES[g].emoji} ${GENRES[g].label}`;
+    return `<button data-genre="${g}" class="${state.genre === g ? "on" : ""}" aria-pressed="${state.genre === g}">${label} <b>${gc[g]}</b></button>`;
+  }).join("");
+  const chips = chipsFor();
   if (!chips.includes(state.chip)) state.chip = "전체";
   $("chips").innerHTML = chips.map(c => `<button class="chip ${c === state.chip ? "on" : ""}" data-chip="${esc(c)}">${esc(c)}</button>`).join("");
   const n = Object.keys(state.favs).length;
@@ -395,12 +454,21 @@ function render(){
   const list = visible();
   const sample = state.items.some(i => i.sample) && state.tab !== "fav"
     ? `<div class="notice">지금 보이는 건 화면 확인용 <b>예시 데이터</b>예요. 첫 자동 수집이 끝나면 실제 정보로 바뀝니다.</div>` : "";
-  const extra = state.tab === "trend" && state.chip === "전체" && !state.q ? trendBlock() + influencerBlock() : "";
-  const emptyMsg = state.tab === "fav" ? "아직 찜한 디저트가 없어요.<br>카드의 💗를 눌러 담아 두세요."
-    : state.tier !== "all" && base.length ? `이 탭에는 ${TIERS[state.tier].short}이 없어요.<br>‘전체’를 눌러 ${base.length}개를 모두 보세요.`
-    : "조건에 맞는 디저트가 없어요.";
+  const dessertMode = state.genre === "all" || state.genre === "dessert";
+  const extra = state.tab === "trend" && state.chip === "전체" && !state.q && dessertMode ? trendBlock() + influencerBlock() : "";
+  const genreBlank = state.genre !== "all" && !tabOnly.some(i => genreOf(i) === state.genre);
+  const gname = state.genre !== "all" ? GENRES[state.genre].label : "";
+  const gemoji = state.genre !== "all" ? GENRES[state.genre].emoji : "";
+  const emptyMsg = state.tab === "fav" ? (state.genre === "all" ? "아직 찜한 맛집이 없어요.<br>카드의 💗를 눌러 담아 두세요." : `찜한 ${gname} 맛집이 아직 없어요.<br>다른 장르나 ‘전체’를 눌러 보세요.`)
+    : genreBlank ? (state.tab === "trend" && !state.q ? `${gemoji} ${gname} 맛집은 아직 신상 탭에 없어요.<br>여의도·성수·연남·부천·인천 탭에서 지역별 맛집을 골라 보세요.`
+      : state.q ? `‘${esc(state.q)}’ 검색 결과에 ${gname} 맛집이 없어요.` : `이 탭에는 ${gname} 맛집 정보가 아직 없어요.`)
+    : state.tier !== "all" && base.length ? `이 탭에는 ${TIERS[state.tier].short}이 없어요.<br>‘전체’를 눌러 ${base.length}${state.genre === "dessert" ? "개" : "곳"}를 모두 보세요.`
+    : state.genre !== "all" && state.chip !== "전체" && !list.length ? `${esc(state.chip)}에는 ${gname} 맛집이 없어요.<br>‘전체’ 칩으로 돌아가 보세요.`
+    : (state.genre === "all" ? "조건에 맞는 맛집이 없어요." : `조건에 맞는 ${gname} 맛집이 없어요.`);
+  const cntLabel = state.genre === "all" ? "맛집·디저트" : state.genre === "dessert" ? "디저트" : `${gname} 맛집`;
+  const unit = state.genre === "dessert" ? "개" : "곳";
   $("list").innerHTML = sample + extra + (list.length
-    ? `<div class="count">${state.q && state.tab !== "fav" ? `‘${esc(state.q)}’ 전체 탭 검색 · ` : ""}디저트 ${list.length}개</div><div class="grid">` + list.map(card).join("") + `</div>`
+    ? `<div class="count">${state.q && state.tab !== "fav" ? `‘${esc(state.q)}’ 전체 탭 검색 · ` : ""}${cntLabel} ${list.length}${unit}</div><div class="grid">` + list.map(card).join("") + `</div>`
     : `<div class="empty">${emptyMsg}</div>`);
 }
 
@@ -417,7 +485,8 @@ function openSheet(id, push = true){
   const it = byId(id); if (!it) return;
   state.open = id;
   const st = status(it);
-  const sub = subLine(it), tt = tierOf(it);
+  const sub = subLine(it), tt = tierOf(it), g = genreOf(it), shop = isShop(it);
+  const gbadge = `<span class="genre-badge g-${g}">${GENRES[g].emoji} ${GENRES[g].label}</span>`;
 
   // 맛
   const sw = Number.isInteger(it.sweetness) ? it.sweetness : null;
@@ -430,16 +499,19 @@ function openSheet(id, push = true){
 
   // 판매처
   const rows = [];
-  if (it.location) rows.push(placeRow("여기", it.location, [period(it), it.price].filter(Boolean).join(" · "), it.location, true));
+  if (it.location) rows.push(placeRow("여기", it.location, shop ? (it.price || "") : [period(it), it.price].filter(Boolean).join(" · "), it.location, true));
   (it.also_at || []).forEach(a => rows.push(placeRow(a.kind || "기타", a.where, [periodText(a.period), a.note].filter(Boolean).join(" · "),
     a.kind === "온라인" ? null : a.where, false)));
   (it.branches || []).forEach(b => rows.push(placeRow("매장", b.where, [b.address, b.note].filter(Boolean).join(" · "), b.address ? `${b.where} ${b.address}` : b.where, false)));
-  const where = `<div class="sec"><h3>📍 어디서 살 수 있어요? ${others(it).length ? `<span class="muted">· 다른 곳 ${others(it).length}곳</span>` : ""}</h3>
+  const where = `<div class="sec"><h3>📍 ${shop ? "어디에 있어요?" : "어디서 살 수 있어요?"} ${others(it).length ? `<span class="muted">· 다른 곳 ${others(it).length}곳</span>` : ""}</h3>
     ${rows.length ? rows.join("") : `<p class="muted">아직 다른 판매처 정보가 없어요.</p>`}</div>`;
 
-  // 같은 종류
-  const sims = it.dessert_type ? state.items.filter(o => o.id !== it.id && o.dessert_type === it.dessert_type && status(o).key !== "end").slice(0, 8) : [];
-  const sim = sims.length ? `<div class="sec"><h3>🍩 같은 ${esc(it.dessert_type)}, 다른 곳</h3><div class="sim">
+  // 같은 종류 (맛집은 같은 장르, 디저트는 같은 종류)
+  const sims = shop
+    ? state.items.filter(o => o.id !== it.id && genreOf(o) === g).slice(0, 8)
+    : (it.dessert_type ? state.items.filter(o => o.id !== it.id && o.dessert_type === it.dessert_type && genreOf(o) === "dessert" && status(o).key !== "end").slice(0, 8) : []);
+  const simTitle = shop ? `${GENRES[g].emoji} 같은 ${GENRES[g].label}, 다른 곳` : `🍩 같은 ${esc(it.dessert_type)}, 다른 곳`;
+  const sim = sims.length ? `<div class="sec"><h3>${simTitle}</h3><div class="sim">
     ${sims.map(o => `<button data-sim="${esc(o.id)}"><div class="s2">${esc(shopName(o))}</div>${menuName(o) ? `<div class="s1" style="margin-top:3px">${esc(menuName(o))}</div>` : ""}<div class="s1" style="margin-top:4px">${esc(o.price || o.location || "")}</div></button>`).join("")}
   </div></div>` : "";
 
@@ -459,7 +531,7 @@ function openSheet(id, push = true){
     <div class="ph hero">${img(it)}${credit}</div>
     <div class="sh-head">
       <div class="titles"><div class="shopname">${esc(shopName(it))}</div>${sub ? `<div class="menuname">${esc(sub)}</div>` : ""}
-        <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="tier-badge t-${tt}">${TIERS[tt].short}</span><span class="badge ${st.cls}">${st.label}</span></div>
+        <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center">${gbadge}<span class="tier-badge t-${tt}">${TIERS[tt].short}</span><span class="badge ${st.cls}">${st.label}</span></div>
         ${it.tier_reason ? `<div class="tier-note">${tt === "hit" ? "🔥" : "💎"} ${esc(it.tier_reason)}</div>` : ""}
         ${picks.length ? `<div class="picks">🎥 ${picks.join(", ")} 픽</div>` : ""}</div>
       ${heart(it)}
@@ -494,6 +566,10 @@ $("tabs").addEventListener("click", e => {
   const b = e.target.closest("button[data-tab]"); if (!b) return;
   state.tab = b.dataset.tab; state.chip = "전체"; store.set(TAB_KEY, state.tab); render(); window.scrollTo({ top: 0 });
 });
+$("genres").addEventListener("click", e => {
+  const b = e.target.closest("button[data-genre]"); if (!b) return;
+  state.genre = b.dataset.genre; state.chip = "전체"; store.set(GENRE_KEY, state.genre); render();
+});
 $("chips").addEventListener("click", e => { const b = e.target.closest("[data-chip]"); if (b){ state.chip = b.dataset.chip; render(); } });
 $("tiers").addEventListener("click", e => { const b = e.target.closest("button[data-tier]"); if (b){ state.tier = b.dataset.tier; render(); } });
 $("q").addEventListener("input", e => { state.q = e.target.value.trim(); render(); });
@@ -516,6 +592,8 @@ $("dim").addEventListener("click", () => closeSheet());
   const t = store.get(TAB_KEY);
   if (t && BASE_CHIPS[t]) state.tab = t;
   else { state.tab = "yeouido"; store.set(TAB_KEY, "yeouido"); }
+  const gsaved = store.get(GENRE_KEY);
+  if (gsaved && (gsaved === "all" || GENRES[gsaved])) state.genre = gsaved;
   try {
     const res = await fetch(`data.json?v=${Date.now()}`, { cache: "no-store" });
     const data = await res.json();
