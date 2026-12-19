@@ -6,7 +6,7 @@
 
 ```
 index.html                    # 화면 (탭 7개: 여의도·성수·연남·부천·인천·신상·찜 + 디저트 상세 시트, 찜은 브라우저에 저장)
-data.json                     # 매일 자동 갱신 (처음엔 예시 데이터)
+data.json                     # 매일 자동 갱신 (처음엔 예시 데이터) · 항목마다 tier("hit" 대박맛집 / "hidden" 숨은맛집)·tier_reason 포함
 scripts/collect.py            # 수집·추출·보강 스크립트 (표준 라이브러리만 사용)
 .github/workflows/update.yml  # 매일 09:00 KST 수집 → 커밋 → Pages 배포
 ```

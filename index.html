@@ -51,7 +51,12 @@
   .body{padding:12px 14px 12px}
   .ph{position:relative;aspect-ratio:4/3;background:var(--choco-soft);overflow:hidden}
   .ph img{width:100%;height:100%;object-fit:cover;display:block}
-  .ph .badge{position:absolute;left:10px;top:10px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+  .phbadges{position:absolute;left:10px;top:10px;display:flex;align-items:center;gap:5px;max-width:calc(100% - 62px);flex-wrap:wrap}
+  .phbadges .badge{box-shadow:0 1px 4px rgba(0,0,0,.15)}
+  .tier-badge{display:inline-block;font-size:11.5px;font-weight:800;padding:4px 8px;border-radius:999px;white-space:nowrap;line-height:1.2;color:#fff}
+  .t-hit{background:#e8566c;background-image:linear-gradient(135deg,#ff7a59,#e8566c)}
+  .t-hidden{background:#2f9e8f;background-image:linear-gradient(135deg,#3fb8a9,#2f9e8f)}
+  .tier-note{margin-top:7px;font-size:12.5px;color:var(--sub);font-weight:600;line-height:1.4}
   .pick{position:absolute;right:10px;bottom:10px;background:rgba(20,10,5,.72);color:#fff;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px)}
   .ph .heart{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.88)}
   .credit{position:absolute;left:10px;bottom:8px;font-size:10.5px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6);text-decoration:none;opacity:.9}
@@ -101,6 +106,15 @@
   .tabbar .ic{font-size:15px;line-height:1.1;filter:grayscale(1);opacity:.55}
   .tabbar button.on{background:var(--ink);color:var(--bg)} .tabbar button.on .ic{filter:none;opacity:1}
   .dot{position:absolute;top:2px;left:calc(50% + 5px);min-width:15px;height:15px;border-radius:8px;background:var(--accent);color:#fff;font-size:9.5px;display:grid;place-items:center;padding:0 3px}
+
+  .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:640px;margin:0 auto;padding:2px 12px 4px}
+  .tiers button{border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:11px;padding:6px 3px;font:inherit;font-size:12.5px;font-weight:700;letter-spacing:-.2px;
+    white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+  .tiers button b{font-size:11px;font-weight:800;opacity:.7}
+  .tiers button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .tiers button.on b{opacity:.85}
+  .tiers button[data-tier="hit"].on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .tiers button[data-tier="hidden"].on{background:var(--mint);border-color:var(--mint);color:#fff}
 
   /* 상세 시트 */
   .dim-bg{position:fixed;inset:0;background:rgba(20,10,5,.45);opacity:0;pointer-events:none;transition:.25s;z-index:20}
@@ -170,6 +184,11 @@
     <button data-tab="trend"><span class="ic">🍰</span>신상</button>
     <button data-tab="fav"><span class="ic">💗</span>찜<span class="dot" id="favDot" hidden></span></button>
   </nav>
+  <div class="tiers" id="tiers" role="group" aria-label="대박·숨은맛집 구분">
+    <button data-tier="all">전체 <b>0</b></button>
+    <button data-tier="hit">🔥 대박맛집 <b>0</b></button>
+    <button data-tier="hidden">💎 숨은맛집 <b>0</b></button>
+  </div>
   <div class="chips" id="chips"></div>
 </div>
 
@@ -190,7 +209,9 @@ const BASE_CHIPS = {
   trend: ["전체", "편의점", "프랜차이즈", "진행중", "곧 종료"],
   fav: ["전체", "진행중", "종료됨"],
 };
-const state = { items: [], trends: [], influencers: [], tab: "yeouido", chip: "전체", q: "", favs: {}, open: null };
+const TIERS = { hit: { short: "🔥 대박맛집" }, hidden: { short: "💎 숨은맛집" } };
+const tierOf = it => it.tier === "hit" ? "hit" : "hidden";
+const state = { items: [], trends: [], influencers: [], tab: "yeouido", chip: "전체", tier: "all", q: "", favs: {}, open: null };
 
 // ---------- 저장소
 const store = {
@@ -264,7 +285,7 @@ function typeChips(tab){
   return Object.entries(cnt).sort((a,b) => b[1] - a[1]).slice(0, 6).map(([t]) => "#" + t);
 }
 
-function visible(){
+function baseList(){
   let list = state.tab === "fav"
     ? Object.values(state.favs).map(f => state.items.find(i => i.id === f.id) || f)
     : state.q ? state.items.slice() : state.items.filter(i => i.category === state.tab); // 검색은 모든 탭에서
@@ -286,6 +307,10 @@ function visible(){
     list = list.filter(it => [it.name, it.brand, it.dessert_type, it.location, it.oneliner, it.taste, it.area,
       ...(it.picked_by || []), ...(it.flavor_tags || []), ...others(it).map(o => `${o.where} ${o.address || ""}`)].join(" ").toLowerCase().includes(q));
   }
+  return list;
+}
+function visible(){
+  const list = baseList().filter(it => state.tier === "all" || tierOf(it) === state.tier);
   const rank = { closing:0, live:1, soon:2, new:3, end:4 };
   return list.sort((a,b) => {
     const r = rank[status(a).key] - rank[status(b).key];
@@ -306,11 +331,11 @@ function heart(it){
 
 function card(it){
   const st = status(it), n = others(it).length, picks = it.picked_by || [];
-  const sub = subLine(it);
+  const sub = subLine(it), tt = tierOf(it);
   const taste = it.taste ? `<b>맛</b> ${esc(it.taste)}` : esc(it.oneliner || "");
   return `<article class="card" data-open="${esc(it.id)}">
     <div class="ph">${img(it)}
-      <span class="badge ${st.cls}">${st.label}</span>
+      <div class="phbadges"><span class="badge ${st.cls}">${st.label}</span><span class="tier-badge t-${tt}">${TIERS[tt].short}</span></div>
       ${heart(it)}
       ${picks.length ? `<span class="pick">🎥 ${esc(picks[0])}${picks.length > 1 ? ` 외 ${picks.length - 1}` : ""} 픽</span>` : ""}
     </div>
@@ -358,6 +383,15 @@ function render(){
   const n = Object.keys(state.favs).length;
   $("favDot").hidden = !n; $("favDot").textContent = n;
 
+  const base = baseList();
+  const tc = { all: base.length, hit: base.filter(i => tierOf(i) === "hit").length };
+  tc.hidden = tc.all - tc.hit;
+  document.querySelectorAll("#tiers button").forEach(b => {
+    const t = b.dataset.tier;
+    b.classList.toggle("on", t === state.tier);
+    const c = b.querySelector("b"); if (c) c.textContent = tc[t];
+  });
+
   const list = visible();
   const sample = state.items.some(i => i.sample) && state.tab !== "fav"
     ? `<div class="notice">지금 보이는 건 화면 확인용 <b>예시 데이터</b>예요. 첫 자동 수집이 끝나면 실제 정보로 바뀝니다.</div>` : "";
@@ -380,7 +414,7 @@ function openSheet(id, push = true){
   const it = byId(id); if (!it) return;
   state.open = id;
   const st = status(it);
-  const sub = subLine(it);
+  const sub = subLine(it), tt = tierOf(it);
 
   // 맛
   const sw = Number.isInteger(it.sweetness) ? it.sweetness : null;
@@ -422,7 +456,8 @@ function openSheet(id, push = true){
     <div class="ph hero">${img(it)}${credit}</div>
     <div class="sh-head">
       <div class="titles"><div class="shopname">${esc(shopName(it))}</div>${sub ? `<div class="menuname">${esc(sub)}</div>` : ""}
-        <div style="margin-top:8px"><span class="badge ${st.cls}">${st.label}</span></div>
+        <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="tier-badge t-${tt}">${TIERS[tt].short}</span><span class="badge ${st.cls}">${st.label}</span></div>
+        ${it.tier_reason ? `<div class="tier-note">${tt === "hit" ? "🔥" : "💎"} ${esc(it.tier_reason)}</div>` : ""}
         ${picks.length ? `<div class="picks">🎥 ${picks.join(", ")} 픽</div>` : ""}</div>
       ${heart(it)}
     </div>
@@ -457,6 +492,7 @@ $("tabs").addEventListener("click", e => {
   state.tab = b.dataset.tab; state.chip = "전체"; store.set(TAB_KEY, state.tab); render(); window.scrollTo({ top: 0 });
 });
 $("chips").addEventListener("click", e => { const b = e.target.closest("[data-chip]"); if (b){ state.chip = b.dataset.chip; render(); } });
+$("tiers").addEventListener("click", e => { const b = e.target.closest("button[data-tier]"); if (b){ state.tier = b.dataset.tier; render(); } });
 $("q").addEventListener("input", e => { state.q = e.target.value.trim(); render(); });
 $("list").addEventListener("click", e => {
   const k = e.target.closest("[data-kw]"); if (k){ state.q = k.dataset.kw; $("q").value = state.q; render(); window.scrollTo({ top: 0 }); return; }

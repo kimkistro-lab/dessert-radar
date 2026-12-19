@@ -628,6 +628,12 @@ def merge(old_items, new_items):
             by_id[it["id"]] = it
     out = []
     for it in by_id.values():
+        # 맛집 구분(대박맛집/숨은맛집): 기존 항목은 유지, 새로 수집된 항목만 기본값 부여
+        if not it.get("tier"):
+            if it.get("category") == "trend":
+                it["tier"], it["tier_reason"] = "hit", "전국 편의점·프랜차이즈 신상"
+            else:
+                it["tier"], it["tier_reason"] = "hidden", "새로 발견된 가게"
         end = parse_date(it.get("end"))
         if end and end < TODAY:
             continue
