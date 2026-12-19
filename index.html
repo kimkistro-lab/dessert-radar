@@ -55,7 +55,7 @@
   .phbadges .badge{box-shadow:0 1px 4px rgba(0,0,0,.15)}
   .tier-badge{display:inline-block;font-size:11.5px;font-weight:800;padding:4px 8px;border-radius:999px;white-space:nowrap;line-height:1.2;color:#fff}
   .t-hit{background:#e8566c;background-image:linear-gradient(135deg,#ff7a59,#e8566c)}
-  .t-hidden{background:#2f9e8f;background-image:linear-gradient(135deg,#3fb8a9,#2f9e8f)}
+  .t-hidden{background:#238b7e;background-image:linear-gradient(135deg,#2aa595,#238b7e)}
   .tier-note{margin-top:7px;font-size:12.5px;color:var(--sub);font-weight:600;line-height:1.4}
   .pick{position:absolute;right:10px;bottom:10px;background:rgba(20,10,5,.72);color:#fff;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px)}
   .ph .heart{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.88)}
@@ -396,9 +396,12 @@ function render(){
   const sample = state.items.some(i => i.sample) && state.tab !== "fav"
     ? `<div class="notice">지금 보이는 건 화면 확인용 <b>예시 데이터</b>예요. 첫 자동 수집이 끝나면 실제 정보로 바뀝니다.</div>` : "";
   const extra = state.tab === "trend" && state.chip === "전체" && !state.q ? trendBlock() + influencerBlock() : "";
+  const emptyMsg = state.tab === "fav" ? "아직 찜한 디저트가 없어요.<br>카드의 💗를 눌러 담아 두세요."
+    : state.tier !== "all" && base.length ? `이 탭에는 ${TIERS[state.tier].short}이 없어요.<br>‘전체’를 눌러 ${base.length}개를 모두 보세요.`
+    : "조건에 맞는 디저트가 없어요.";
   $("list").innerHTML = sample + extra + (list.length
     ? `<div class="count">${state.q && state.tab !== "fav" ? `‘${esc(state.q)}’ 전체 탭 검색 · ` : ""}디저트 ${list.length}개</div><div class="grid">` + list.map(card).join("") + `</div>`
-    : `<div class="empty">${state.tab === "fav" ? "아직 찜한 디저트가 없어요.<br>카드의 💗를 눌러 담아 두세요." : "조건에 맞는 디저트가 없어요."}</div>`);
+    : `<div class="empty">${emptyMsg}</div>`);
 }
 
 // ---------- 상세 시트
