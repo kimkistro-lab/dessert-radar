@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T16:10+09:00",
+ "updated_at": "2026-12-19T23:38+09:00",
  "mode": "live",
  "items": [
   {
@@ -2905,6 +2905,138 @@
    "also_at": [],
    "branches": [],
    "sweetness": null,
+   "id": "kr-yeouido-04",
+   "category": "yeouido",
+   "genre": "korean",
+   "area": "여의도",
+   "brand": "고방채 서여의도 KBS 3호점",
+   "name": "한정식·보리굴비",
+   "dessert_type": "한식 · 한정식",
+   "location": "국회의사당역 4번 출구 도보 3분 · 서울 영등포구 국회대로62길 25 한국교육시설안전원 1층",
+   "price": "점심 고방수라상 59,000원 · 저녁 고방수라상 69,000원 · 점심 가마솥 전복죽 정식 30,000원 · 민물장어 양념구이 정식 55,000원 · 한우 불낙전골 45,000원",
+   "oneliner": "국회의사당역 4번 출구, 룸·단체석 갖춘 모던 한식주점",
+   "mentions": 4141,
+   "taste": "가마솥에 지은 전복죽 정식과 제철 해산물, 한우 불낙전골을 차려 내는 모던 한식주점이에요. 룸(3~6인)과 단체석(6~18인)이 있어 상견례·가족모임·회식 장소로 인기 있고, 평일엔 점심 특선과 요일별 할인이 있어요.",
+   "flavor_tags": [
+    "정갈",
+    "진한",
+    "담백"
+   ],
+   "tip": "월~금 11:00~22:30 / 토 11:00~22:00 / 일요일 휴무 (브레이크 15:00~17:00) · 룸 3~6인 · 단체석 6~18인 · 예약 · 주차 · 유아의자",
+   "tier": "hit",
+   "tier_reason": "여의도 한식 1위(네이버 4.86·방문자 리뷰 4,141건·블로그 840건)",
+   "image": "https://eatrank.co.kr/img/store/1907989313/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1907989313/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/고방채-서여의도-KBS-3호점"
+   },
+   "source": "https://eatrank.co.kr/매장/고방채-서여의도-KBS-3호점",
+   "reviews": [
+    {
+     "title": "EatRank — 고방채 서여의도 KBS 3호점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/고방채-서여의도-KBS-3호점"
+    },
+    {
+     "title": "네이버 플레이스 — 고방채 서여의도 KBS 3호점",
+     "link": "https://m.place.naver.com/restaurant/1907989313/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-yeouido-05",
+   "category": "yeouido",
+   "genre": "korean",
+   "area": "여의도",
+   "brand": "진주집",
+   "name": "냉콩국수·비빔국수",
+   "dessert_type": "한식 · 콩국수",
+   "location": "여의도역 5번 출구 도보 4분 · 서울 영등포구 국제금융로6길 33 지하 1층",
+   "price": "냉콩국수 15,000원 · 비빔국수 12,000원 · 닭칼국수 12,000원 · 접시만두 12,000원 · 육개장칼국수 12,000원(10~3월)",
+   "oneliner": "여의도 직장인의 점심 대명사, 걸쭉한 냉콩국수와 접시만두",
+   "mentions": 11639,
+   "taste": "진하게 갈아낸 콩물이 걸쭉하고 고소한 냉콩국수와 새콤달콤한 비빔국수가 시그니처예요. 뜨끈한 닭칼국수와 큼직한 접시만두를 곁들이기 좋고, 지하 1층 넓은 매장이라 회전이 빨라요.",
+   "flavor_tags": [
+    "고소",
+    "담백",
+    "시원"
+   ],
+   "tip": "월~금 10:00~20:00 / 토 10:00~19:00 / 일요일 휴무 · 지하 1층 · 점심 피크 웨이팅 · 주차",
+   "tier": "hit",
+   "tier_reason": "방문자 리뷰 11,639건·블로그 10,852건, 여의도 콩국수 대표",
+   "image": "https://eatrank.co.kr/img/store/11678773/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/11678773/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/진주집"
+   },
+   "source": "https://eatrank.co.kr/매장/진주집",
+   "reviews": [
+    {
+     "title": "EatRank — 진주집 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/진주집"
+    },
+    {
+     "title": "네이버 플레이스 — 진주집",
+     "link": "https://m.place.naver.com/restaurant/11678773/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-yeouido-06",
+   "category": "yeouido",
+   "genre": "korean",
+   "area": "여의도",
+   "brand": "이도 여의도",
+   "name": "셰프의 육회·한우국밥",
+   "dessert_type": "한식 · 한우국밥",
+   "location": "여의도역 5번 출구 도보 11분 · 서울 영등포구 국제금융로8길 2 지하1층 B107호",
+   "price": "셰프의 육회 39,000원 · 숯불 경상도식 한우국밥 18,500원 · 명란감자전 19,500원 · 트러플 메밀 막국수 19,500원 · 초리조 김치볶음밥 22,000원",
+   "oneliner": "네이버 4.94점, 숯불 한우국밥과 셰프 육회를 내는 한식주점",
+   "mentions": 962,
+   "taste": "숯불 향을 입힌 경상도식 한우국밥은 국물이 진하고 고기가 푸짐해요. 쫄깃한 셰프의 육회와 명란감자전, 초리조 김치볶음밥 같은 안주도 수준급이고, 점심엔 국밥·덮밥 정식이 나와요.",
+   "flavor_tags": [
+    "진한",
+    "불향",
+    "고소"
+   ],
+   "tip": "월~금 11:00~23:00 / 토·일 12:00~22:00 (브레이크 15:00~17:00) · 지하1층 B107호 · 룸 4~8인 · 단체석 · 노키즈존 · 예약 · 주차",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.94점·방문자 리뷰 962건, 아직 덜 알려진 한우국밥·육회 전문",
+   "image": "https://eatrank.co.kr/img/store/1173069290/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1173069290/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/이도-여의도"
+   },
+   "source": "https://eatrank.co.kr/매장/이도-여의도",
+   "reviews": [
+    {
+     "title": "EatRank — 이도 여의도 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/이도-여의도"
+    },
+    {
+     "title": "네이버 플레이스 — 이도 여의도",
+     "link": "https://m.place.naver.com/restaurant/1173069290/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
    "id": "cn-yeouido-01",
    "category": "yeouido",
    "genre": "chinese",
@@ -3028,6 +3160,138 @@
     {
      "title": "네이버 블로그 — 여의도 중식당 룸 '가양'",
      "link": "https://m.blog.naver.com/yunjs1285/223311197731"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-yeouido-04",
+   "category": "yeouido",
+   "genre": "chinese",
+   "area": "여의도",
+   "brand": "무탄 여의도점",
+   "name": "스테이크 트러플 자장면·표고버섯 덴뿌라",
+   "dessert_type": "중식 · 자장면",
+   "location": "여의도역 1번 출구 도보 1분 · 서울 영등포구 의사당대로 96 TP타워 2층 201, 202호",
+   "price": "인기요리 3종 선택 세트 99,000원 · 스테이크 트러플 자장면 35,000원 · 하프 27,000원 · 풍미 표고버섯 덴뿌라 39,000원 · 마카롱 멘보샤 22,000원 · 약돌돼지 볶음탕수육 49,000원",
+   "oneliner": "여의도역 1번 출구 TP타워, 스테이크 트러플 자장면의 모던 중식",
+   "mentions": 10038,
+   "taste": "트러플 향이 진하게 퍼지는 스테이크 자장면과 마카롱처럼 바삭한 멘보샤가 시그니처예요. 표고버섯 덴뿌라, 약돌돼지 탕수육 같은 요리를 3종 세트로 골라 먹기 좋아 회식·모임에 인기예요.",
+   "flavor_tags": [
+    "트러플",
+    "바삭",
+    "진한"
+   ],
+   "tip": "매일 11:00~22:00 · 단체 · 예약 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "여의도 맛집 전체 1위(네이버 4.87·방문자 리뷰 10,038건)",
+   "image": "https://eatrank.co.kr/img/store/1971705948/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1971705948/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/무탄-여의도점"
+   },
+   "source": "https://eatrank.co.kr/매장/무탄-여의도점",
+   "reviews": [
+    {
+     "title": "EatRank — 무탄 여의도점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/무탄-여의도점"
+    },
+    {
+     "title": "네이버 플레이스 — 무탄 여의도점",
+     "link": "https://m.place.naver.com/restaurant/1971705948/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-yeouido-05",
+   "category": "yeouido",
+   "genre": "chinese",
+   "area": "여의도",
+   "brand": "신홍러우 여의도점",
+   "name": "시그니처 베이징덕·트러플 자장면",
+   "dessert_type": "중식 · 베이징덕",
+   "location": "여의나루역 4번 출구 도보 6분 · 서울 영등포구 국제금융로 39 브라이튼 여의도 B1F 102호",
+   "price": "시그니처 베이징덕 120,000원 · 시그니처 블랙 트러플 베이징덕 190,000원 · 트러플 스테이크 짜장면 28,000원 · 보양 낙지 짜장면 25,000원 · 흑마늘 탕수육 38,000~57,000원",
+   "oneliner": "여의나루역 브라이튼 지하, 베이징덕과 트러플 중식 룸다이닝",
+   "mentions": 2116,
+   "taste": "바삭한 껍질의 베이징덕을 채소·꽃빵과 함께 싸 먹고, 트러플 스테이크 짜장면과 흑마늘 탕수육이 대표예요. 룸이 2인부터 42인까지 있어 상견례·회식 장소로 좋아요.",
+   "flavor_tags": [
+    "불향",
+    "진한",
+    "고급"
+   ],
+   "tip": "월~금 10:50~22:00 / 토·일 11:00~22:00 (브레이크 15:00~17:00) · 룸 2~42인 · 단체석 6~28인 · 예약 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.88·방문자 리뷰 2,116건·블로그 2,038건, 여의도 베이징덕 인기",
+   "image": "https://eatrank.co.kr/img/store/1332012839/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1332012839/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/신홍러우-여의도점"
+   },
+   "source": "https://eatrank.co.kr/매장/신홍러우-여의도점",
+   "reviews": [
+    {
+     "title": "EatRank — 신홍러우 여의도점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/신홍러우-여의도점"
+    },
+    {
+     "title": "네이버 플레이스 — 신홍러우 여의도점",
+     "link": "https://m.place.naver.com/restaurant/1332012839/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-yeouido-06",
+   "category": "yeouido",
+   "genre": "chinese",
+   "area": "여의도",
+   "brand": "차이윤 서여의도점",
+   "name": "탕수육·고추잡채",
+   "dessert_type": "중식 · 탕수육",
+   "location": "국회의사당역 1번 출구 도보 5분 · 서울 영등포구 국회대로 800 여의도파라곤 1층 113호",
+   "price": "점심세트 38,000~58,000원 · 차이윤 특선 양장피 48,000원 · 어향가지튀김 32,000~42,000원 · 동파육 48,000~58,000원 · 짜장면 9,000원",
+   "oneliner": "전 좌석 단독룸 24개, 국회의사당역 가족모임 중식당",
+   "mentions": 3332,
+   "taste": "과일로 낸 새콤달콤한 소스의 한돈 등심 탕수육과 불향 살아 있는 고추잡채&꽃빵이 잘 어울려요. 어향가지튀김·양장피 같은 요리도 깔끔하고, 룸마다 개별 에어컨이 있어 모임에 편해요.",
+   "flavor_tags": [
+    "바삭",
+    "새콤달콤",
+    "불향"
+   ],
+   "tip": "월~금 11:00~21:30 / 토요일 휴무 / 일 11:00~20:30 (브레이크 15:00~17:00) · 룸 2~20인 · 건물 지하주차 2시간 무료",
+   "tier": "hidden",
+   "tier_reason": "전 좌석 단독룸 24개, 가족모임·상견례 입소문(네이버 4.84·리뷰 3,332건)",
+   "image": "https://eatrank.co.kr/img/store/1301313289/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1301313289/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/차이윤-서여의도점"
+   },
+   "source": "https://eatrank.co.kr/매장/차이윤-서여의도점",
+   "reviews": [
+    {
+     "title": "EatRank — 차이윤 서여의도점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/차이윤-서여의도점"
+    },
+    {
+     "title": "네이버 플레이스 — 차이윤 서여의도점",
+     "link": "https://m.place.naver.com/restaurant/1301313289/home"
     }
    ]
   },
@@ -3169,6 +3433,138 @@
    "also_at": [],
    "branches": [],
    "sweetness": null,
+   "id": "jp-yeouido-04",
+   "category": "yeouido",
+   "genre": "japanese",
+   "area": "여의도",
+   "brand": "후라토식당 여의도직영점",
+   "name": "규카츠·반숙 오므라이스",
+   "dessert_type": "일식 · 규카츠",
+   "location": "여의도역 3번 출구 도보 2분 · 서울 영등포구 국제금융로2길 32 여의도 파이낸스타워 3층 후라토식당",
+   "price": "규카츠 19,500원 · 반숙 오므라이스 14,500원 · 스테키 정식 19,500원 · 야마가타 민치카레 14,500원 · 니꾸 온우동 11,000원",
+   "oneliner": "여의도역 3번 출구 파이낸스타워 3층, 규카츠·오므라이스",
+   "mentions": 5947,
+   "taste": "겉은 바삭하고 속은 부드러운 규카츠와 반숙 오므라이스, 야마가타 민치카레가 대표예요. 1인석이 있어 혼밥하기 좋고 11,000원 우동·덮밥 메뉴도 알차요.",
+   "flavor_tags": [
+    "바삭",
+    "부드러움",
+    "고소"
+   ],
+   "tip": "월~금 11:00~21:00 / 토·일 11:30~21:30 (브레이크 14:30~17:00) · 1인석 · 예약 · 포장",
+   "tier": "hit",
+   "tier_reason": "여의도 일식 2위(네이버 4.76·방문자 리뷰 5,947건)",
+   "image": "https://eatrank.co.kr/img/store/1483440401/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1483440401/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/후라토식당-여의도직영점"
+   },
+   "source": "https://eatrank.co.kr/매장/후라토식당-여의도직영점",
+   "reviews": [
+    {
+     "title": "EatRank — 후라토식당 여의도직영점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/후라토식당-여의도직영점"
+    },
+    {
+     "title": "네이버 플레이스 — 후라토식당 여의도직영점",
+     "link": "https://m.place.naver.com/restaurant/1483440401/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-yeouido-05",
+   "category": "yeouido",
+   "genre": "japanese",
+   "area": "여의도",
+   "brand": "스시유 여의도점",
+   "name": "오마카세 런치 코스·스시",
+   "dessert_type": "일식 · 오마카세",
+   "location": "여의나루역 4번 출구 도보 6분 · 서울 영등포구 국제금융로 39 브라이튼 2층 203, 204, 205호",
+   "price": "런치 코스 68,000원 · 런치 스폐셜 코스 88,000원 · 정식 메뉴 53,000원 · 올 데이 코스 108,000원 · 시그니처 코스 188,000원",
+   "oneliner": "네이버 4.97점, 여의나루역 브라이튼 2층 스시 오마카세",
+   "mentions": 891,
+   "taste": "제철 생선으로 차려지는 오마카세 코스가 평점 4.97을 받을 만큼 정교해요. 68,000원 런치 코스부터 188,000원 시그니처 코스까지 예산에 맞춰 고를 수 있고, 룸 2~22인이라 조용한 모임에도 좋아요.",
+   "flavor_tags": [
+    "신선",
+    "담백",
+    "고소"
+   ],
+   "tip": "월~금 11:00~22:00 / 토·일 11:30~22:00 (브레이크 15:00~17:00) · 룸 2~22인 · 예약 · 주차",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.97점·방문자 리뷰 891건, 아직 덜 알려진 오마카세",
+   "image": "https://eatrank.co.kr/img/store/1891981232/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1891981232/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/스시유-여의도점"
+   },
+   "source": "https://eatrank.co.kr/매장/스시유-여의도점",
+   "reviews": [
+    {
+     "title": "EatRank — 스시유 여의도점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/스시유-여의도점"
+    },
+    {
+     "title": "네이버 플레이스 — 스시유 여의도점",
+     "link": "https://m.place.naver.com/restaurant/1891981232/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-yeouido-06",
+   "category": "yeouido",
+   "genre": "japanese",
+   "area": "여의도",
+   "brand": "유주키친",
+   "name": "재패니즈 살몬 오젠·명란 토스트",
+   "dessert_type": "일식 · 살몬 오젠",
+   "location": "여의도역 3번 출구 도보 8분 · 서울 영등포구 국제금융로 10 L1층",
+   "price": "재패니즈 살몬 오젠 25,000원 · 아보카도 명란 토스트 플레이트 23,000원 · 살몬 아보카도 대파 크림치즈 갈레트 25,000원 · 명란 레몬 버터 파스타 22,000원 · 단새우 유주 소바 23,000원",
+   "oneliner": "IFC몰 L1층, 살몬 오젠과 갈레트를 내는 일본풍 캐주얼 다이닝",
+   "mentions": 2480,
+   "taste": "연어를 올린 재패니즈 살몬 오젠과 아보카도 명란 토스트, 크림치즈 갈레트가 대표예요. IFC몰 L1층이라 쇼핑 중 가볍게 한 끼 하기 좋고, 브레이크 없이 매일 10:00~22:00 열어요.",
+   "flavor_tags": [
+    "고소",
+    "크리미",
+    "신선"
+   ],
+   "tip": "매일 10:00~22:00 · 단체석 4~8인 · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.86·방문자 리뷰 2,480건, 연어·명란 중심 캐주얼 일식",
+   "image": "https://eatrank.co.kr/img/store/2035483926/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2035483926/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/유주키친"
+   },
+   "source": "https://eatrank.co.kr/매장/유주키친",
+   "reviews": [
+    {
+     "title": "EatRank — 유주키친 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/유주키친"
+    },
+    {
+     "title": "네이버 플레이스 — 유주키친",
+     "link": "https://m.place.naver.com/restaurant/2035483926/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
    "id": "kr-seongsu-01",
    "category": "seongsu",
    "genre": "korean",
@@ -3292,6 +3688,138 @@
     {
      "title": "네이버 블로그 — 성수 시치미 한식정식 (2026)",
      "link": "https://m.blog.naver.com/lcy7247/224241289520"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-seongsu-04",
+   "category": "seongsu",
+   "genre": "korean",
+   "area": "성수",
+   "brand": "최가네샤브버섯칼국수 성수직영점",
+   "name": "스페셜 샤브샤브·버섯칼국수",
+   "dessert_type": "한식 · 샤브샤브",
+   "location": "뚝섬역 8번 출구 도보 7분 · 서울 성동구 서울숲6길 12 1층",
+   "price": "스페셜 샤브샤브 19,000원 · 스몰 샤브샤브 16,000원 · 버섯매운탕칼국수 14,000원 · 바싹불고기 12,000원 · 칼라물만두 8,000원 · 고기 추가 100g 12,000원",
+   "oneliner": "뚝섬역 서울숲6길, 소고기 샤브와 버섯칼국수를 푸짐하게",
+   "mentions": 10199,
+   "taste": "진한 버섯육수에 소고기와 야채를 익혀 먹는 샤브샤브와 쫄깃한 칼국수, 바싹불고기를 함께 즐겨요. 가성비 좋은 스몰 사이즈와 비건 메뉴가 있고, 테라스·연인석이 있어요.",
+   "flavor_tags": [
+    "시원",
+    "진한",
+    "담백"
+   ],
+   "tip": "매일 11:00~21:00 (브레이크 15:00~17:00) · 테라스 · 예약 · 포장",
+   "tier": "hit",
+   "tier_reason": "성수 한식 1위(네이버 4.88·방문자 리뷰 10,199건)",
+   "image": "https://eatrank.co.kr/img/store/1057578328/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1057578328/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/최가네샤브버섯칼국수-성수직영점"
+   },
+   "source": "https://eatrank.co.kr/매장/최가네샤브버섯칼국수-성수직영점",
+   "reviews": [
+    {
+     "title": "EatRank — 최가네샤브버섯칼국수 성수직영점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/최가네샤브버섯칼국수-성수직영점"
+    },
+    {
+     "title": "네이버 플레이스 — 최가네샤브버섯칼국수 성수직영점",
+     "link": "https://m.place.naver.com/restaurant/1057578328/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-seongsu-05",
+   "category": "seongsu",
+   "genre": "korean",
+   "area": "성수",
+   "brand": "실비옥",
+   "name": "소고기미역전골·제육정식",
+   "dessert_type": "한식 · 미역전골",
+   "location": "성수역 3번 출구 도보 2분 · 서울 성동구 아차산로 126 지하1층 B107호",
+   "price": "소고기미역전골 13,900원 · 소갈비전골 14,900원 · 오징어미나리전골 14,900원 · 제육정식 11,900원 · 소고기미역국 9,900원 · 순살갈비탕 9,900원",
+   "oneliner": "성수역 3번 출구 지하, 9,900원 미역국·갈비탕 백반",
+   "mentions": 5759,
+   "taste": "소고기가 듬뿍 들어간 미역전골과 오징어미나리전골이 대표로, 1만 원대 국물 요리가 잘 나와요. 제육정식·LA갈비찜 정식 같은 백반 메뉴가 있어 평일 점심에 직장인이 많고, 평일 점심은 2천 원 할인돼요.",
+   "flavor_tags": [
+    "담백",
+    "시원",
+    "구수"
+   ],
+   "tip": "매일 11:00~23:00 (브레이크 15:00~17:00) · 예약 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.86·방문자 리뷰 5,759건, 성수역 백반 맛집",
+   "image": "https://eatrank.co.kr/img/store/2026535112/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2026535112/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/실비옥"
+   },
+   "source": "https://eatrank.co.kr/매장/실비옥",
+   "reviews": [
+    {
+     "title": "EatRank — 실비옥 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/실비옥"
+    },
+    {
+     "title": "네이버 플레이스 — 실비옥",
+     "link": "https://m.place.naver.com/restaurant/2026535112/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-seongsu-06",
+   "category": "seongsu",
+   "genre": "korean",
+   "area": "성수",
+   "brand": "금금 성수점",
+   "name": "보리된장국수·들기름 통밀국수",
+   "dessert_type": "한식 · 국수",
+   "location": "성수역 3번 출구 도보 10분 · 서울 성동구 성수이로12길 11 1층 101호",
+   "price": "보리된장국수(한국식 마제소바) 13,500원 · 들기름 통밀국수 10,500원 · 묵은지 문어국수 13,500원 · 미나리 소갈비국밥 15,000원 · 소갈비국수 15,000원 · 명란새우감자전 19,000원",
+   "oneliner": "성수 골목 국수집, 보리된장국수와 들기름 통밀국수",
+   "mentions": 3963,
+   "taste": "구수한 보리된장국수와 고소한 들기름 통밀국수가 시그니처예요. 묵은지 문어국수, 미나리 소갈비국밥처럼 제철 재료를 올린 국밥도 있고, 혼밥하기 좋은 매장이에요.",
+   "flavor_tags": [
+    "구수",
+    "고소",
+    "담백"
+   ],
+   "tip": "매일 11:00~21:00 (브레이크 15:00~17:00) · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.88·방문자 리뷰 3,963건, 성수 안쪽 국수 전문",
+   "image": "https://eatrank.co.kr/img/store/1818902068/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1818902068/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/금금-성수점"
+   },
+   "source": "https://eatrank.co.kr/매장/금금-성수점",
+   "reviews": [
+    {
+     "title": "EatRank — 금금 성수점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/금금-성수점"
+    },
+    {
+     "title": "네이버 플레이스 — 금금 성수점",
+     "link": "https://m.place.naver.com/restaurant/1818902068/home"
     }
    ]
   },
@@ -3433,6 +3961,138 @@
    "also_at": [],
    "branches": [],
    "sweetness": null,
+   "id": "cn-seongsu-04",
+   "category": "seongsu",
+   "genre": "chinese",
+   "area": "성수",
+   "brand": "메이탄 성수서울숲점",
+   "name": "피넛삼겹살·고추잡채밥",
+   "dessert_type": "중식 · 고추잡채",
+   "location": "서울숲역 2번 출구 도보 2분 · 서울 성동구 왕십리로 50 메가박스 성수 2층",
+   "price": "피넛삼겹살 38,000원 · 메이탄 짜장면 10,000원 · 해물짬뽕 12,000원 · 차돌짬뽕 16,000원 · 고추잡채밥 16,000원 · XO볶음밥 14,000원",
+   "oneliner": "서울숲역 2번 출구, 피넛삼겹살과 고추잡채밥이 팔리는 중식당",
+   "mentions": 7147,
+   "taste": "땅콩 소스로 버무린 피넛삼겹살과 고추잡채밥, 차돌짬뽕이 인기예요. 메가박스 성수 2층에 있어 영화 보기 전후 식사로 좋고, 브레이크 없이 매일 11:00~21:30 열어요.",
+   "flavor_tags": [
+    "고소",
+    "불향",
+    "얼큰"
+   ],
+   "tip": "매일 11:00~21:30 · 단체 · 예약 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.67·방문자 리뷰 7,147건, 서울숲역 중식 인기",
+   "image": "https://eatrank.co.kr/img/store/1522722192/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1522722192/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/메이탄-성수서울숲점"
+   },
+   "source": "https://eatrank.co.kr/매장/메이탄-성수서울숲점",
+   "reviews": [
+    {
+     "title": "EatRank — 메이탄 성수서울숲점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/메이탄-성수서울숲점"
+    },
+    {
+     "title": "네이버 플레이스 — 메이탄 성수서울숲점",
+     "link": "https://m.place.naver.com/restaurant/1522722192/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-seongsu-05",
+   "category": "seongsu",
+   "genre": "chinese",
+   "area": "성수",
+   "brand": "희희 더블해피니스 성수",
+   "name": "해물짬뽕·고추짜장면",
+   "dessert_type": "중식 · 짬뽕",
+   "location": "성수역 4번 출구 도보 3분 · 서울 성동구 연무장길 39-25 1, 2, 3층",
+   "price": "희희 해물짬뽕 14,000원 · 희희 차돌짬뽕 13,000원 · 고추짜장면 9,500원 · 전통 짜장면 8,500원 · 마파두부와 밥 12,000원 · 평일점심 짜장면유린기세트 12,800원",
+   "oneliner": "성수역 4번 출구, 평점 4.92점 해물짬뽕·고추짜장 신흥 중식당",
+   "mentions": 434,
+   "taste": "해산물이 가득한 얼큰한 해물짬뽕과 감칠맛 나는 고추짜장면이 대표예요. 마파두부·유린기 같은 요리도 있고, 루프탑과 단체석(최대 40명)이 있어 모임에도 좋아요.",
+   "flavor_tags": [
+    "얼큰",
+    "불향",
+    "감칠맛"
+   ],
+   "tip": "월요일 휴무 / 화~목 11:30~22:00 / 금 11:30~24:00 (브레이크 15:00~17:30) · 루프탑 · 반려동물 동반 · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.92점·블로그 1,543건, 성수역 신흥 짬뽕집",
+   "image": "https://eatrank.co.kr/img/store/1383635799/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1383635799/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/희희-더블해피니스-성수"
+   },
+   "source": "https://eatrank.co.kr/매장/희희-더블해피니스-성수",
+   "reviews": [
+    {
+     "title": "EatRank — 희희 더블해피니스 성수 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/희희-더블해피니스-성수"
+    },
+    {
+     "title": "네이버 플레이스 — 희희 더블해피니스 성수",
+     "link": "https://m.place.naver.com/restaurant/1383635799/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-seongsu-06",
+   "category": "seongsu",
+   "genre": "chinese",
+   "area": "성수",
+   "brand": "전자방",
+   "name": "곱창탕면·삼선짬뽕",
+   "dessert_type": "중식 · 탕면",
+   "location": "성수역 1번 출구 도보 7분 · 서울 성동구 성수일로12길 23 1층",
+   "price": "곱창탕면 18,000원 · 쉬림프 차우멘 16,000원 · 삼선짬뽕 13,000원 · 차돌짬뽕 15,000원 · 해산물 잡채밥 14,000원 · 깐풍 아귀 30,000원",
+   "oneliner": "성수역 1번 출구 골목, 곱창탕면과 차우멘을 내는 중식 다이닝",
+   "mentions": 882,
+   "taste": "진한 국물에 곱창을 올린 곱창탕면과 새우 향 가득한 쉬림프 차우멘이 시그니처예요. 깐풍아귀·마라감바스 같은 안주 요리도 잘 어울려 저녁 술자리에도 좋아요.",
+   "flavor_tags": [
+    "진한",
+    "얼큰",
+    "불향"
+   ],
+   "tip": "월~금 11:00~21:30 / 토·일 12:00~21:00 (브레이크 14:00~17:00) · 예약",
+   "tier": "hidden",
+   "tier_reason": "블로그 리뷰 1,934건, 곱창탕면·차우멘 전문 숨은 중식당(네이버 4.42)",
+   "image": "https://eatrank.co.kr/img/store/711407305/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/711407305/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/전자방"
+   },
+   "source": "https://eatrank.co.kr/매장/전자방",
+   "reviews": [
+    {
+     "title": "EatRank — 전자방 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/전자방"
+    },
+    {
+     "title": "네이버 플레이스 — 전자방",
+     "link": "https://m.place.naver.com/restaurant/711407305/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
    "id": "jp-seongsu-01",
    "category": "seongsu",
    "genre": "japanese",
@@ -3556,6 +4216,138 @@
     {
      "title": "eatrank — 진도켄 성수점",
      "link": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%A7%84%EB%8F%84%EC%BC%84-%EC%84%B1%EC%88%98%EC%A0%90"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-seongsu-04",
+   "category": "seongsu",
+   "genre": "japanese",
+   "area": "성수",
+   "brand": "멘노아지 성수점",
+   "name": "매운돈코츠라멘·마제소바",
+   "dessert_type": "일식 · 라멘",
+   "location": "성수역 4번 출구 도보 4분 · 서울 성동구 연무장5가길 7 106호",
+   "price": "매운돈코츠라멘 10,000원 · 마제소바 11,000원 · 츠케멘 13,000원 · 돈코츠라멘 10,000원 · 모츠(소곱창)라멘 14,500원 · 호르몬동 15,000원",
+   "oneliner": "성수역 4번 출구, 마제소바·츠케멘까지 있는 라멘 전문",
+   "mentions": 9185,
+   "taste": "진한 돈코츠 육수에 매운맛을 더한 매운돈코츠라멘과 고소한 마제소바가 인기예요. 소곱창을 올린 모츠라멘·모츠소바와 호르몬동 같은 덮밥도 있어요.",
+   "flavor_tags": [
+    "진한",
+    "얼큰",
+    "고소"
+   ],
+   "tip": "매일 11:00~21:30 · 바테이블 · 1인석 · 예약 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "성수 일식 3위(네이버 4.92·방문자 리뷰 9,185건)",
+   "image": "https://eatrank.co.kr/img/store/1679455694/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1679455694/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/멘노아지-성수점"
+   },
+   "source": "https://eatrank.co.kr/매장/멘노아지-성수점",
+   "reviews": [
+    {
+     "title": "EatRank — 멘노아지 성수점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/멘노아지-성수점"
+    },
+    {
+     "title": "네이버 플레이스 — 멘노아지 성수점",
+     "link": "https://m.place.naver.com/restaurant/1679455694/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-seongsu-05",
+   "category": "seongsu",
+   "genre": "japanese",
+   "area": "성수",
+   "brand": "도우또 성수",
+   "name": "삼겹살덮밥·고등어덮밥",
+   "dessert_type": "일식 · 덮밥",
+   "location": "서울숲역 5번 출구 도보 6분 · 서울 성동구 서울숲4길 18-8 1층",
+   "price": "삼겹살 덮밥(부타동) 14,900원 · 고등어덮밥(사바동) 14,900원 · 치킨동 14,900원 · 명란아보카도덮밥 13,900원 · 연어다이스냉우동 8,000원 · 카라이 가츠동 17,900원",
+   "oneliner": "서울숲역 5번 출구, 부타동·사바동을 내는 일본식 덮밥집",
+   "mentions": 5357,
+   "taste": "불맛 입힌 삼겹살을 올린 부타동과 노릇하게 구운 고등어 사바동이 대표예요. 명란아보카도덮밥·치킨동·우동까지 골라 먹기 좋고, 룸 4~5인과 단체석이 있어요.",
+   "flavor_tags": [
+    "고소",
+    "불향",
+    "담백"
+   ],
+   "tip": "매일 11:00~21:00 (브레이크 16:00~17:00) · 룸 4~5인 · 단체석 · 예약 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.88·방문자 리뷰 5,357건, 서울숲 덮밥 인기",
+   "image": "https://eatrank.co.kr/img/store/1920824466/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1920824466/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/도우또-성수"
+   },
+   "source": "https://eatrank.co.kr/매장/도우또-성수",
+   "reviews": [
+    {
+     "title": "EatRank — 도우또 성수 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/도우또-성수"
+    },
+    {
+     "title": "네이버 플레이스 — 도우또 성수",
+     "link": "https://m.place.naver.com/restaurant/1920824466/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-seongsu-06",
+   "category": "seongsu",
+   "genre": "japanese",
+   "area": "성수",
+   "brand": "미키스시",
+   "name": "미키 평일런치 초밥·모둠초밥",
+   "dessert_type": "일식 · 초밥",
+   "location": "성수역 3번 출구 도보 3분 · 서울 성동구 연무장9길 8-1 1층",
+   "price": "미키평일런치(10p) 19,000원 · 일등한판(12p) 28,000원 · 특등한판(24p) 55,000원 · 벤또 스시 29,000원 · 미키사시미(6p) 12,900원",
+   "oneliner": "성수역 3번 출구 1층, 19,000원 평일런치 스시",
+   "mentions": 2332,
+   "taste": "두툼한 생선살과 절제된 밥 간이 돋보이는 모둠초밥 전문점이에요. 19,000원 평일런치 10p와 28,000원 일등한판이 가성비로 인기 있고, 카운터·바테이블 위주예요.",
+   "flavor_tags": [
+    "신선",
+    "담백",
+    "고소"
+   ],
+   "tip": "매일 11:30~22:00 · 카운터석 · 바테이블 · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.82·방문자 리뷰 2,332건, 성수역 가성비 초밥",
+   "image": "https://eatrank.co.kr/img/store/2098198316/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2098198316/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/미키스시"
+   },
+   "source": "https://eatrank.co.kr/매장/미키스시",
+   "reviews": [
+    {
+     "title": "EatRank — 미키스시 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/미키스시"
+    },
+    {
+     "title": "네이버 플레이스 — 미키스시",
+     "link": "https://m.place.naver.com/restaurant/2098198316/home"
     }
    ]
   },
@@ -3697,6 +4489,138 @@
    "also_at": [],
    "branches": [],
    "sweetness": null,
+   "id": "kr-yeonnam-04",
+   "category": "yeonnam",
+   "genre": "korean",
+   "area": "연남",
+   "brand": "평화연남",
+   "name": "낙곱새 전골·낙차새 전골",
+   "dessert_type": "한식 · 낙곱새",
+   "location": "홍대입구역 3번 출구 도보 8분 · 서울 마포구 동교로 254-1",
+   "price": "낙곱새 전골(2인) 36,000원 · 낙차새 전골(2인) 36,000원 · 곱도리탕(2인) 36,000원 · 소곱창전골(2인) 36,000원 · 수제 고추튀김 2p 7,000원 · 볶음밥&계란후라이 4,000원",
+   "oneliner": "연남동 낙지·곱창·새우를 한 솥에, 36,000원 전골",
+   "mentions": 3938,
+   "taste": "통통한 낙지와 쫄깃한 곱창, 새우를 매콤한 국물에 끓인 낙곱새 전골이 대표예요. 볶음밥과 계란후라이로 마무리하고, 수제 고추튀김을 곁들이면 술자리에도 좋아요.",
+   "flavor_tags": [
+    "얼큰",
+    "매콤",
+    "쫄깃"
+   ],
+   "tip": "매일 11:30~22:30 (브레이크 15:30~16:30) · 단체 · 예약 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.7·방문자 리뷰 3,938건·블로그 2,528건, 연남 전골 인기",
+   "image": "https://eatrank.co.kr/img/store/1874989869/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1874989869/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/평화연남"
+   },
+   "source": "https://eatrank.co.kr/매장/평화연남",
+   "reviews": [
+    {
+     "title": "EatRank — 평화연남 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/평화연남"
+    },
+    {
+     "title": "네이버 플레이스 — 평화연남",
+     "link": "https://m.place.naver.com/restaurant/1874989869/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-yeonnam-05",
+   "category": "yeonnam",
+   "genre": "korean",
+   "area": "연남",
+   "brand": "수수연남",
+   "name": "오색 한우육회비빔밥·들깨감자수제비",
+   "dessert_type": "한식 · 육회비빔밥",
+   "location": "홍대입구역 3번 출구 도보 8분 · 서울 마포구 동교로38안길 22 1층",
+   "price": "오색 한우육회비빔밥 17,000원 · 우삼겹 들깨크림감자수제비 17,000원 · 더덕구이 들기름 막국수 16,000원 · 미나리 피꼬막장 덮밥 18,000원 · 치즈 겉절이 삼겹수육 35,000원",
+   "oneliner": "연남동 골목, 한우육회비빔밥과 들깨수제비를 내는 한식당",
+   "mentions": 2905,
+   "taste": "다섯 가지 색 재료를 올린 한우 육회비빔밥과 고소한 들깨크림 감자수제비가 시그니처예요. 미나리·피꼬막·더덕처럼 제철 재료를 활용한 메뉴가 많고, 글루텐프리·비건 메뉴도 있어요.",
+   "flavor_tags": [
+    "고소",
+    "신선",
+    "담백"
+   ],
+   "tip": "매일 11:30~21:30 (브레이크 15:00~17:00) · 단체석 4~20인 · 반려동물 · 예약",
+   "tier": "hit",
+   "tier_reason": "네이버 4.87·방문자 리뷰 2,905건, 연남 한식 신흥 강자",
+   "image": "https://eatrank.co.kr/img/store/2055043057/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2055043057/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/수수연남"
+   },
+   "source": "https://eatrank.co.kr/매장/수수연남",
+   "reviews": [
+    {
+     "title": "EatRank — 수수연남 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/수수연남"
+    },
+    {
+     "title": "네이버 플레이스 — 수수연남",
+     "link": "https://m.place.naver.com/restaurant/2055043057/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-yeonnam-06",
+   "category": "yeonnam",
+   "genre": "korean",
+   "area": "연남",
+   "brand": "우탕 연남 본점",
+   "name": "한우사골곰탕·스지곰탕",
+   "dessert_type": "한식 · 곰탕",
+   "location": "가좌역 1번 출구 도보 6분 · 서울 마포구 성미산로17길 114 2층",
+   "price": "한우사골곰탕 11,000원 · 얼큰한우사골곰탕 12,000원 · 한우사골스지곰탕 14,000원 · 얼큰한우사골스지곰탕 15,000원 · 보글보글 수육전골 47,000원 · 스지조림 6,000원",
+   "oneliner": "가좌역 근처, 11,000원 한우사골곰탕·스지곰탕 전문",
+   "mentions": 1679,
+   "taste": "한우 사골을 오래 고아 낸 맑고 진한 곰탕에 쫄깃한 스지를 올린 스지곰탕이 대표예요. 얼큰 버전과 수육전골, 스지조림 같은 안주 메뉴도 있어요.",
+   "flavor_tags": [
+    "진한",
+    "담백",
+    "구수"
+   ],
+   "tip": "월~토 11:30~21:00 / 일요일 휴무 (브레이크 15:00~17:00) · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.91·방문자 리뷰 1,679건, 가좌역 쪽 한우곰탕 전문",
+   "image": "https://eatrank.co.kr/img/store/1484798126/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1484798126/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/우탕-연남-본점"
+   },
+   "source": "https://eatrank.co.kr/매장/우탕-연남-본점",
+   "reviews": [
+    {
+     "title": "EatRank — 우탕 연남 본점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/우탕-연남-본점"
+    },
+    {
+     "title": "네이버 플레이스 — 우탕 연남 본점",
+     "link": "https://m.place.naver.com/restaurant/1484798126/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
    "id": "cn-yeonnam-01",
    "category": "yeonnam",
    "genre": "chinese",
@@ -3820,6 +4744,138 @@
     {
      "title": "GQ Korea — 연남·연희동 현지인 추천 중식당 7",
      "link": "https://www.gqkorea.co.kr/2026/11/19/%ec%a4%91%ea%b5%ad-%ec%9d%8c%ec%8b%9d%ec%9d%98-%ec%84%b1%ec%a7%80-%ec%97%b0%eb%82%a8%c2%b7%ec%97%b0%ed%9d%ac%eb%8f%99-%ed%98%84%ec%a7%80%ec%9d%b8-%ec%b6%94%ec%b2%9c-%ec%a4%91%ec%8b%9d%eb%8b%b9-7/"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-yeonnam-04",
+   "category": "yeonnam",
+   "genre": "chinese",
+   "area": "연남",
+   "brand": "월량관",
+   "name": "샤오롱바오·총칭라즈찌",
+   "dessert_type": "중식 · 샤오롱바오",
+   "location": "홍대입구역 3번 출구 도보 9분 · 서울 마포구 동교로46길 10 1층",
+   "price": "런치 메뉴 12,000원 · 샤오롱바오 7,000원 · 새우쇼마이 7,000원 · 새우차우셔우 7,000원 · 군만두 7,000원 · 총칭라즈찌 20,000원 · 어향가지덮밥 11,000원",
+   "oneliner": "연남동 골목, 7,000원 샤오롱바오·딤섬을 내는 중식당",
+   "mentions": 1729,
+   "taste": "육즙이 터지는 샤오롱바오와 새우쇼마이, 새우차우셔우를 7,000원대로 골라 먹는 딤섬 중심 중식당이에요. 매콤한 총칭라즈찌와 어향가지덮밥이 함께 인기예요.",
+   "flavor_tags": [
+    "고소",
+    "쫄깃",
+    "매콤"
+   ],
+   "tip": "월·수·목·금·토·일 11:20~21:30 / 화요일 휴무 (브레이크 15:00~17:00) · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.66·방문자 리뷰 1,729건, 샤오롱바오 딤섬 전문",
+   "image": "https://eatrank.co.kr/img/store/1810051671/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1810051671/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/월량관"
+   },
+   "source": "https://eatrank.co.kr/매장/월량관",
+   "reviews": [
+    {
+     "title": "EatRank — 월량관 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/월량관"
+    },
+    {
+     "title": "네이버 플레이스 — 월량관",
+     "link": "https://m.place.naver.com/restaurant/1810051671/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-yeonnam-05",
+   "category": "yeonnam",
+   "genre": "chinese",
+   "area": "연남",
+   "brand": "판다딤섬",
+   "name": "북경오리·샤오롱바오",
+   "dessert_type": "중식 · 딤섬",
+   "location": "홍대입구역 3번 출구 도보 8분 · 서울 마포구 동교로38안길 22 2층",
+   "price": "북경오리(HALF) 39,000원 · 샤오롱바오 8,000원 · 트러플샤오마이 9,000원 · 날치알샤오마이 8,500원 · 바삭유린기 18,500원 · 마라비빔면 13,000원",
+   "oneliner": "네이버 4.9점, 연남동 2층 딤섬·북경오리 중식당",
+   "mentions": 1243,
+   "taste": "바삭한 껍질의 북경오리와 육즙 가득한 샤오롱바오, 트러플 샤오마이가 대표예요. 유린기·마라비빔면·흑후추소고기덮밥까지 골고루 있고 블로그 후기가 많아요.",
+   "flavor_tags": [
+    "고소",
+    "바삭",
+    "쫄깃"
+   ],
+   "tip": "월·수·목·금·토·일 12:00~21:00 / 화요일 휴무 (브레이크 16:00~17:00) · 단체 · 예약",
+   "tier": "hit",
+   "tier_reason": "네이버 4.9·블로그 리뷰 2,187건, 연남 딤섬 인기",
+   "image": "https://eatrank.co.kr/img/store/1289022009/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1289022009/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/판다딤섬"
+   },
+   "source": "https://eatrank.co.kr/매장/판다딤섬",
+   "reviews": [
+    {
+     "title": "EatRank — 판다딤섬 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/판다딤섬"
+    },
+    {
+     "title": "네이버 플레이스 — 판다딤섬",
+     "link": "https://m.place.naver.com/restaurant/1289022009/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-yeonnam-06",
+   "category": "yeonnam",
+   "genre": "chinese",
+   "area": "연남",
+   "brand": "진가",
+   "name": "유자탕수육·두반가지새우",
+   "dessert_type": "중식 · 탕수육",
+   "location": "홍대입구역 3번 출구 도보 5분 · 서울 마포구 동교로34길 12 2층",
+   "price": "두반가지새우 25,000원 · 유자탕수육 24,000원 · 탕수육 22,000원 · 장폭팔보채 42,000원 · 깐풍가지 20,000원 · 멘보샤 25,000원",
+   "oneliner": "블루리본 연남 중식주점, 유자탕수육과 두반가지새우",
+   "mentions": 477,
+   "taste": "상큼한 유자 소스를 곁들인 유자탕수육과 매콤한 두반가지새우가 대표예요. 장폭팔보채·멘보샤 같은 요리를 안주로 곁들여 젊은 감각의 중식 술집으로 인기예요.",
+   "flavor_tags": [
+    "새콤달콤",
+    "바삭",
+    "매콤"
+   ],
+   "tip": "월~목 16:00~24:00 / 금·토 11:30~01:00 / 일 11:30~24:00 · 단체 · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "블루리본 인정·방문자 리뷰 477건, 연남 중식주점",
+   "image": "https://eatrank.co.kr/img/store/1940095324/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1940095324/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/진가"
+   },
+   "source": "https://eatrank.co.kr/매장/진가",
+   "reviews": [
+    {
+     "title": "EatRank — 진가 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/진가"
+    },
+    {
+     "title": "네이버 플레이스 — 진가",
+     "link": "https://m.place.naver.com/restaurant/1940095324/home"
     }
    ]
   },
@@ -3961,6 +5017,138 @@
    "also_at": [],
    "branches": [],
    "sweetness": null,
+   "id": "jp-yeonnam-04",
+   "category": "yeonnam",
+   "genre": "japanese",
+   "area": "연남",
+   "brand": "미쁘동 연남본점",
+   "name": "미쁘동·연어소바",
+   "dessert_type": "일식 · 연어덮밥",
+   "location": "홍대입구역 3번 출구 도보 8분 · 서울 마포구 동교로38길 33-21 2층",
+   "price": "미쁘동 18,000원 · 연어소바 17,000원 · 연어알연어동 19,000원 · 토마토연어국수 22,000원 · 방어회 덮밥 23,000원 · 딱새우회 30,000원",
+   "oneliner": "방문자 리뷰 24,774건, 연남 대표 연어덮밥·연어소바 맛집",
+   "mentions": 24774,
+   "taste": "연어를 듬뿍 올린 미쁘동과 시원한 연어소바가 시그니처예요. 토마토연어국수·딱새우회·방어회 덮밥처럼 제철 해산물 메뉴도 많아 연남동에서 대기 줄이 길어요.",
+   "flavor_tags": [
+    "신선",
+    "고소",
+    "담백"
+   ],
+   "tip": "매일 11:00~22:00 · 카운터석 · 테라스 · 예약 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.84·방문자 리뷰 24,774건(블로그 12,090건), 연남 연어덮밥 대표",
+   "image": "https://eatrank.co.kr/img/store/1685805793/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1685805793/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/미쁘동-연남본점"
+   },
+   "source": "https://eatrank.co.kr/매장/미쁘동-연남본점",
+   "reviews": [
+    {
+     "title": "EatRank — 미쁘동 연남본점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/미쁘동-연남본점"
+    },
+    {
+     "title": "네이버 플레이스 — 미쁘동 연남본점",
+     "link": "https://m.place.naver.com/restaurant/1685805793/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-yeonnam-05",
+   "category": "yeonnam",
+   "genre": "japanese",
+   "area": "연남",
+   "brand": "카쿠시타",
+   "name": "연남카츠·명란크림우동",
+   "dessert_type": "일식 · 돈카츠",
+   "location": "홍대입구역 3번 출구 도보 8분 · 서울 마포구 동교로38길 33-15 지하1층",
+   "price": "연남카츠 15,000원 · 특제 辛 연남카츠 16,000원 · 명란크림우동 16,000원 · 모츠나베 34,000원 · 매콤대창덮밥 15,000원 · 이베리코 스테이크덮밥 15,000원",
+   "oneliner": "연남 골목 지하, 연남카츠와 명란크림우동이 팔리는 이자카야",
+   "mentions": 9344,
+   "taste": "바삭하게 튀긴 연남카츠와 고소한 명란크림우동이 대표예요. 대창덮밥·모츠나베·이베리코 스테이크덮밥 같은 안주 메뉴가 많아 저녁 술자리에도 잘 어울려요.",
+   "flavor_tags": [
+    "바삭",
+    "크리미",
+    "매콤"
+   ],
+   "tip": "월·화·수·목·일 12:00~23:00 / 금·토 12:00~24:00 (브레이크 15:30~17:00) · 예약",
+   "tier": "hit",
+   "tier_reason": "네이버 4.88·방문자 리뷰 9,344건, 연남 이자카야 인기",
+   "image": "https://eatrank.co.kr/img/store/1331305271/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1331305271/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/카쿠시타"
+   },
+   "source": "https://eatrank.co.kr/매장/카쿠시타",
+   "reviews": [
+    {
+     "title": "EatRank — 카쿠시타 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/카쿠시타"
+    },
+    {
+     "title": "네이버 플레이스 — 카쿠시타",
+     "link": "https://m.place.naver.com/restaurant/1331305271/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-yeonnam-06",
+   "category": "yeonnam",
+   "genre": "japanese",
+   "area": "연남",
+   "brand": "히사시돈부리 연남본점",
+   "name": "타다끼동·삼색연어동",
+   "dessert_type": "일식 · 덮밥",
+   "location": "홍대입구역 3번 출구 도보 8분 · 서울 마포구 동교로38길 33-16 지하1층",
+   "price": "히사시 타다끼동 23,000원 · 히사시 삼색연어동 17,000원 · 히사시 호르몬동 15,000원 · 야키토리동 13,000원 · 구름가츠동 9,900원 · 히사시 불닭마요동 22,000원",
+   "oneliner": "연남 덮밥 골목, 타다끼동과 삼색연어동 전문",
+   "mentions": 7704,
+   "taste": "겉만 살짝 구운 타다끼를 올린 타다끼동과 세 가지 연어를 올린 삼색연어동이 시그니처예요. 9,900원 구름가츠동부터 불닭마요동까지 가격대가 다양해요.",
+   "flavor_tags": [
+    "신선",
+    "고소",
+    "불향"
+   ],
+   "tip": "매일 11:30~22:00 (브레이크 15:30~16:30) · 바테이블 · 1인석",
+   "tier": "hit",
+   "tier_reason": "네이버 4.85·방문자 리뷰 7,704건, 연남 덮밥 상위권",
+   "image": "https://eatrank.co.kr/img/store/1253780192/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1253780192/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/히사시돈부리-연남본점"
+   },
+   "source": "https://eatrank.co.kr/매장/히사시돈부리-연남본점",
+   "reviews": [
+    {
+     "title": "EatRank — 히사시돈부리 연남본점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/히사시돈부리-연남본점"
+    },
+    {
+     "title": "네이버 플레이스 — 히사시돈부리 연남본점",
+     "link": "https://m.place.naver.com/restaurant/1253780192/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
    "id": "kr-bucheon-01",
    "category": "bucheon",
    "genre": "korean",
@@ -4093,6 +5281,138 @@
    "also_at": [],
    "branches": [],
    "sweetness": null,
+   "id": "kr-bucheon-04",
+   "category": "bucheon",
+   "genre": "korean",
+   "area": "중동·신중동",
+   "brand": "미쓰발랑코",
+   "name": "한상 정식·반반짜글이",
+   "dessert_type": "한식 · 한상차림",
+   "location": "신중동역 3번 출구 도보 9분 · 경기 부천시 원미구 부흥로315번길 62 필그린타워 206호",
+   "price": "2인 세트 정식 37,000원 · 3인 한상 정식 52,000원 · 4인 정식 한상 66,000원 · 반반짜글이(식객 허영만 백반기행 추천·2인) 27,000원 · 혼밥 명품짜글이 12,000원",
+   "oneliner": "신중동역, 식객 백반기행 방영 반반짜글이와 2인 37,000원 한상",
+   "mentions": 4081,
+   "taste": "제철 반찬과 고기를 골고루 차린 2~4인 한상 정식이 대표예요. 100% 국산 재료로 끓인 돼지짜글이 김치찌개와 반반짜글이가 진하고 칼칼해 가족 식사·술자리에 좋아요.",
+   "flavor_tags": [
+    "칼칼",
+    "집밥",
+    "푸짐"
+   ],
+   "tip": "매일 11:00~21:20 (브레이크 15:00~17:00) · 단체석 18~20인 · 예약 · 주차",
+   "tier": "hit",
+   "tier_reason": "식객 허영만의 백반기행 방영, 부천 한식 1위(네이버 4.77·리뷰 4,081건)",
+   "image": "https://eatrank.co.kr/img/store/34037771/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/34037771/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/미쓰발랑코"
+   },
+   "source": "https://eatrank.co.kr/매장/미쓰발랑코",
+   "reviews": [
+    {
+     "title": "EatRank — 미쓰발랑코 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/미쓰발랑코"
+    },
+    {
+     "title": "네이버 플레이스 — 미쓰발랑코",
+     "link": "https://m.place.naver.com/restaurant/34037771/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-bucheon-05",
+   "category": "bucheon",
+   "genre": "korean",
+   "area": "중동·신중동",
+   "brand": "평양그륵손만두콩국수",
+   "name": "콩국수·그륵손만두국",
+   "dessert_type": "한식 · 콩국수",
+   "location": "송내역 3번 출구 도보 8분 · 경기 부천시 원미구 석천로25번길 42",
+   "price": "콩국수 12,000원 · 서리태 콩국수 16,000원 · 트러플콩국수 25,000원 · 두바이콩국수 25,000원(한정) · 그륵 손만두국 12,000원 · 비빔국수 12,000원",
+   "oneliner": "송내역 3번 출구, 청양산 콩과 손만두를 내는 콩국수집",
+   "mentions": 2164,
+   "taste": "진하게 갈아낸 콩물의 콩국수와 큼직한 손만두가 들어간 만두국이 대표예요. 서리태·트러플·두바이 콩국수 같은 변형 메뉴가 있어 골라 먹는 재미가 있어요.",
+   "flavor_tags": [
+    "고소",
+    "담백",
+    "시원"
+   ],
+   "tip": "월~금 11:00~20:00 / 토·일 11:00~19:00 (브레이크 15:00~16:00) · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.87·방문자 리뷰 2,164건, 부천 콩국수 맛집",
+   "image": "https://eatrank.co.kr/img/store/1458138367/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1458138367/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/평양그륵손만두콩국수"
+   },
+   "source": "https://eatrank.co.kr/매장/평양그륵손만두콩국수",
+   "reviews": [
+    {
+     "title": "EatRank — 평양그륵손만두콩국수 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/평양그륵손만두콩국수"
+    },
+    {
+     "title": "네이버 플레이스 — 평양그륵손만두콩국수",
+     "link": "https://m.place.naver.com/restaurant/1458138367/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-bucheon-06",
+   "category": "bucheon",
+   "genre": "korean",
+   "area": "중동·신중동",
+   "brand": "너굴옥 부천시청점",
+   "name": "너굴옥 곰탕·닭개장",
+   "dessert_type": "한식 · 곰탕",
+   "location": "부천시청역 2번 출구 도보 5분 · 경기 부천시 원미구 석천로177번길 11 1층 125호",
+   "price": "너굴옥 곰탕 10,000원 · 얼큰 해장 닭개장 11,000원 · 보양부추 닭죽 9,000원 · 곰탕+공기 닭제육 13,000원 · 곰탕+곤드레만두 14,000원",
+   "oneliner": "부천시청역 2번 출구, 10,000원 곰탕과 닭개장 해장 한 상",
+   "mentions": 790,
+   "taste": "맑고 진한 너굴옥 곰탕과 칼칼한 닭개장이 대표예요. 보양부추 닭죽, 곤드레 만두를 곁들인 세트가 있어 아침·해장 식사로 좋아요.",
+   "flavor_tags": [
+    "진한",
+    "담백",
+    "칼칼"
+   ],
+   "tip": "매일 11:00~23:00 (브레이크 16:00~17:00) · 단체석 · 예약 · 주차",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.88·방문자 리뷰 790건, 부천시청역 곰탕 전문",
+   "image": "https://eatrank.co.kr/img/store/2053799473/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2053799473/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/너굴옥-부천시청점"
+   },
+   "source": "https://eatrank.co.kr/매장/너굴옥-부천시청점",
+   "reviews": [
+    {
+     "title": "EatRank — 너굴옥 부천시청점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/너굴옥-부천시청점"
+    },
+    {
+     "title": "네이버 플레이스 — 너굴옥 부천시청점",
+     "link": "https://m.place.naver.com/restaurant/2053799473/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
    "id": "cn-bucheon-01",
    "category": "bucheon",
    "genre": "chinese",
@@ -4212,6 +5532,138 @@
     {
      "title": "다이닝코드 — 중국관 (중동)",
      "link": "https://www.diningcode.com/profile.php?rid=U7V66tVwwbfV"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-bucheon-04",
+   "category": "bucheon",
+   "genre": "chinese",
+   "area": "상동",
+   "brand": "도원반점 상동직영점",
+   "name": "도원 코스·도원백짬뽕",
+   "dessert_type": "중식 · 코스",
+   "location": "상동역 7번 출구 도보 1분 · 경기 부천시 원미구 상동로 108 2층 203호, 204호",
+   "price": "이 코스(2인이상) 13,000원 · 엄 코스 15,000원 · 함 코스 18,000원 · 여 코스 25,000원 · 로제해물짬뽕 14,000원 · 도원백짬뽕 12,000원 · 도원짜장 8,000원",
+   "oneliner": "상동역 7번 출구, 1만 원대 코스로 차려지는 중식당",
+   "mentions": 1955,
+   "taste": "짜장·짬뽕에 요리를 곁들인 이·엄·함·여 코스가 13,000원부터 시작해요. 로제해물짬뽕과 게살볶음밥, 잡채볶음밥이 인기이고 단체석 30인까지 있어요.",
+   "flavor_tags": [
+    "얼큰",
+    "고소",
+    "바삭"
+   ],
+   "tip": "매일 11:00~21:30 (브레이크 15:00~17:00) · 단체 4~30인 · 예약 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.85·방문자 리뷰 1,955건, 상동역 중식 인기",
+   "image": "https://eatrank.co.kr/img/store/2069813489/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2069813489/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/도원반점-상동직영점"
+   },
+   "source": "https://eatrank.co.kr/매장/도원반점-상동직영점",
+   "reviews": [
+    {
+     "title": "EatRank — 도원반점 상동직영점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/도원반점-상동직영점"
+    },
+    {
+     "title": "네이버 플레이스 — 도원반점 상동직영점",
+     "link": "https://m.place.naver.com/restaurant/2069813489/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-bucheon-05",
+   "category": "bucheon",
+   "genre": "chinese",
+   "area": "상동",
+   "brand": "왕차이루",
+   "name": "마늘 탕수육·로제 삼선짬뽕",
+   "dessert_type": "중식 · 탕수육",
+   "location": "상동역 6번 출구 도보 2분 · 경기 부천시 원미구 상동로 113 117호",
+   "price": "마늘 탕수육 30,000원 · 로제 삼선짬뽕 13,000원 · 유슬 간짜장 도삭면 11,000원 · 삼선 해물 쟁반볶음짬뽕(2인) 24,000원 · 고추 로제 삼선짬뽕 14,000원",
+   "oneliner": "상동역 6번 출구, 마늘 탕수육과 도삭면이 팔리는 중식당",
+   "mentions": 2552,
+   "taste": "향긋한 마늘 소스를 곁들인 탕수육과 크리미한 로제 삼선짬뽕이 대표예요. 칼칼한 유슬 간짜장 도삭면과 쟁반볶음짬뽕까지, 젊은 입맛에 맞춘 메뉴가 많아요.",
+   "flavor_tags": [
+    "마늘",
+    "크리미",
+    "얼큰"
+   ],
+   "tip": "월·수·목·금·토·일 11:00~21:00 / 화요일 휴무 (브레이크 14:30~16:30) · 예약 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.86·방문자 리뷰 2,552건, 마늘 탕수육·로제짬뽕 인기",
+   "image": "https://eatrank.co.kr/img/store/2050228894/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2050228894/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/왕차이루"
+   },
+   "source": "https://eatrank.co.kr/매장/왕차이루",
+   "reviews": [
+    {
+     "title": "EatRank — 왕차이루 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/왕차이루"
+    },
+    {
+     "title": "네이버 플레이스 — 왕차이루",
+     "link": "https://m.place.naver.com/restaurant/2050228894/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-bucheon-06",
+   "category": "bucheon",
+   "genre": "chinese",
+   "area": "상동",
+   "brand": "글로리웍스",
+   "name": "짜장면·해물짬뽕",
+   "dessert_type": "중식 · 짬뽕",
+   "location": "상동역 8번 출구 도보 2분 · 경기 부천시 원미구 길주로 115 시그마타워 1층",
+   "price": "짜장면 8,000원 · 해물짬뽕 10,000원 · 고기짬뽕 12,000원 · 알고니짬뽕 12,000원 · 새우볶음밥 10,000원 · 매운쟁반짜장 20,000원",
+   "oneliner": "상동역 8번 출구, 8,000원 짜장·10,000원 해물짬뽕 가성비 중식",
+   "mentions": 1350,
+   "taste": "불향 살아 있는 8,000원 짜장면과 해산물 가득한 해물짬뽕, 알이 굵은 알고니짬뽕이 대표예요. 매운쟁반짜장과 유린기·깐풍기 같은 요리도 잘 나와요.",
+   "flavor_tags": [
+    "불향",
+    "얼큰",
+    "가성비"
+   ],
+   "tip": "월~토 11:00~21:00 / 일요일 휴무 (브레이크 15:00~17:00) · 주차 · 포장 · 배달",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.9·방문자 리뷰 1,350건, 상동역 가성비 중식",
+   "image": "https://eatrank.co.kr/img/store/2030069055/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2030069055/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/글로리웍스"
+   },
+   "source": "https://eatrank.co.kr/매장/글로리웍스",
+   "reviews": [
+    {
+     "title": "EatRank — 글로리웍스 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/글로리웍스"
+    },
+    {
+     "title": "네이버 플레이스 — 글로리웍스",
+     "link": "https://m.place.naver.com/restaurant/2030069055/home"
     }
    ]
   },
@@ -4353,6 +5805,138 @@
    "also_at": [],
    "branches": [],
    "sweetness": null,
+   "id": "jp-bucheon-04",
+   "category": "bucheon",
+   "genre": "japanese",
+   "area": "중동·신중동",
+   "brand": "성심초밥",
+   "name": "초밥 한접시·모둠초밥",
+   "dessert_type": "일식 · 초밥",
+   "location": "부천시청역 3번 출구 도보 3분 · 경기 부천시 원미구 석천로183번길 35 2층 202호",
+   "price": "초밥 한접시 1,890원 · 스페셜 메뉴 4,000원 · 우동 4,500원 · 알밥 4,500원 · 냉모밀 4,500원 · 매콤김치우동 6,000원",
+   "oneliner": "부천시청역 3번 출구, 한접시 1,890원 회전초밥",
+   "mentions": 4630,
+   "taste": "접시마다 1,890원부터 시작하는 가성비 회전초밥집이에요. 스페셜 메뉴 4,000원, 우동·알밥·냉모밀 4,500원이라 한 끼 부담 없이 먹기 좋고 단체석이 넓어요.",
+   "flavor_tags": [
+    "가성비",
+    "신선",
+    "담백"
+   ],
+   "tip": "매일 11:30~22:00 (브레이크 15:00~17:00) · 단체석 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.85·방문자 리뷰 4,630건, 부천시청역 회전초밥 인기",
+   "image": "https://eatrank.co.kr/img/store/1398835233/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1398835233/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/성심초밥"
+   },
+   "source": "https://eatrank.co.kr/매장/성심초밥",
+   "reviews": [
+    {
+     "title": "EatRank — 성심초밥 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/성심초밥"
+    },
+    {
+     "title": "네이버 플레이스 — 성심초밥",
+     "link": "https://m.place.naver.com/restaurant/1398835233/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-bucheon-05",
+   "category": "bucheon",
+   "genre": "japanese",
+   "area": "중동·신중동",
+   "brand": "다오라참치초밥",
+   "name": "참치초밥·모듬참다랑어",
+   "dessert_type": "일식 · 참치초밥",
+   "location": "부천 중동 · 경기 부천시 원미구 부흥로200번길 18 84호",
+   "price": "참치초밥기본(10p) 11,000원 · 모듬초밥기본(10p) 11,000원 · 점심특선 초밥·우동·모밀·덮밥정식 10,900원 · 참치초밥스페셜(12p) 25,000원 · 다오라스페셜(25p) 45,000원 · 참치오마카세(30p) 75,000원",
+   "oneliner": "부천 중동, 참다랑어 부위별 참치초밥과 10,900원 점심특선",
+   "mentions": 4238,
+   "taste": "오도로·주도로·배꼽살 등 참다랑어 부위를 골라 올린 참치초밥과 모듬회가 대표예요. 10,900원 점심특선(초밥·우동·모밀·덮밥)이 있어 부담 없이 앉아서 즐길 수 있어요.",
+   "flavor_tags": [
+    "신선",
+    "고소",
+    "가성비"
+   ],
+   "tip": "매일 11:00~22:00 · 부천 중동(부흥로200번길 18) · 브레이크 없음 · 공영주차장 1시간 무료 · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.82·방문자 리뷰 4,238건, 중동 참치초밥 전문",
+   "image": "https://eatrank.co.kr/img/store/1151054404/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1151054404/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/다오라참치초밥"
+   },
+   "source": "https://eatrank.co.kr/매장/다오라참치초밥",
+   "reviews": [
+    {
+     "title": "EatRank — 다오라참치초밥 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/다오라참치초밥"
+    },
+    {
+     "title": "네이버 플레이스 — 다오라참치초밥",
+     "link": "https://m.place.naver.com/restaurant/1151054404/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-bucheon-06",
+   "category": "bucheon",
+   "genre": "japanese",
+   "area": "역곡",
+   "brand": "신동랩 역곡점",
+   "name": "규카츠&텐가츠밥·토리마부시",
+   "dessert_type": "일식 · 규카츠",
+   "location": "역곡역 2번 출구 도보 12분 · 경기 부천시 원미구 부일로685번길 40-2",
+   "price": "규카츠&텐가츠밥 15,500원 · 연구소 토리마부시 12,500원 · 연구소 스테이크마부시 14,800원 · 사케동 13,500원 · 신동육회동 12,500원 · 신동코츠라멘+텐가츠밥 9,900원",
+   "oneliner": "역곡역, 규카츠·사케동·마부시를 1만 원대로 내는 일식당",
+   "mentions": 4936,
+   "taste": "규카츠와 텐가츠를 함께 올린 규카츠&텐가츠밥과 자작 소스에 비벼 먹는 토리마부시가 대표예요. 사케동·육회동·라멘 세트까지 있어 학생·가족 손님이 많아요.",
+   "flavor_tags": [
+    "바삭",
+    "고소",
+    "가성비"
+   ],
+   "tip": "매일 11:00~21:00 (브레이크 14:50~16:30) · 예약 · 포장",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.75·방문자 리뷰 4,936건, 역곡역 가성비 일식",
+   "image": "https://eatrank.co.kr/img/store/1853654246/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1853654246/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/신동랩-역곡점"
+   },
+   "source": "https://eatrank.co.kr/매장/신동랩-역곡점",
+   "reviews": [
+    {
+     "title": "EatRank — 신동랩 역곡점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/신동랩-역곡점"
+    },
+    {
+     "title": "네이버 플레이스 — 신동랩 역곡점",
+     "link": "https://m.place.naver.com/restaurant/1853654246/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
    "id": "kr-incheon-01",
    "category": "incheon",
    "genre": "korean",
@@ -4476,6 +6060,138 @@
     {
      "title": "인천투데이 — 동인천 설렁탕 노포 삼강옥 (2025)",
      "link": "https://www.incheontoday.com/news/articleView.html?idxno=304545"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-incheon-04",
+   "category": "incheon",
+   "genre": "korean",
+   "area": "구월",
+   "brand": "부대찌개대사관 인천구월점",
+   "name": "대사관부대찌개·대사관 2인 세트",
+   "dessert_type": "한식 · 부대찌개",
+   "location": "예술회관역 6번 출구 도보 4분 · 인천 남동구 성말로 10 2층 212호, 213호",
+   "price": "대사관부대찌개(1인) 13,000원 · 대사관 2인 SET(부대찌개+목쏘) 39,000원 · 모둠소세지 13,000원 · 킬바사소세지 6,000원 · 계란말이 7,900원",
+   "oneliner": "예술회관역 6번 출구, 4.88점 부대찌개 전문",
+   "mentions": 12956,
+   "taste": "햄·소시지·치즈와 고기를 푸짐하게 올린 부대찌개를 끓여 먹고, 2인 세트 39,000원으로 모둠소세지·계란말이까지 곁들일 수 있어요. 국물이 얼큰하고 진해 점심·저녁 모두 인기예요.",
+   "flavor_tags": [
+    "얼큰",
+    "진한",
+    "푸짐"
+   ],
+   "tip": "매일 11:00~22:00 · 단체 · 예약",
+   "tier": "hit",
+   "tier_reason": "구월 맛집 1위(네이버 4.88·방문자 리뷰 12,956건)",
+   "image": "https://eatrank.co.kr/img/store/2088765384/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2088765384/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/부대찌개대사관-인천구월점"
+   },
+   "source": "https://eatrank.co.kr/매장/부대찌개대사관-인천구월점",
+   "reviews": [
+    {
+     "title": "EatRank — 부대찌개대사관 인천구월점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/부대찌개대사관-인천구월점"
+    },
+    {
+     "title": "네이버 플레이스 — 부대찌개대사관 인천구월점",
+     "link": "https://m.place.naver.com/restaurant/2088765384/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-incheon-05",
+   "category": "incheon",
+   "genre": "korean",
+   "area": "송도",
+   "brand": "들밥차반 송도점",
+   "name": "평일 점심 들밥정식·한상차반",
+   "dessert_type": "한식 · 한상차반",
+   "location": "인천대입구역 5번 출구 도보 4분 · 인천 연수구 하모니로 158 A동 지하1층",
+   "price": "평일점심특선 들밥정식 14,900원 · 병어회무침 구이콤보 한상차반(평일) 17,900원 · 한돈보쌈 한상차반 23,000원 · 모둠구이 한상차반 27,000원 · 연평도꽃게장 한상차반 35,000원",
+   "oneliner": "송도 인천대입구역, 14,900원 들밥정식 반상",
+   "mentions": 3463,
+   "taste": "제철 생선과 나물, 밥을 푸짐하게 차린 들밥정식이 평일 점심 14,900원이에요. 병어회무침·한돈보쌈·꽃게장처럼 한 가지 메인을 곁들인 한상차반이 골라 먹기 좋아요.",
+   "flavor_tags": [
+    "집밥",
+    "정갈",
+    "담백"
+   ],
+   "tip": "매일 11:00~21:00 (브레이크 15:00~17:00) · 예약 · 단체",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.82·방문자 리뷰 3,463건, 송도 직장인 점심 반상",
+   "image": "https://eatrank.co.kr/img/store/1101320473/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1101320473/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/들밥차반-송도점"
+   },
+   "source": "https://eatrank.co.kr/매장/들밥차반-송도점",
+   "reviews": [
+    {
+     "title": "EatRank — 들밥차반 송도점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/들밥차반-송도점"
+    },
+    {
+     "title": "네이버 플레이스 — 들밥차반 송도점",
+     "link": "https://m.place.naver.com/restaurant/1101320473/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "kr-incheon-06",
+   "category": "incheon",
+   "genre": "korean",
+   "area": "송도",
+   "brand": "오수옥",
+   "name": "맑은돼지곰탕·난축맛돈 두루치기",
+   "dessert_type": "한식 · 돼지곰탕",
+   "location": "센트럴파크역 2번 출구 도보 5분 · 인천 연수구 아트센터대로 203 B동 144, 145호",
+   "price": "맑은돼지곰탕 11,000원 · 난축맛돈 프리미엄 제육덮밥 13,000원 · 김치말이냉국수 11,000원 · 맛보기수육 13,000원 · 오수옥수육 26,000원 · 난축맛돈 두루치기 29,000원",
+   "oneliner": "센트럴파크역 2번 출구, 맑은 돼지곰탕 한 그릇",
+   "mentions": 1278,
+   "taste": "맑고 깊은 국물에 돼지고기를 듬뿍 넣은 맑은돼지곰탕이 시그니처예요. 난축맛돈 두루치기와 수육, 제육덮밥을 함께 내 점심 백반으로 인기 있고, 자극적이지 않아 해장에도 좋아요.",
+   "flavor_tags": [
+    "담백",
+    "진한",
+    "깔끔"
+   ],
+   "tip": "월요일 휴무 / 화~일 11:00~21:00 (브레이크 15:00~17:30)",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.83·방문자 리뷰 1,278건, 송도 돼지곰탕 전문",
+   "image": "https://eatrank.co.kr/img/store/1657388061/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1657388061/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/오수옥"
+   },
+   "source": "https://eatrank.co.kr/매장/오수옥",
+   "reviews": [
+    {
+     "title": "EatRank — 오수옥 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/오수옥"
+    },
+    {
+     "title": "네이버 플레이스 — 오수옥",
+     "link": "https://m.place.naver.com/restaurant/1657388061/home"
     }
    ]
   },
@@ -4617,6 +6333,138 @@
    "also_at": [],
    "branches": [],
    "sweetness": null,
+   "id": "cn-incheon-04",
+   "category": "incheon",
+   "genre": "chinese",
+   "area": "송도",
+   "brand": "엘벧엘",
+   "name": "사천식 어향가지새우·레몬탕수육",
+   "dessert_type": "중식 · 사천요리",
+   "location": "센트럴파크역 2번 출구 도보 5분 · 인천 연수구 아트센터대로 203 B동 135호",
+   "price": "오늘의 요리(가지튀김) 21,000원 · 사천식 어향가지세우 25,000원 · 레몬탕수육 18,000원 · 유린기 23,000원 · 사천탕수육 20,000원 · 깐풍 새우 22,000원",
+   "oneliner": "센트럴파크역, 사천식 어향가지새우를 내는 중식 다이닝",
+   "mentions": 2504,
+   "taste": "매콤달콤한 사천식 어향가지새우와 상큼한 레몬탕수육, 사천탕수육이 대표예요. 계절 재료로 만든 오늘의 요리와 딤섬(하교·구채교)까지 있어 데이트·모임에 인기예요.",
+   "flavor_tags": [
+    "매콤",
+    "바삭",
+    "감칠맛"
+   ],
+   "tip": "월요일 휴무 / 수~금 11:30~21:00 / 토·일 11:30~21:30 (브레이크 15:00~17:30)",
+   "tier": "hit",
+   "tier_reason": "네이버 4.88·방문자 리뷰 2,504건, 송도 사천식 중식 인기",
+   "image": "https://eatrank.co.kr/img/store/1084385643/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1084385643/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/엘벧엘"
+   },
+   "source": "https://eatrank.co.kr/매장/엘벧엘",
+   "reviews": [
+    {
+     "title": "EatRank — 엘벧엘 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/엘벧엘"
+    },
+    {
+     "title": "네이버 플레이스 — 엘벧엘",
+     "link": "https://m.place.naver.com/restaurant/1084385643/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-incheon-05",
+   "category": "incheon",
+   "genre": "chinese",
+   "area": "구월",
+   "brand": "개항춘 구월동본점",
+   "name": "인천식 삼선짬뽕·디너 술상코스",
+   "dessert_type": "중식 · 짬뽕",
+   "location": "예술회관역 1번 출구 도보 6분 · 인천 남동구 구월남로 116 하늘지움2차 111호 개항춘",
+   "price": "한국식 중화요리 디너 술상코스 19,900원 · 인천식 삼선짬뽕 12,000원 · 항저우 동파닭 정식 12,000원 · 잠봉 루꼴라 짬뽕 14,000원 · 기본기 짬뽕 10,000원",
+   "oneliner": "예술회관역 1번 출구, 인천식 삼선짬뽕과 술상코스",
+   "mentions": 2374,
+   "taste": "인천식으로 얼큰하게 끓인 삼선짬뽕과 19,900원 디너 술상코스가 대표예요. 항저우 동파닭 정식·잠봉 루꼴라 짬뽕처럼 한국식 중화요리를 현대적으로 풀어내 저녁 식사로 인기예요.",
+   "flavor_tags": [
+    "얼큰",
+    "불향",
+    "감칠맛"
+   ],
+   "tip": "매일 11:30~22:00 (브레이크 15:30~17:30) · 예약 · 무료주차",
+   "tier": "hit",
+   "tier_reason": "네이버 4.7·방문자 리뷰 2,374건, 구월동 중식 인기",
+   "image": "https://eatrank.co.kr/img/store/1449380836/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1449380836/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/개항춘-구월동본점"
+   },
+   "source": "https://eatrank.co.kr/매장/개항춘-구월동본점",
+   "reviews": [
+    {
+     "title": "EatRank — 개항춘 구월동본점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/개항춘-구월동본점"
+    },
+    {
+     "title": "네이버 플레이스 — 개항춘 구월동본점",
+     "link": "https://m.place.naver.com/restaurant/1449380836/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "cn-incheon-06",
+   "category": "incheon",
+   "genre": "chinese",
+   "area": "송도",
+   "brand": "목향 중식당",
+   "name": "삼선간짜장·삼선짬뽕",
+   "dessert_type": "중식 · 간짜장",
+   "location": "인천대입구역 1번 출구 도보 6분 · 인천 연수구 하모니로178번길 6 중앙타워 건물 2층 201~206호",
+   "price": "삼선간짜장 15,000원 · 삼선짬뽕 22,000원 · 국내산 생등심 탕수육 29,000원 · 유린기 38,000원 · 멘보샤 50,000원 · 해물누룽지탕 50,000원",
+   "oneliner": "인천대입구역 1번 출구, 삼선간짜장을 정갈하게 내는 중식당",
+   "mentions": 987,
+   "taste": "해산물과 고기를 즉석에서 볶아 만든 삼선간짜장과 진한 삼선짬뽕이 대표예요. 국내산 생등심 탕수육, 멘보샤·해물누룽지탕 같은 요리도 있어 조용히 식사하기 좋아요.",
+   "flavor_tags": [
+    "진한",
+    "불향",
+    "고소"
+   ],
+   "tip": "매일 11:00~21:30 (브레이크 15:00~17:00)",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.82·방문자 리뷰 987건, 송도 정통 중식당",
+   "image": "https://eatrank.co.kr/img/store/1057846924/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1057846924/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/목향-중식당"
+   },
+   "source": "https://eatrank.co.kr/매장/목향-중식당",
+   "reviews": [
+    {
+     "title": "EatRank — 목향 중식당 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/목향-중식당"
+    },
+    {
+     "title": "네이버 플레이스 — 목향 중식당",
+     "link": "https://m.place.naver.com/restaurant/1057846924/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
    "id": "jp-incheon-01",
    "category": "incheon",
    "genre": "japanese",
@@ -4740,6 +6588,138 @@
     {
      "title": "송도스토리 — 기요항 신도시점",
      "link": "https://songdostory.com/stores/%EC%86%A1%EB%8F%84-%EA%B8%B0%EC%9A%94%ED%95%AD-%EC%9D%B8%ED%94%BC%EB%8B%88%ED%8B%B0%ED%83%80%EC%9B%8C-%ED%95%B4%EC%82%B0%EB%AC%BC-%EB%8D%AE%EB%B0%A5/"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-incheon-04",
+   "category": "incheon",
+   "genre": "japanese",
+   "area": "송도",
+   "brand": "마루젠우동",
+   "name": "사누끼 우동·텐뿌라 우동",
+   "dessert_type": "일식 · 우동",
+   "location": "테크노파크역 2번 출구 도보 1분 · 인천 연수구 송도국제대로 157 오네스타 3층 A-304-1호",
+   "price": "맑고 깊은 감칠맛 사누끼 카케우동 9,400원 · 정식 11,900원 · 쫄깃탱글 사누끼 붓카케 우동 9,400원 · 소고기 듬뿍 니꾸 우동 12,400원 · 4가지 텐뿌라 우동 12,900원",
+   "oneliner": "테크노파크역 2번 출구, 9,400원 사누끼 우동",
+   "mentions": 8535,
+   "taste": "맑고 깊은 육수와 쫄깃한 사누끼 면이 시그니처예요. 카케·붓카케 9,400원부터 소고기 니꾸 우동, 4가지 텐뿌라 우동 정식까지 골라 먹기 좋고 송도 직장인 점심에 인기예요.",
+   "flavor_tags": [
+    "깔끔",
+    "감칠맛",
+    "쫄깃"
+   ],
+   "tip": "매일 11:00~20:30 (브레이크 14:30~17:00)",
+   "tier": "hit",
+   "tier_reason": "네이버 4.85·방문자 리뷰 8,535건, 송도 우동 대표",
+   "image": "https://eatrank.co.kr/img/store/1993000704/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1993000704/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/마루젠우동"
+   },
+   "source": "https://eatrank.co.kr/매장/마루젠우동",
+   "reviews": [
+    {
+     "title": "EatRank — 마루젠우동 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/마루젠우동"
+    },
+    {
+     "title": "네이버 플레이스 — 마루젠우동",
+     "link": "https://m.place.naver.com/restaurant/1993000704/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-incheon-05",
+   "category": "incheon",
+   "genre": "japanese",
+   "area": "구월",
+   "brand": "상무초밥 인천구월점",
+   "name": "모둠초밥·런치 상무정성세트",
+   "dessert_type": "일식 · 초밥",
+   "location": "예술회관역 3번 출구 도보 3분 · 인천 남동구 인주대로 606 2층",
+   "price": "런치 상무정성세트 12,900원 · 진심 모둠초밥(10p) 14,900원 · 자부심 모둠초밥(10p) 16,900원 · 상무 모둠초밥(12p) 22,900원 · 상무 스페셜 초밥(14p) 26,900원",
+   "oneliner": "예술회관역 3번 출구, 12,900원 런치세트가 있는 초밥집",
+   "mentions": 8954,
+   "taste": "두툼한 활어·연어·참치와 간장새우를 올린 모둠초밥이 대표예요. 12,900원 상무정성세트(초밥·차완무시·튀김·매실차)와 1만 원대 모둠초밥이 가성비로 인기예요.",
+   "flavor_tags": [
+    "신선",
+    "가성비",
+    "담백"
+   ],
+   "tip": "매일 11:00~21:50 · 주차 · 포장",
+   "tier": "hit",
+   "tier_reason": "네이버 4.84·방문자 리뷰 8,954건, 구월동 초밥 인기",
+   "image": "https://eatrank.co.kr/img/store/1624152408/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/1624152408/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/상무초밥-인천구월점"
+   },
+   "source": "https://eatrank.co.kr/매장/상무초밥-인천구월점",
+   "reviews": [
+    {
+     "title": "EatRank — 상무초밥 인천구월점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/상무초밥-인천구월점"
+    },
+    {
+     "title": "네이버 플레이스 — 상무초밥 인천구월점",
+     "link": "https://m.place.naver.com/restaurant/1624152408/home"
+    }
+   ]
+  },
+  {
+   "start": null,
+   "end": null,
+   "also_at": [],
+   "branches": [],
+   "sweetness": null,
+   "id": "jp-incheon-06",
+   "category": "incheon",
+   "genre": "japanese",
+   "area": "구월",
+   "brand": "요쇼쿠 구월점",
+   "name": "돈카츠 오므라이스·함바그 오므라이스",
+   "dessert_type": "일식 · 오므라이스",
+   "location": "예술회관역 6번 출구 도보 5분 · 인천 남동구 예술로140번길 35 1층 108호",
+   "price": "돈카츠 오므라이스 12,900원 · 함바그 오므라이스 12,900원 · 에비카츠 오므라이스 11,900원 · 돈카츠동 9,900원 · 큐브 부타동 9,900원 · 돈카츠 커리 11,900원",
+   "oneliner": "예술회관역 6번 출구, 12,900원 돈카츠·함바그 오므라이스",
+   "mentions": 1044,
+   "taste": "바삭한 돈카츠와 부드러운 함바그를 올린 오므라이스가 12,900원으로 나와요. 9,900원 돈카츠동·큐브 부타동, 커리까지 있어 점심 한 끼로 가성비가 좋고 수요일은 휴무예요.",
+   "flavor_tags": [
+    "부드러움",
+    "고소",
+    "가성비"
+   ],
+   "tip": "월·화·목·금·토·일 11:00~21:00 / 수요일 휴무",
+   "tier": "hidden",
+   "tier_reason": "네이버 4.9·방문자 리뷰 1,044건, 구월 오므라이스 전문",
+   "image": "https://eatrank.co.kr/img/store/2078837354/0.webp",
+   "photo": {
+    "url": "https://eatrank.co.kr/img/store/2078837354/0.webp",
+    "credit": "eatrank",
+    "link": "https://eatrank.co.kr/매장/요쇼쿠-구월점"
+   },
+   "source": "https://eatrank.co.kr/매장/요쇼쿠-구월점",
+   "reviews": [
+    {
+     "title": "EatRank — 요쇼쿠 구월점 메뉴·가격·영업시간",
+     "link": "https://eatrank.co.kr/매장/요쇼쿠-구월점"
+    },
+    {
+     "title": "네이버 플레이스 — 요쇼쿠 구월점",
+     "link": "https://m.place.naver.com/restaurant/2078837354/home"
     }
    ]
   }
