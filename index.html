@@ -27,17 +27,18 @@
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;background:var(--bg);color:var(--ink);
     font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;}
-  body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  body{padding-bottom:env(safe-area-inset-bottom)}
   body.lock{overflow:hidden}
   a{color:inherit}
-  header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(14px + env(safe-area-inset-top)) 18px 8px}
+  .topbar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+  header{padding:calc(14px + env(safe-area-inset-top)) 18px 6px}
   .top{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
   h1{margin:0;font-size:22px;letter-spacing:-.4px} h1 span{color:var(--accent)}
   .updated{font-size:12px;color:var(--sub);text-align:right;line-height:1.35}
   .search{margin-top:12px;display:flex;align-items:center;gap:8px;background:var(--card);
     border:1px solid var(--line);border-radius:14px;padding:10px 12px}
   .search input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:15px}
-  .chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+  .chips{display:flex;gap:6px;overflow-x:auto;padding:2px 18px 8px;scrollbar-width:none;max-width:640px;margin-inline:auto;-webkit-overflow-scrolling:touch}
   .chips::-webkit-scrollbar{display:none}
   .chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--sub);
     border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
@@ -93,14 +94,13 @@
   .more.dim{color:var(--sub);font-weight:600}
   .empty{text-align:center;color:var(--sub);padding:60px 20px;font-size:14px;line-height:1.6}
 
-  nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(7,1fr);
-    background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(12px);
-    border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
-  nav button{border:0;background:none;color:var(--sub);font:inherit;font-size:10px;font-weight:600;letter-spacing:-.4px;white-space:nowrap;
-    display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 0;cursor:pointer;position:relative;min-width:0;line-height:1.25}
-  nav .ic{font-size:19px;line-height:1;filter:grayscale(1);opacity:.6}
-  nav button.on{color:var(--ink)} nav button.on .ic{filter:none;opacity:1}
-  .dot{position:absolute;top:1px;left:calc(50% + 7px);min-width:15px;height:15px;border-radius:8px;background:var(--accent);color:#fff;font-size:9.5px;display:grid;place-items:center;padding:0 3px}
+  .tabbar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:640px;margin:0 auto;padding:4px 12px 2px}
+  .tabbar button{position:relative;border:0;border-radius:12px;background:transparent;color:var(--sub);font:inherit;font-size:11px;font-weight:700;letter-spacing:-.5px;
+    white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:5px 0 6px;
+    cursor:pointer;min-width:0;line-height:1.2;transition:background .15s,color .15s}
+  .tabbar .ic{font-size:15px;line-height:1.1;filter:grayscale(1);opacity:.55}
+  .tabbar button.on{background:var(--ink);color:var(--bg)} .tabbar button.on .ic{filter:none;opacity:1}
+  .dot{position:absolute;top:2px;left:calc(50% + 5px);min-width:15px;height:15px;border-radius:8px;background:var(--accent);color:#fff;font-size:9.5px;display:grid;place-items:center;padding:0 3px}
 
   /* 상세 시트 */
   .dim-bg{position:fixed;inset:0;background:rgba(20,10,5,.45);opacity:0;pointer-events:none;transition:.25s;z-index:20}
@@ -144,35 +144,36 @@
   .links a:first-of-type{border-top:0}
   .muted{font-size:13px;color:var(--sub)}
   [hidden]{display:none !important}
-  .toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);
+  .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);
     background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:30}
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
 </head>
 <body>
-<header>
-  <div class="top">
-    <h1>디저트 <span>레이더</span></h1>
-    <div class="updated" id="updated">불러오는 중…</div>
-  </div>
-  <label class="search">
-    <span aria-hidden="true">🔍</span>
-    <input id="q" type="search" placeholder="디저트·맛·가게·지역 검색 (예: 쫀득, 버터떡)" autocomplete="off">
-  </label>
+<div class="topbar">
+  <header>
+    <div class="top">
+      <h1>디저트 <span>레이더</span></h1>
+      <div class="updated" id="updated">불러오는 중…</div>
+    </div>
+    <label class="search">
+      <span aria-hidden="true">🔍</span>
+      <input id="q" type="search" placeholder="디저트·맛·가게·지역 검색 (예: 쫀득, 버터떡)" autocomplete="off">
+    </label>
+  </header>
+  <nav class="tabbar" id="tabs" aria-label="지역 탭">
+    <button data-tab="yeouido"><span class="ic">🏬</span>여의도</button>
+    <button data-tab="seongsu"><span class="ic">🌿</span>성수</button>
+    <button data-tab="yeonnam"><span class="ic">☕</span>연남</button>
+    <button data-tab="bucheon"><span class="ic">🥐</span>부천</button>
+    <button data-tab="incheon"><span class="ic">🌊</span>인천</button>
+    <button data-tab="trend"><span class="ic">🍰</span>신상</button>
+    <button data-tab="fav"><span class="ic">💗</span>찜<span class="dot" id="favDot" hidden></span></button>
+  </nav>
   <div class="chips" id="chips"></div>
-</header>
+</div>
 
 <main id="list"></main>
-
-<nav id="tabs">
-  <button data-tab="yeouido"><span class="ic">🏬</span>여의도</button>
-  <button data-tab="seongsu"><span class="ic">🌿</span>성수</button>
-  <button data-tab="yeonnam"><span class="ic">☕</span>연남</button>
-  <button data-tab="bucheon"><span class="ic">🥐</span>부천</button>
-  <button data-tab="incheon"><span class="ic">🌊</span>인천</button>
-  <button data-tab="trend"><span class="ic">🍰</span>신상</button>
-  <button data-tab="fav"><span class="ic">💗</span>찜<span class="dot" id="favDot" hidden></span></button>
-</nav>
 
 <div class="dim-bg" id="dim"></div>
 <section class="sheet" id="sheet" role="dialog" aria-modal="true"></section>
