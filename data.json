@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T08:02+09:00",
+ "updated_at": "2026-12-19T09:13+09:00",
  "mode": "live",
  "items": [
   {
@@ -333,6 +333,47 @@
     "url": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/05/383c8037-05d6-4dfe-90bc-c042f719d8d9.jpg",
     "credit": "더현대 서울",
     "link": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168"
+   }
+  },
+  {
+   "id": "y-bom-on-hangang",
+   "category": "yeouido",
+   "area": "여의도 카페",
+   "brand": "봄ON한강 (한강페스티벌 겨울)",
+   "dessert_type": "떡 디저트",
+   "name": "전통 떡 디저트 팝업 마켓 (과일 찹쌀떡 · 피자 설기 · 단호박 인절미)",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "location": "여의도한강공원 이벤트 광장 휴식돔 (서울 영등포구 여의동로 330)",
+   "price": "무료 입장 (디저트 별도 구매)",
+   "oneliner": "한강페스티벌 겨울, 떡 팝업 마켓 8곳에서 즐기는 전통 디저트",
+   "mentions": 6,
+   "taste": "예빈당·생꼬방·연홍떡방 등 8개 팝업 마켓에서 과일 찹쌀떡, 피자 설기, 단호박 인절미 같은 떡 디저트와 전통 음료를 선보여요. 평상에 앉아 한강을 보며 먹기 좋아요.",
+   "flavor_tags": [
+    "쫀득",
+    "달콤",
+    "고소"
+   ],
+   "sweetness": 3,
+   "tip": "12/19~27 매일 13:00~20:00, 사전 예약 없이 무료 입장이에요. 과일 찹쌀떡 만들기·떡메치기 체험은 12/19~20, 25~27 15:00~17:00에 열고 찹쌀떡 만들기는 하루 100명 선착순이에요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.kculture.or.kr/brd/board/399/L/menu/498?bbIdx=17414&brdType=R",
+   "reviews": [
+    {
+     "title": "전통문화포털 — 한강페스티벌_겨울 19일 개막",
+     "link": "https://www.kculture.or.kr/brd/board/399/L/menu/498?bbIdx=17414&brdType=R"
+    },
+    {
+     "title": "양천저널 — 겨울 한강에서 만나는 이색 크리스마스…한강페스티벌 19일 개막",
+     "link": "https://ycjournal.co.kr/news_view.php?social_link_idx=803"
+    }
+   ],
+   "image": "https://www.kculture.or.kr/jnrepo/upload/editor/202612/c2235a322798404fb721b356355cbfe7_1796891011753.png",
+   "photo": {
+    "url": "https://www.kculture.or.kr/jnrepo/upload/editor/202612/c2235a322798404fb721b356355cbfe7_1796891011753.png",
+    "credit": "전통문화포털 · 서울시",
+    "link": "https://www.kculture.or.kr/brd/board/399/L/menu/498?bbIdx=17414&brdType=R"
    }
   },
   {
@@ -1422,6 +1463,53 @@
     "url": "https://pimg.mk.co.kr/news/cms/202612/13/news-p.v1.20261213.cf3a3ec0b8044037a3c6612d837b7de7_R.png",
     "credit": "매일경제",
     "link": "https://www.mk.co.kr/news/business/12232837"
+   }
+  },
+  {
+   "id": "t-cu-icemochi",
+   "category": "trend",
+   "brand": "CU",
+   "dessert_type": "아이스 모찌",
+   "name": "아이스 모찌 3종 (티라미수 · 망고 · 솔티카라멜)",
+   "start": "2026-12-19",
+   "end": null,
+   "location": "전국 CU 매장",
+   "price": "5,900원 (티라미수 · 후기 기준)",
+   "oneliner": "쫀득한 모찌 피에 아이스크림을 넣은 한정 수량 3종",
+   "mentions": 7,
+   "taste": "쫀득한 모찌 피 안에 달콤한 아이스크림을 넣은 디저트형 아이스크림이에요. 망고맛은 과즙·과육을 5% 함유했고, 솔티카라멜은 아몬드 프랄린과 진한 초콜릿 소스로 바삭함과 부드러움을 살렸어요.",
+   "flavor_tags": [
+    "쫀득",
+    "달콤",
+    "크리미"
+   ],
+   "sweetness": 4,
+   "tip": "12/19부터 한정 수량 판매예요. 가격은 보도자료에 공개되지 않았고 티라미수는 후기 기준 5,900원이에요. 12월 한 달 아이스크림 200여 종 1+1·2+1 할인전도 함께 열려요.",
+   "also_at": [
+    {
+     "where": "CU 아이스크림 할인전",
+     "kind": "편의점",
+     "period": "2026-12-01~2026-12-31",
+     "note": "1+1 40여 종 · 2+1 130여 종"
+    }
+   ],
+   "branches": [],
+   "source": "https://bgf.co.kr/bgflive/view/?categoryId=1&id=2126",
+   "reviews": [
+    {
+     "title": "BGF Live — 25도 따뜻한 겨울! CU, 12월 얼음, 아이스크림 최고 매출 기록",
+     "link": "https://bgf.co.kr/bgflive/view/?categoryId=1&id=2126"
+    },
+    {
+     "title": "전자신문 — CU, 초겨울 따뜻한 날씨에 아이스크림·얼음 최고 매출 기록",
+     "link": "https://www.etnews.com/20261208000111"
+    }
+   ],
+   "image": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.123ce340f38e4bfebca150eb13ba6b9f_P1.jpg",
+   "photo": {
+    "url": "https://img.etnews.com/news/article/2026/12/08/news-p.v1.20261208.123ce340f38e4bfebca150eb13ba6b9f_P1.jpg",
+    "credit": "전자신문",
+    "link": "https://www.etnews.com/20261208000111"
    }
   },
   {
