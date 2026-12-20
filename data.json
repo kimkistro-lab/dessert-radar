@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:38+09:00",
+ "updated_at": "2026-12-20T09:15+09:00",
  "mode": "live",
  "items": [
   {
@@ -308,53 +308,6 @@
    },
    "tier": "hit",
    "tier_reason": "전국 5개 지점 프리미엄 스콘 카페"
-  },
-  {
-   "id": "h-paris-cret-xmas",
-   "category": "yeouido",
-   "genre": "dessert",
-   "area": "더현대",
-   "brand": "파리크라상",
-   "dessert_type": "케이크",
-   "name": "크리스마스 시즌한정 케이크 (딸기리스·초코나무숲·회전목마)",
-   "start": "2026-12-01",
-   "end": "2026-12-19",
-   "location": "더현대 서울 B1 파리크라상 · 해피오더 앱 사전예약",
-   "price": "딸기리스 51,000원 · 초코나무숲 54,000원 · 회전목마 62,000원",
-   "oneliner": "해피오더 앱 사전예약으로 준비하는 크리스마스 케이크",
-   "mentions": 6,
-   "taste": "생딸기를 올린 딸기리스, 초코 케이크 초코나무숲, 회전목마 장식의 홀케이크 등 12종을 판매해요. 사전예약 후 12/21~25에 매장에서 픽업하는 방식이에요.",
-   "flavor_tags": [
-    "달콤",
-    "상큼",
-    "크리미"
-   ],
-   "sweetness": 4,
-   "tip": "사전예약은 12/19(토)까지, 픽업은 12/21(월)~25(금)이에요. 한정 수량이라 조기 소진될 수 있어요.",
-   "also_at": [
-    {
-     "where": "해피오더 앱",
-     "kind": "온라인",
-     "period": "2026-12-01~2026-12-19",
-     "note": "예약 후 12/21~25 매장 픽업"
-    }
-   ],
-   "branches": [],
-   "source": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168",
-   "reviews": [
-    {
-     "title": "더현대 서울 공식 행사 안내 — 파리크라상 크리스마스 케이크 온라인 사전 예약",
-     "link": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168"
-    }
-   ],
-   "image": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/05/383c8037-05d6-4dfe-90bc-c042f719d8d9.jpg",
-   "photo": {
-    "url": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/05/383c8037-05d6-4dfe-90bc-c042f719d8d9.jpg",
-    "credit": "더현대 서울",
-    "link": "https://www.ehyundai.com/mobile/dm.do?BS=Y&d=D4002612472168"
-   },
-   "tier": "hit",
-   "tier_reason": "SPC 파리크라상 시즌 한정 케이크"
   },
   {
    "id": "y-bom-on-hangang",
@@ -1568,6 +1521,7 @@
    "id": "t-cu-icemochi",
    "category": "trend",
    "genre": "dessert",
+   "area": "편의점",
    "brand": "CU",
    "dessert_type": "아이스 모찌",
    "name": "아이스 모찌 3종 (티라미수 · 망고 · 솔티카라멜)",
@@ -2766,6 +2720,189 @@
    },
    "tier": "hidden",
    "tier_reason": "구월동 골목 과일 산도·파르페 카페"
+  },
+  {
+   "id": "y-terarosa-yeouido",
+   "category": "yeouido",
+   "genre": "dessert",
+   "area": "여의도 카페",
+   "brand": "테라로사 (TERAROSA)",
+   "dessert_type": "스페셜티 커피",
+   "name": "테라로사 여의도역점 (오투타워 12/21 오픈)",
+   "start": "2026-12-21",
+   "end": null,
+   "location": "오투타워 1층 (서울 영등포구 의사당대로 83) · 여의도역 3번 출구 도보 1분",
+   "price": null,
+   "oneliner": "강릉 대표 스페셜티 커피, 여의도역 3번 출구 오투타워에 21일 오픈",
+   "mentions": 5,
+   "taste": "강릉에서 시작한 스페셜티 커피 브랜드예요. 산지 직수입 원두를 직접 로스팅하고, 커피와 함께 구움과자·디저트를 팔아요. 376㎡(약 114평) 규모로 평일 오전 7시에 문을 열어 출근길 직장인 수요를 겨냥해요.",
+   "flavor_tags": [
+    "진한",
+    "고소",
+    "깔끔"
+   ],
+   "sweetness": 2,
+   "tip": "12/21(월) 오픈, 평일 07:00~22:00 / 주말·공휴일 08:00~22:00(주문 마감 21:30)이에요. 여의도역 3번 출구에서 도보 1분, 오투타워 1층이에요.",
+   "also_at": [
+    {
+     "where": "테라로사 IFC몰점",
+     "kind": "매장",
+     "period": null,
+     "note": "여의도 기존 매장"
+    }
+   ],
+   "branches": [],
+   "source": "https://news-s.kr/articles/L2612192135078143",
+   "reviews": [
+    {
+     "title": "뉴스S — 테라로사, 여의도역점 21일 오픈… 아침 7시부터 연다",
+     "link": "https://news-s.kr/articles/L2612192135078143"
+    },
+    {
+     "title": "오픈플 — 테라로사 여의도역점 (12/21 오픈)",
+     "link": "https://openple.co.kr/places/8898"
+    }
+   ],
+   "image": "https://news-s.kr/img/write/p5917e6fe83dabe95208ef10a7aa424c2c58852ad.jpg",
+   "photo": {
+    "url": "https://news-s.kr/img/write/p5917e6fe83dabe95208ef10a7aa424c2c58852ad.jpg",
+    "credit": "뉴스S",
+    "link": "https://news-s.kr/articles/L2612192135078143"
+   },
+   "tier": "hit",
+   "tier_reason": "강릉 대표 스페셜티 커피 브랜드, 여의도역 신규 매장(114평)"
+  },
+  {
+   "id": "i-jemulpo-wave-market",
+   "category": "incheon",
+   "genre": "dessert",
+   "area": "개항로·동인천",
+   "brand": "제물포웨이브마켓",
+   "dessert_type": "디저트 마켓",
+   "name": "제5차 제물포웨이브마켓 (크리스마스 & 디저트 마켓)",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "location": "상상플랫폼 웨이브홀 (인천 제물포구 월미로 33) · 인천역 1번 출구 도보 3분",
+   "price": "무료 입장 (디저트·체험 별도 구매)",
+   "oneliner": "인천 로컬 베이커리·디저트 60팀, 이틀간 크리스마스 마켓",
+   "mentions": 6,
+   "taste": "인천 지역 로컬 브랜드를 포함해 60개 팀이 참여해요. 케이크, 마들렌, 휘낭시에, 베이글, 피자와 커피를 한자리에서 팔고, 크리스마스 오너먼트·러그 등 로컬 상품과 체험 프로그램도 함께 열려요.",
+   "flavor_tags": [
+    "달콤",
+    "바삭",
+    "고소"
+   ],
+   "sweetness": 4,
+   "tip": "12/19(토)~20(일) 11:00~18:00, 오늘(20일)이 마지막 날이에요. 입장·주차 무료, 반려견 동반 가능하고 13시·16시 30분 릴레이 타임특가와 눈사람 케이크 만들기 등 체험 클래스가 있어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.incheon.go.kr/IC010205/view?curPage=1&repSeq=DOM_0000000016198896",
+   "reviews": [
+    {
+     "title": "인천광역시 — 인천시, 오는 19~20일 상상플랫폼서 '제5회 제물포웨이브 마켓' 개최",
+     "link": "https://www.incheon.go.kr/IC010205/view?curPage=1&repSeq=DOM_0000000016198896"
+    },
+    {
+     "title": "인천투어 — 2026 제5차 제물포웨이브마켓",
+     "link": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD24061910001290339"
+    }
+   ],
+   "image": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image2_1.jpg",
+   "photo": {
+    "url": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image2_1.jpg",
+    "credit": "한국관광공사 · 인천광역시",
+    "link": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD24061910001290339"
+   },
+   "tier": "hit",
+   "tier_reason": "인천시·인천관광공사 주최, 로컬 60팀 참여 디저트 마켓"
+  },
+  {
+   "id": "s-bk-switburger",
+   "category": "seongsu",
+   "genre": "dessert",
+   "area": "성수",
+   "brand": "버거킹 플레임그라운드 (BURGER KING)",
+   "dessert_type": "디저트 버거",
+   "name": "스윗버거 2종 (크림치즈 딸기 · 초코 바나나)",
+   "start": "2026-12-18",
+   "end": null,
+   "location": "플레임그라운드 성수 (서울 성동구 성수이로7길 28)",
+   "price": "가격 미공개 (일일 한정 수량)",
+   "oneliner": "찹쌀 모찌 시트에 누텔라·딸기를 얹은 버거킹 성수 전용 디저트 버거",
+   "mentions": 8,
+   "taste": "햄버거 번 대신 찹쌀가루를 넣은 쫄깃한 모찌 시트를 쓴 디저트 버거예요. 크림치즈무스·라즈베리잼·딸기의 '크림치즈 딸기', 누텔라·바나나·코코넛칩의 '초코 바나나' 2종이에요. 구운 마시멜로를 올린 스모어 핫초콜릿도 매장 전용으로 팔아요.",
+   "flavor_tags": [
+    "쫀득",
+    "달콤",
+    "크리미"
+   ],
+   "sweetness": 5,
+   "tip": "12/18부터 성수 플레임그라운드에서만 일일 한정 수량으로 판매해요. 스모어 핫초콜릿은 매장 전용이고, 가격은 공지에 없어 현장 확인이 필요해요. 밀·대두·우유·난류 알레르기 성분이 있어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.asiae.co.kr/article/2026121808222925243",
+   "reviews": [
+    {
+     "title": "아시아경제 — [오늘의신상] 전복 내장으로 만든 햄버거…버거킹 '게우버거'",
+     "link": "https://www.asiae.co.kr/article/2026121808222925243"
+    },
+    {
+     "title": "미디어펜 — 버거킹, 성수 '플레임그라운드' 전용 신메뉴 6종 출시",
+     "link": "https://www.mediapen.com/news/view/1145864"
+    }
+   ],
+   "image": "https://cphoto.asiae.co.kr/listimglink/1/2026121808220450902_1797549725.jpg",
+   "photo": {
+    "url": "https://cphoto.asiae.co.kr/listimglink/1/2026121808220450902_1797549725.jpg",
+    "credit": "아시아경제 · 버거킹",
+    "link": "https://www.asiae.co.kr/article/2026121808222925243"
+   },
+   "tier": "hit",
+   "tier_reason": "버거킹 성수 플래그십 전용 디저트 버거, 출시 당일 SNS 화제"
+  },
+  {
+   "id": "b-weekly-popup-dessert",
+   "category": "bucheon",
+   "genre": "dessert",
+   "area": "중동·신중동",
+   "brand": "현대백화점 중동점 (위클리 팝업)",
+   "dessert_type": "베이커리·타르트·과일모찌",
+   "name": "위클리 팝업 뉴스 (리틀바잇모어 · 네쥬 · 홍성딸기모찌 · 모락절미)",
+   "start": "2026-12-18",
+   "end": "2026-12-24",
+   "location": "현대백화점 중동점 EAST 지하 1층 팝업존 (경기 부천시 원미구 길주로 180)",
+   "price": "품목별 상이 (현장 확인)",
+   "oneliner": "글루텐프리 베이커리·에그타르트·딸기모찌·찹쌀떡 4개 브랜드 릴레이",
+   "mentions": 5,
+   "taste": "이번 주는 4개 브랜드가 함께해요. 밀가루·버터 없이 만든 치즈 바잇·하트 번들케익(리틀바잇모어), 고메버터 에그타르트(네쥬), 과일 한 알을 통째로 품은 딸기·블루베리 모찌(홍성딸기모찌), 초코꿀떡·호박절미(모락절미)를 팔아요.",
+   "flavor_tags": [
+    "달콤",
+    "쫀득",
+    "고소"
+   ],
+   "sweetness": 4,
+   "tip": "12/18~24 EAST 지하 1층 팝업존에서 열려요. 평일 10:30~20:00, 금~일·공휴일 10:30~20:30이고 예약 없이 방문해요. 품목이 바뀌거나 조기 소진될 수 있어요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00143000&evntCrdCd=E4302612521075",
+   "reviews": [
+    {
+     "title": "현대백화점 — 위클리 팝업 뉴스 (중동점)",
+     "link": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00143000&evntCrdCd=E4302612521075"
+    },
+    {
+     "title": "팝업나우 — 위클리 팝업 뉴스 (부천)",
+     "link": "https://popupnow.plentyer.com/p/%EC%9C%84%ED%81%B4%EB%A6%AC-%ED%8C%9D%EC%97%85-%EB%89%B4%EC%8A%A4/"
+    }
+   ],
+   "image": "https://imgprism.ehyundai.com/img1HorizontalItemNmPrcTypeInf/imgPath/202612/14/c12d91d3-44db-4a7a-9ecc-c914cafe8ac7.jpg",
+   "photo": {
+    "url": "https://imgprism.ehyundai.com/img1HorizontalItemNmPrcTypeInf/imgPath/202612/14/c12d91d3-44db-4a7a-9ecc-c914cafe8ac7.jpg",
+    "credit": "현대백화점 · 리틀바잇모어",
+    "link": "https://www.ehyundai.com/newPortal/SN/SN_0201000.do?branchCd=B00143000&evntCrdCd=E4302612521075"
+   },
+   "tier": "hit",
+   "tier_reason": "현대백화점 중동점 주간 팝업존, 디저트 4개 브랜드"
   },
   {
    "start": null,
