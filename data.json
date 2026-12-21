@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:15+09:00",
+ "updated_at": "2026-12-21T09:18+09:00",
  "mode": "live",
  "items": [
   {
@@ -352,58 +352,6 @@
    },
    "tier": "hidden",
    "tier_reason": "한강 겨울축제 속 8곳 떡 팝업 마켓"
-  },
-  {
-   "id": "s-ohayo-brulee",
-   "category": "seongsu",
-   "genre": "dessert",
-   "area": "성수",
-   "brand": "오하요유업 (OHAYO)",
-   "dessert_type": "아이스크림",
-   "name": "오하요 브륄레 밀크",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "location": "성수 틸테이블 (서울 성동구 아차산로 120)",
-   "price": "6,500원 (세븐일레븐 판매가)",
-   "oneliner": "크렘 브륄레를 아이스크림으로, 성수 3일 한정 크리스마스 팝업",
-   "mentions": 8,
-   "taste": "바삭한 캐러멜층과 부드러운 밀크 아이스크림의 조합이에요. 팝업에서는 견과류·베리류·초콜릿 토핑을 곁들여 먹을 수 있어요.",
-   "flavor_tags": [
-    "달콤",
-    "크리미",
-    "바삭",
-    "진한"
-   ],
-   "sweetness": 4,
-   "tip": "12/18~20 단 3일, 매일 12:00~20:00이에요. 스탬프 랠리 4개 미션을 완료하면 캡슐 뽑기 참여 기회가 있고, 엽서는 행사 뒤 실제 우편으로 발송해요.",
-   "also_at": [
-    {
-     "where": "전국 세븐일레븐 매장",
-     "kind": "편의점",
-     "period": null,
-     "note": "6,500원 · 12/14~31 글로벌 디저트 7종 2개 이상 구매 시 20% 할인"
-    }
-   ],
-   "branches": [],
-   "source": "https://www.newspim.com/news/view/20261214000973",
-   "reviews": [
-    {
-     "title": "뉴스핌 — 오하요유업, 성수서 '브륄레 밀크 사르르 크리스마스' 팝업 진행",
-     "link": "https://www.newspim.com/news/view/20261214000973"
-    },
-    {
-     "title": "팝가 — 브륄레 밀크 사르르 크리스마스 팝업 (성수)",
-     "link": "https://www.popga.co.kr/popup/20979"
-    }
-   ],
-   "image": "https://img.newspim.com/news/2026/12/14/2612141514061201.jpg",
-   "photo": {
-    "url": "https://img.newspim.com/news/2026/12/14/2612141514061201.jpg",
-    "credit": "뉴스핌",
-    "link": "https://www.newspim.com/news/view/20261214000973"
-   },
-   "tier": "hit",
-   "tier_reason": "출시 10일 20만개 돌파·성수 팝업"
   },
   {
    "id": "s-alain-boutique",
@@ -892,6 +840,50 @@
    },
    "tier": "hidden",
    "tier_reason": "8년 만에 돌아온 동네 빵집"
+  },
+  {
+   "id": "y-monil2",
+   "category": "yeonnam",
+   "genre": "dessert",
+   "area": "연남",
+   "brand": "모닐이네하우스 (monil2_house)",
+   "dessert_type": "글루텐프리 쌀 베이커리",
+   "name": "모모볼(모찌빵) · 쌀 소금빵 · 키쇼",
+   "start": null,
+   "end": null,
+   "location": "서울 마포구 성미산로26길 9 1층 101호 (연남동)",
+   "price": "쌀 소금빵 3,300원 · 쌀 베이글 3,600원 · 모모볼 4,000원대 · 키쇼 5,800원 · 쌀 르뱅쿠키 4,000원 · 쌀 츄러스 8,500원",
+   "oneliner": "연남동 골목 블루리본 2년 연속, 100% 쌀 글루텐프리 공방",
+   "mentions": 9,
+   "taste": "밀가루 없이 국내산 쌀가루로 만든 베이커리예요. 쫀득한 모찌빵 '모모볼'과 쌀 소금빵·베이글, 생초콜릿을 품은 '키쇼', 쌀 르뱅쿠키·츄러스·약과를 팔고 비건·키토 제품도 있어요.",
+   "flavor_tags": [
+    "쫀득",
+    "고소",
+    "달콤"
+   ],
+   "sweetness": 2,
+   "tip": "금~일 10:00~19:00 운영(월~목 휴무, 시즌에 따라 달라질 수 있어요). 성미산로26길 꽃집 뒤편이고 주차는 불가해요. 글루텐프리·비건 표시가 있고 포장·배송도 돼요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://m.blog.naver.com/bbang_sz/223708483251",
+   "reviews": [
+    {
+     "title": "네이버 블로그 — 연남동 빵집 추천 모닐이네하우스 글루텐프리 공방카페",
+     "link": "https://m.blog.naver.com/bbang_sz/223708483251"
+    },
+    {
+     "title": "다이닝코드 — 모닐이네하우스",
+     "link": "https://www.diningcode.com/profile.php?rid=0cNKBfWxaKQB"
+    }
+   ],
+   "image": "https://blogthumb.pstatic.net/MjAyNDEyMTlfMjUx/MDAxNzM0NTc4NDk0MjM4.0g3wa_Fo1ODi6uXaD0bVCNGIyJisORLgJ49i9KJRCkQg.MdaU-_5fbmShaq2ptkrDCdKmtXmqF2qDXfWAj-cM31Ug.JPEG/output_1370330801.jpg?type=w2",
+   "photo": {
+    "url": "https://blogthumb.pstatic.net/MjAyNDEyMTlfMjUx/MDAxNzM0NTc4NDk0MjM4.0g3wa_Fo1ODi6uXaD0bVCNGIyJisORLgJ49i9KJRCkQg.MdaU-_5fbmShaq2ptkrDCdKmtXmqF2qDXfWAj-cM31Ug.JPEG/output_1370330801.jpg?type=w2",
+    "credit": "네이버 블로그",
+    "link": "https://m.blog.naver.com/bbang_sz/223708483251"
+   },
+   "tier": "hidden",
+   "tier_reason": "블루리본 2년 연속, 100% 쌀 글루텐프리 베이커리"
   },
   {
    "id": "t-cu-pistachio",
@@ -1567,6 +1559,50 @@
    },
    "tier": "hit",
    "tier_reason": "CU 한정 수량 아이스 모찌 3종"
+  },
+  {
+   "id": "t-parisbaguette-xmas",
+   "category": "trend",
+   "genre": "dessert",
+   "area": "프랜차이즈",
+   "brand": "파리바게뜨 (PARIS BAGUETTE)",
+   "dessert_type": "크리스마스 케이크",
+   "name": "2026 홀리데이 케이크 (위싱트리 · 기적같은 오늘 · 눈꽃무스 · 윈터무스 · 초코베리 요정)",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "location": "전국 파리바게뜨 매장 (사전예약 픽업 12/21~25)",
+   "price": "위싱트리·기적같은 오늘·초코베리 요정 39,000원 · 눈꽃무스 43,000원 · 초코홀릭쉬폰·루돌프 사슴코 38,000원 · 윈터무스 24,000원 · 깜짝 눈사람 28,000원 · 베리밤 34,000~53,000원",
+   "oneliner": "오늘부터 픽업 시작, 파리바게뜨 'PLAY 윈터팝' 홀리데이 케이크",
+   "mentions": 24,
+   "taste": "딸기 브랜드 '베리밤' 6종을 중심으로, 입체 트리 모양 '위싱트리'(바닐라 치즈크림+딸기 콤포트)와 '기적같은 오늘'(블루베리 콤포트+바닐라크림), 딸기무스·치즈큐브를 더한 '눈꽃무스', 초코·바닐라 무스 '윈터무스', 캐릭터 케이크 '초코베리 요정·루돌프 사슴코·깜짝 눈사람' 등을 선보여요.",
+   "flavor_tags": [
+    "달콤",
+    "크리미",
+    "상큼"
+   ],
+   "sweetness": 4,
+   "tip": "사전예약은 12/19 마감됐고 예약분은 12/21~25 선택 매장에서 픽업해요. 한정 수량은 조기 품절될 수 있고, '라이언 산타'는 카카오 선물하기 단독 판매예요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.etnews.com/20261110000192",
+   "reviews": [
+    {
+     "title": "전자신문 — 파리바게뜨, 2026 홀리데이 케이크 출시…6종 라인업",
+     "link": "https://www.etnews.com/20261110000192"
+    },
+    {
+     "title": "아시아경제 — '최대 30% 할인'…파리바게뜨, 홀리데이 케이크 사전예약",
+     "link": "https://www.asiae.co.kr/article/distribution/2026111009152487108"
+    }
+   ],
+   "image": "https://cphoto.asiae.co.kr/listimglink/1/2026111009135293019_1794269633.jpg",
+   "photo": {
+    "url": "https://cphoto.asiae.co.kr/listimglink/1/2026111009135293019_1794269633.jpg",
+    "credit": "아시아경제 · 파리바게뜨",
+    "link": "https://www.asiae.co.kr/article/distribution/2026111009152487108"
+   },
+   "tier": "hit",
+   "tier_reason": "연말 시즌 대표 프랜차이즈 케이크, 오늘(12/21)부터 픽업·판매"
   },
   {
    "id": "y-oph-ifc",
@@ -2722,6 +2758,56 @@
    "tier_reason": "구월동 골목 과일 산도·파르페 카페"
   },
   {
+   "id": "i-aurora-xmas-market",
+   "category": "incheon",
+   "genre": "dessert",
+   "area": "영종",
+   "brand": "인스파이어 엔터테인먼트 리조트 (위크앤드 서울)",
+   "dessert_type": "크리스마스 마켓",
+   "name": "오로라 크리스마스 마켓 (AURORA CHRISTMAS MARKET)",
+   "start": "2026-12-18",
+   "end": "2026-12-27",
+   "location": "인스파이어 엔터테인먼트 리조트 오로라 (인천 영종구 공항문화로 127)",
+   "price": "입장료 미공개 (방문 전 공식 채널 확인)",
+   "oneliner": "미디어아트 산타빌리지를 실제 공간으로, 연말 선물 마켓",
+   "mentions": 5,
+   "taste": "오로라 미디어아트 속 산타빌리지를 구현한 시즌 마켓이에요. 패션·뷰티·웰니스·향수·라이프스타일·디저트 등 17개 브랜드가 연말 선물 셀렉션으로 참여해요.",
+   "flavor_tags": [
+    "달콤",
+    "고소"
+   ],
+   "sweetness": 4,
+   "tip": "12/18~27 매일 10:00~22:00, 10일간 열려요. 크리스마스 연휴(12/25~27)에도 운영하고 27일이 마지막 날이에요. 입장료는 보도에 없어 방문 전 공식 채널 확인이 필요해요.",
+   "also_at": [
+    {
+     "where": "파라다이스시티 라 포레 드 파라다이스",
+     "kind": "마켓",
+     "period": "2026-11-13~2027-01-03",
+     "note": "같은 영종도 크리스마스 마켓 · 12/19·21~27 21시까지 연장"
+    }
+   ],
+   "branches": [],
+   "source": "https://www.dhnews.co.kr/news/view/1065576970520947",
+   "reviews": [
+    {
+     "title": "대학저널 — 인스파이어, 미디어아트와 쇼핑 결합한 '오로라 크리스마스 마켓' 18일 개막",
+     "link": "https://www.dhnews.co.kr/news/view/1065576970520947"
+    },
+    {
+     "title": "얼리어답터뉴스 — 미디어아트 속 산타빌리지가 현실로… 인스파이어 '오로라 크리스마스 마켓'",
+     "link": "https://www.eanews.kr/news/1079454"
+    }
+   ],
+   "image": "https://img.ehom.kr/news/2026/12/12/f3ccdd27d2000e3f9255a7e3e2c48800030653_thumb.jpg",
+   "photo": {
+    "url": "https://img.ehom.kr/news/2026/12/12/f3ccdd27d2000e3f9255a7e3e2c48800030653_thumb.jpg",
+    "credit": "얼리어답터뉴스 · 위크앤드 서울",
+    "link": "https://www.eanews.kr/news/1079454"
+   },
+   "tier": "hit",
+   "tier_reason": "인스파이어 오로라 미디어아트와 결합한 연말 마켓, 17개 브랜드 참여"
+  },
+  {
    "id": "y-terarosa-yeouido",
    "category": "yeouido",
    "genre": "dessert",
@@ -2773,50 +2859,6 @@
    "tier_reason": "강릉 대표 스페셜티 커피 브랜드, 여의도역 신규 매장(114평)"
   },
   {
-   "id": "i-jemulpo-wave-market",
-   "category": "incheon",
-   "genre": "dessert",
-   "area": "개항로·동인천",
-   "brand": "제물포웨이브마켓",
-   "dessert_type": "디저트 마켓",
-   "name": "제5차 제물포웨이브마켓 (크리스마스 & 디저트 마켓)",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "location": "상상플랫폼 웨이브홀 (인천 제물포구 월미로 33) · 인천역 1번 출구 도보 3분",
-   "price": "무료 입장 (디저트·체험 별도 구매)",
-   "oneliner": "인천 로컬 베이커리·디저트 60팀, 이틀간 크리스마스 마켓",
-   "mentions": 6,
-   "taste": "인천 지역 로컬 브랜드를 포함해 60개 팀이 참여해요. 케이크, 마들렌, 휘낭시에, 베이글, 피자와 커피를 한자리에서 팔고, 크리스마스 오너먼트·러그 등 로컬 상품과 체험 프로그램도 함께 열려요.",
-   "flavor_tags": [
-    "달콤",
-    "바삭",
-    "고소"
-   ],
-   "sweetness": 4,
-   "tip": "12/19(토)~20(일) 11:00~18:00, 오늘(20일)이 마지막 날이에요. 입장·주차 무료, 반려견 동반 가능하고 13시·16시 30분 릴레이 타임특가와 눈사람 케이크 만들기 등 체험 클래스가 있어요.",
-   "also_at": [],
-   "branches": [],
-   "source": "https://www.incheon.go.kr/IC010205/view?curPage=1&repSeq=DOM_0000000016198896",
-   "reviews": [
-    {
-     "title": "인천광역시 — 인천시, 오는 19~20일 상상플랫폼서 '제5회 제물포웨이브 마켓' 개최",
-     "link": "https://www.incheon.go.kr/IC010205/view?curPage=1&repSeq=DOM_0000000016198896"
-    },
-    {
-     "title": "인천투어 — 2026 제5차 제물포웨이브마켓",
-     "link": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD24061910001290339"
-    }
-   ],
-   "image": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image2_1.jpg",
-   "photo": {
-    "url": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image2_1.jpg",
-    "credit": "한국관광공사 · 인천광역시",
-    "link": "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=APD24061910001290339"
-   },
-   "tier": "hit",
-   "tier_reason": "인천시·인천관광공사 주최, 로컬 60팀 참여 디저트 마켓"
-  },
-  {
    "id": "s-bk-switburger",
    "category": "seongsu",
    "genre": "dessert",
@@ -2861,6 +2903,58 @@
    "tier_reason": "버거킹 성수 플래그십 전용 디저트 버거, 출시 당일 SNS 화제"
   },
   {
+   "id": "s-saddlerhaus",
+   "category": "seongsu",
+   "genre": "dessert",
+   "area": "성수",
+   "brand": "새들러하우스 (SADDLER HAUS)",
+   "dessert_type": "머랭롤",
+   "name": "딸기 파블로바 머랭롤",
+   "start": null,
+   "end": null,
+   "location": "새들러하우스 성수점 (서울 성동구 성덕정11길 5-12 1층)",
+   "price": "조각 7,000~14,000원대 (가로수길 본점 10,500원)",
+   "oneliner": "연말 서울서 줄 서는 딸기 머랭롤, 성수에도 있는 새들러하우스",
+   "mentions": 14,
+   "taste": "달걀흰자 머랭을 얇게 구워 요거트 생크림과 베리 잼, 딸기를 가득 말아 넣은 글루텐프리 롤이에요. 겉은 바삭하게 부서지고 속은 쫀득·촉촉하며, 한 롤에 딸기가 1kg 가까이 들어가요.",
+   "flavor_tags": [
+    "바삭",
+    "쫀득",
+    "달콤",
+    "새콤"
+   ],
+   "sweetness": 3,
+   "tip": "성수점은 화~일 12:00~20:00, 월요일 휴무예요. 머랭은 습기에 약해 사면 당일 먹는 게 좋고, 인기 시간대에는 대기 명단이 일찍 차니 방문 전 인스타그램(@saddlerhaus_bakery) 공지 확인이 필요해요.",
+   "also_at": [
+    {
+     "where": "새들러하우스 가로수길 본점",
+     "kind": "매장",
+     "period": null,
+     "note": "서울 강남구 도산대로17길 10 B1 · 매일 09:30~17:00, 오후 1시부터 판매"
+    }
+   ],
+   "branches": [],
+   "source": "https://www.koreaherald.com/article/10972745",
+   "reviews": [
+    {
+     "title": "The Korea Herald — Seoul lines up for strawberry meringue roulades",
+     "link": "https://www.koreaherald.com/article/10972745"
+    },
+    {
+     "title": "네이버 블로그 — 신사 가로수길 새들러하우스 파블로바 롤케이크 가격·웨이팅 정리",
+     "link": "https://m.blog.naver.com/tjdal6461/224480099218"
+    }
+   ],
+   "image": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261215.646a438480cf4cf5aa954c392f11b4fb_P1.png",
+   "photo": {
+    "url": "https://wimg.heraldcorp.com/news/cms/2026/12/17/news-p.v1.20261215.646a438480cf4cf5aa954c392f11b4fb_P1.png",
+    "credit": "The Korea Herald · Cha Min-jung",
+    "link": "https://www.koreaherald.com/article/10972745"
+   },
+   "tier": "hit",
+   "tier_reason": "서울 머랭롤 열풍 대표 베이커리, 하루 300개 판매·오픈 전 대기 마감"
+  },
+  {
    "id": "b-weekly-popup-dessert",
    "category": "bucheon",
    "genre": "dessert",
@@ -2903,6 +2997,50 @@
    },
    "tier": "hit",
    "tier_reason": "현대백화점 중동점 주간 팝업존, 디저트 4개 브랜드"
+  },
+  {
+   "id": "b-mamre",
+   "category": "bucheon",
+   "genre": "dessert",
+   "area": "상동",
+   "brand": "마므레 크로와상",
+   "dessert_type": "크로와상",
+   "name": "피스타치오 리본 페스츄리 · 크로와상 · 스콘",
+   "start": null,
+   "end": null,
+   "location": "그랜드프라자 106호 (경기 부천시 원미구 상동로 83) · 상동역 도보 2분",
+   "price": "크로와상 4,000원 · 뺑오쇼콜라 4,500원 · 얼그레이 크로와상 4,300원 · 스콘 4,000원",
+   "oneliner": "블루리본 2년 연속 상동 크로와상, 오픈런 줄 서는 피스타치오 리본",
+   "mentions": 11,
+   "taste": "겉은 바삭하고 속 결이 살아 있는 크로와상이 대표예요. 피스타치오 크림을 감은 리본 모양 페스츄리와 얼그레이 반죽 크로와상, 퀸아망, 다양한 스콘을 팔아요.",
+   "flavor_tags": [
+    "바삭",
+    "고소",
+    "달콤"
+   ],
+   "sweetness": 3,
+   "tip": "화~토 10:00~20:00, 일·월 휴무예요. 오전 10시 오픈 직후와 주말에는 줄이 길고 인기 페스츄리·스콘은 조기 품절되니 오픈런이 확실해요. 포장 위주 매장이에요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://news.bucheon.go.kr/home/kor/M153944693/newsletter/bucheon/edit.do?deleteAt=N&idx2=cb00d1a0008a85e71a41b8741facbffe75350bef3a9ec2b8f2d05c3f2bf17085&paramKey50=bsg",
+   "reviews": [
+    {
+     "title": "생생부천 — 2026 신규 부천맛집 LIST (마므레크로와상)",
+     "link": "https://news.bucheon.go.kr/home/kor/M153944693/newsletter/bucheon/edit.do?deleteAt=N&idx2=cb00d1a0008a85e71a41b8741facbffe75350bef3a9ec2b8f2d05c3f2bf17085&paramKey50=bsg"
+    },
+    {
+     "title": "다이닝코드 — 마므레 크로와상",
+     "link": "https://www.diningcode.com/profile.php?rid=rEzt4dSjpWy6"
+    }
+   ],
+   "image": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260601032128_photo1_46eadfc7e895.webp",
+   "photo": {
+    "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260601032128_photo1_46eadfc7e895.webp",
+    "credit": "다이닝코드",
+    "link": "https://www.diningcode.com/profile.php?rid=rEzt4dSjpWy6"
+   },
+   "tier": "hit",
+   "tier_reason": "블루리본 2년 연속, 2026 신규 부천맛집 선정"
   },
   {
    "start": null,
@@ -3167,6 +3305,50 @@
      "link": "https://m.place.naver.com/restaurant/1173069290/home"
     }
    ]
+  },
+  {
+   "id": "kr-yeouido-07",
+   "category": "yeouido",
+   "genre": "korean",
+   "area": "여의도 맛집",
+   "brand": "토실감자탕 여의도국회점",
+   "dessert_type": "한식 · 감자탕",
+   "name": "뼈해장국·뼈찜·직화뼈구이",
+   "start": null,
+   "end": null,
+   "location": "국회대로70길 15-1 극동브이아이피빌딩 106~107호 (서울 영등포구 여의도동)",
+   "price": "뼈해장국·뼈칼국수·감자탕·뼈찜(매콤·간장·마라)·직화뼈구이 (가격 미공개)",
+   "oneliner": "'육전국밥' 최강균 대표의 감자탕 신규 브랜드 1호점, 여의도 국회 앞",
+   "mentions": 12,
+   "taste": "돼지등뼈를 맑게 끓인 뼈해장국·뼈칼국수와 매콤·간장·마라 3가지 뼈찜, 특제 소스를 발라 구운 직화뼈구이를 한곳에서 팔아요. 1인분 해장국에 등뼈를 3개씩 넣고, 남은 양념에 셀프주먹밥을 비벼 먹어요.",
+   "flavor_tags": [
+    "진한",
+    "얼큰",
+    "고소"
+   ],
+   "sweetness": null,
+   "tip": "영업 인허가상 개업일은 12/10이고, 기사 기준 12월 말 1호점 오픈 예정이에요. 국회의사당 인근 직장인 점심·회식 수요를 겨냥해 1인 식사와 단체 메뉴를 함께 준비했어요. 방문 전 영업 여부를 확인하는 게 좋아요.",
+   "also_at": [],
+   "branches": [],
+   "source": "https://www.sportsseoul.com/news/read/1657399",
+   "reviews": [
+    {
+     "title": "스포츠서울 — '육전국밥' 최강균 대표, 이번엔 감자탕…여의도에 '토실감자탕' 런칭",
+     "link": "https://www.sportsseoul.com/news/read/1657399"
+    },
+    {
+     "title": "스포츠경향 — 여의도 직장인 점심 판 바뀐다…'토실감자탕' 여의도국회점 오픈",
+     "link": "https://news.nate.com/view/20261217n27102"
+    }
+   ],
+   "image": "https://file.sportsseoul.com/news/cms/2026/12/18/news-p.v1.20261218.3e598c6ab76d4b899abc3e78e16198ca_P1.jpg",
+   "photo": {
+    "url": "https://file.sportsseoul.com/news/cms/2026/12/18/news-p.v1.20261218.3e598c6ab76d4b899abc3e78e16198ca_P1.jpg",
+    "credit": "스포츠서울 · 토실감자탕",
+    "link": "https://www.sportsseoul.com/news/read/1657399"
+   },
+   "tier": "hit",
+   "tier_reason": "'육전국밥' 최강균 대표의 감자탕 신규 브랜드 1호점"
   },
   {
    "start": null,
